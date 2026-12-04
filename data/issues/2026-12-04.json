@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T05:41:04.673926",
+  "generated_at": "2026-12-04T16:45:51.483800",
   "issue_date": "2026-12-04",
   "topic_of_week": "NVIDIA",
   "top_terms": [
@@ -9,26 +9,18 @@
     ],
     [
       "Google",
-      7
-    ],
-    [
-      "OpenAI",
       6
     ],
     [
-      "agent",
-      4
-    ],
-    [
       "Quantum",
+      6
+    ],
+    [
+      "OpenAI",
       4
     ],
     [
-      "Anthropic",
-      3
-    ],
-    [
-      "Generative AI",
+      "agent",
       2
     ],
     [
@@ -36,11 +28,19 @@
       2
     ],
     [
-      "Meta",
-      2
+      "Generative AI",
+      1
     ],
     [
       "large language model",
+      1
+    ],
+    [
+      "GPU",
+      1
+    ],
+    [
+      "cybersecurity",
       1
     ]
   ],
@@ -62,15 +62,6 @@
       "source_weight": 100,
       "published": "2024-03-12T14:15:00-07:00",
       "score": 110
-    },
-    {
-      "title": "Anthropic, OpenAI, and others push for urgent upgrade to advanced encryption",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1049263/cisa-anthropic-openai-cryptographic-security-statement",
-      "summary": "An alliance of major US tech giants is calling for organizations to swiftly adopt advanced encryption standards across their systems, backing US government &#8204;guidance for bolstering protections in light of evolving threats posed by AI. The joint statement - issued by Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle - follows a warning from [&#8230;]",
-      "source": "The Verge \u2013 AI",
-      "source_weight": 85,
-      "published": "2026-12-03T05:28:30-05:00",
-      "score": 105
     },
     {
       "title": "IBM quantum computer solves problem classical computers can\u2019t in just 15 minutes",
@@ -181,21 +172,21 @@
       "score": 100
     },
     {
+      "title": "Aikido quadruples its valuation to $4B, becoming Europe\u2019s most valuable cybersecurity startup",
+      "link": "https://techcrunch.com/2026/12/03/aikido-quadruples-its-valuation-to-4b-becoming-europes-most-valuable-cybersecurity-startup/",
+      "summary": "Aikido's revenue has grown 400% in 10 months to about $100 million.",
+      "source": "TechCrunch \u2013 AI",
+      "source_weight": 90,
+      "published": "2026-12-03T16:27:49+00:00",
+      "score": 100
+    },
+    {
       "title": "Warren tears into Nvidia\u2019s Huang over China chip sales and Trump ties",
       "link": "https://techcrunch.com/2026/12/03/warren-tears-into-nvidias-huang-over-china-chip-sales-and-trump-ties/",
       "summary": "Sen. Elizabeth Warren (D-MA) slammed Nvidia CEO Jensen Huang over China chip sales, alleged deception, and ties to the Trump administration, framing the controversy as a national security and political corruption scandal.",
       "source": "TechCrunch \u2013 AI",
       "source_weight": 90,
       "published": "2026-12-03T15:48:02+00:00",
-      "score": 100
-    },
-    {
-      "title": "Dew\u2019s new web browser is an Arc alternative with AI agents",
-      "link": "https://techcrunch.com/2026/12/03/dews-new-web-browser-is-an-arc-alternative-featuring-ai-agents/",
-      "summary": "Dew's new browser, an Arc alternative with AI agents, is available only on Mac with support for Linux and Windows planned.",
-      "source": "TechCrunch \u2013 AI",
-      "source_weight": 90,
-      "published": "2026-12-03T15:17:42+00:00",
       "score": 100
     },
     {
@@ -224,6 +215,15 @@
       "source_weight": 85,
       "published": "2026-12-03T12:42:52-05:00",
       "score": 95
+    },
+    {
+      "title": "The biggest obstacle to runaway AI is paying for compute",
+      "link": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/",
+      "summary": "A surprisingly mundane obstacle may be keeping AI agents from spreading unchecked: finding and paying for the computing power they need to survive.",
+      "source": "TechCrunch \u2013 AI",
+      "source_weight": 90,
+      "published": "2026-12-04T13:00:00+00:00",
+      "score": 90
     },
     {
       "title": "Jensen Huang lied to Congress and should be prosecuted, Warren says",
@@ -262,22 +262,31 @@
       "score": 90
     },
     {
-      "title": "Aikido quadruples its valuation to $4B, becoming Europe\u2019s most valuable cybersecurity startup",
-      "link": "https://techcrunch.com/2026/12/03/aikido-quadruples-its-valuation-to-4b-becoming-europes-most-valuable-cybersecurity-startup/",
-      "summary": "Aikido's revenue has grown 400% in 10 months to about $100 million.",
-      "source": "TechCrunch \u2013 AI",
-      "source_weight": 90,
-      "published": "2026-12-03T16:27:49+00:00",
+      "title": "Australia has a plan for quantum-safe security: But how do we know if it's working?",
+      "link": "https://techxplore.com/news/2026-12-australia-quantum-safe.html",
+      "summary": "UNSW Sydney researchers have launched the Australian PQC Observatory, which scans more than 250,000 Australian domains every month to measure whether their websites and email services are using quantum-resistant protections.",
+      "source": "Phys.org \u2013 Technology",
+      "source_weight": 80,
+      "published": "2026-12-04T09:20:07",
       "score": 90
     },
     {
-      "title": "Pulsed charging method helps lithium metal batteries heal themselves",
-      "link": "https://techxplore.com/news/2026-12-pulsed-method-lithium-metal-batteries.html",
-      "summary": "What if charging a battery could heal it rather than harm it? Researchers at The University of Texas at Austin have developed a new charging process that could help next-generation batteries last longer by reversing some of the damage that builds up during everyday use and charging. The process may also help advance a promising class of batteries that can power a device for much longer.",
-      "source": "Phys.org \u2013 Technology",
-      "source_weight": 80,
-      "published": "2026-12-03T16:40:04",
-      "score": 90
+      "title": "DoorDash systems were hacked using \u2018automated AI tools\u2019",
+      "link": "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach",
+      "summary": "DoorDash has revealed a data breach that exposed the address and contact information of its users after being hit by a cyberattack in November. According to the notice released by DoorDash, hackers accessed its systems using automated AI tools, and users who have had their information exposed have been directly contacted. \"The user data impacted [&#8230;]",
+      "source": "The Verge \u2013 AI",
+      "source_weight": 85,
+      "published": "2026-12-04T08:57:34-05:00",
+      "score": 85
+    },
+    {
+      "title": "AI video can now reframe reality, making it harder than ever to tell what\u2019s real",
+      "link": "https://www.theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat",
+      "summary": "AI-generated video isn't real. But how would you feel about a video that started with real footage, showed you real people, but also presented them from fake camera angles? In 2026, that's not a hypothetical idea. The latest video tools can use actual footage shot in the real world to anchor the video they create, [&#8230;]",
+      "source": "The Verge \u2013 AI",
+      "source_weight": 85,
+      "published": "2026-12-04T07:00:00-05:00",
+      "score": 85
     },
     {
       "title": "Silicon Valley, is this your king?",
@@ -322,15 +331,6 @@
       "source": "The Verge \u2013 AI",
       "source_weight": 85,
       "published": "2026-12-03T10:16:24-05:00",
-      "score": 85
-    },
-    {
-      "title": "The head of Zocdoc is preparing for a world without websites",
-      "link": "https://www.theverge.com/podcast/1047236/zocdoc-ceo-oliver-kharraz-healthcare-ai-agents-doctors-medical-web-apps",
-      "summary": "Today, I\u2019m talking with Dr. Oliver Kharraz, CEO of Zocdoc, the app that lets you book healthcare appointments. I last talked to Oliver a little over a year ago, and he told me back then he wasn\u2019t worried about AI agents disrupting Zocdoc by booking directly with doctors and clinics. I\u2019ve referenced that conversation a [&#8230;]",
-      "source": "The Verge \u2013 AI",
-      "source_weight": 85,
-      "published": "2026-12-03T10:00:00-05:00",
       "score": 85
     },
     {
@@ -415,84 +415,84 @@
       "score": 85
     },
     {
-      "title": "Remotely operated water-driven robotic hand combines strength and flexibility",
-      "link": "https://techxplore.com/news/2026-12-remotely-driven-robotic-combines-strength.html",
-      "summary": "A research team has developed a human-sized robotic hand operated remotely through long, narrow water-filled tubes. The hand combines firm grasping with an adjustable response to external movement, without sensors or active electronics on the hand itself. The study has been accepted for presentation at the 2026 IEEE-RAS 25th International Conference on Humanoid Robots (Humanoids 2026) and is published on the arXiv preprint server.",
+      "title": "Europe's clean energy transition could increase blackout risks, but those risks can be mitigated by securing the grid",
+      "link": "https://techxplore.com/news/2026-12-europe-energy-transition-blackout-mitigated.html",
+      "summary": "Wind turbines and solar panels are key to a clean energy future, but generating greener electricity is only half of the challenge. Reporting in the journal Joule, researchers found that Europe's power grid could become more vulnerable to blackouts as it approaches zero carbon emissions. But an investment of \u20ac1.1 billion to \u20ac2.5 billion annually in power grid stability and transmission infrastructure could reduce the risks.",
       "source": "Phys.org \u2013 Technology",
       "source_weight": 80,
-      "published": "2026-12-04T00:00:04",
+      "published": "2026-12-04T11:00:11",
       "score": 80
     },
     {
-      "title": "How knowing whether the car ahead is moving helps physicists predict traffic flow more accurately",
-      "link": "https://techxplore.com/news/2026-12-car-physicists-traffic-accurately.html",
-      "summary": "You're stuck in a traffic jam on the highway. The line inches forward in fits and starts. As you wait for the car in front to finally get moving, you're already keeping an eye on a detail that was missing from one of the methods physicists use to study traffic jams.",
+      "title": "Passenger transport scientists use AI to accelerate decarbonization research",
+      "link": "https://techxplore.com/news/2026-12-passenger-scientists-ai-decarbonization.html",
+      "summary": "Researchers at Heriot-Watt University in Edinburgh are using artificial intelligence to help build passenger transport simulators that more closely resemble human behavior.",
       "source": "Phys.org \u2013 Technology",
       "source_weight": 80,
-      "published": "2026-12-04T00:00:01",
+      "published": "2026-12-04T10:40:08",
       "score": 80
     },
     {
-      "title": "Biosynthetic fuel gives a boost to the US Navy",
-      "link": "https://techxplore.com/news/2026-12-biosynthetic-fuel-boost-navy.html",
-      "summary": "On June 24, researchers at the Naval Air Warfare Center, Weapons Division (NAWCWD), conducted a test flight with a Class III VTOL drone powered with high-performance fuel derived from biological sources.",
+      "title": "Can AI replace the crowd for ideas? Research finds human experience still matters",
+      "link": "https://techxplore.com/news/2026-12-ai-crowd-ideas-human.html",
+      "summary": "When a company wants to know what its customers want next, it can ask them. For years, firms such as Dell and Salesforce have run online idea boards where users suggest product features they wish existed. The approach, called innovation crowdsourcing, works because the people who use a product know best what frustrates them.",
       "source": "Phys.org \u2013 Technology",
       "source_weight": 80,
-      "published": "2026-12-03T23:20:01",
+      "published": "2026-12-04T10:20:01",
       "score": 80
     },
     {
-      "title": "Reinforcing 3D-printed titanium with rare-earth oxides: A path to stronger turbine blades",
-      "link": "https://techxplore.com/news/2026-12-3d-titanium-rare-earth-oxides.html",
-      "summary": "Researchers from Skoltech\u2014a VEB.RF Group institution\u2014have found a way to make 3D-printed titanium considerably stronger and more resistant to high-temperature oxidation by reinforcing it with rare-earth oxide particles. In laboratory tests, the approach increased the strength of commercially pure titanium by 30% to 80% and halved its oxidation, without making the metal brittle. The reinforced material is a potential candidate for gas turbine blades and other parts that need to be strong, light and oxidation-resistant. The study is published in the journal Materials & Design.",
+      "title": "Irregular spiderweb shape inspires highly sensitive robotic sensor design",
+      "link": "https://techxplore.com/news/2026-12-irregular-spiderweb-highly-sensitive-robotic.html",
+      "summary": "Researchers led by the Swiss Federal Technology Institute of Lausanne (EPFL), in collaboration with the University of Bristol in the U.K., have shown that spider webs are not only resilient but can also be powerful transmitters of information because of their shape. The study, published in the journal Advanced Science, used the interconnected, asymmetrical architecture of orb spider webs to design highly accurate sensors for detecting physical shape changes\u2014deformations\u2014caused by touch.",
       "source": "Phys.org \u2013 Technology",
       "source_weight": 80,
-      "published": "2026-12-03T21:40:04",
+      "published": "2026-12-04T09:40:06",
       "score": 80
     },
     {
-      "title": "Engineers find a cheaper way to pull carbon from the air",
-      "link": "https://techxplore.com/news/2026-12-cheaper-carbon-air.html",
-      "summary": "NAU engineers have designed a way to pull carbon dioxide out of the air using water and a vacuum instead of costly heat. Next, they're building a prototype.",
+      "title": "Teaching AI to get the joke: What cartoonists can teach machines about humor",
+      "link": "https://techxplore.com/news/2026-12-ai-cartoonists-machines-humor.html",
+      "summary": "What makes a cartoon funny? Recognizing an absurd situation, understanding a clever play on words or making an unexpected connection between an image and everyday experience?",
       "source": "Phys.org \u2013 Technology",
       "source_weight": 80,
-      "published": "2026-12-03T16:20:06",
+      "published": "2026-12-04T09:00:10",
       "score": 80
     },
     {
-      "title": "Computer scientists create 'reinforcement learning' model to prevent network failures",
-      "link": "https://techxplore.com/news/2026-12-scientists-network-failures.html",
-      "summary": "As artificial intelligence (AI) usage continues to grow exponentially, the machine learning behind some AI technology still has a severe limitation when dealing with complex systems: Methods for identifying potential points of failure, known as critical nodes, are typically designed for single use cases and are not generalizable.",
+      "title": "Egg-box-shaped interface allows solid-state batteries to deliver higher currents",
+      "link": "https://techxplore.com/news/2026-12-egg-interface-solid-state-batteries.html",
+      "summary": "Solid-state batteries contain a solid electrolyte instead of the liquid electrolytes found in conventional lithium-ion batteries. Solid-state batteries could be safer than their conventional counterparts and could store more energy despite a smaller size and lighter weight.",
       "source": "Phys.org \u2013 Technology",
       "source_weight": 80,
-      "published": "2026-12-03T16:00:03",
+      "published": "2026-12-04T08:40:08",
       "score": 80
     },
     {
-      "title": "Creative industries tell UK government to force AI firms to reveal training data",
-      "link": "https://techxplore.com/news/2026-12-creative-industries-uk-ai-firms.html",
-      "summary": "Writers, artists and performers in the U.K. still have little or no idea how their work is being used to train generative AI, with the vast majority yet to grant permission or receive fair\u2014if any\u2014payment, a new Cambridge University report suggests.",
+      "title": "First portion of NASA hybrid jet engine project yields successes",
+      "link": "https://techxplore.com/news/2026-12-portion-nasa-hybrid-jet-yields.html",
+      "summary": "For years, NASA has worked with industry partners to enable a hybrid aircraft engine that runs more efficiently than modern best-in-class engines. Now, with the work at the halfway point, NASA is entering a new phase of its push to bring the technology to market as quickly as possible.",
       "source": "Phys.org \u2013 Technology",
       "source_weight": 80,
-      "published": "2026-12-03T15:30:03",
+      "published": "2026-12-04T08:40:01",
       "score": 80
     },
     {
-      "title": "Wood waste turned into recyclable boards that rival PVC in bending tests",
-      "link": "https://techxplore.com/news/2026-12-wood-recyclable-boards-rival-pvc.html",
-      "summary": "Researchers from the Faculty of Forestry & Environmental Stewardship (FES) at UBC have developed a method that turns wood waste into a strong, dense and recyclable material, offering a sustainable alternative to some engineered wood products.",
+      "title": "Researchers show how to design more accessible AI",
+      "link": "https://techxplore.com/news/2026-12-accessible-ai.html",
+      "summary": "Artificial intelligence (AI) is embedded in everything from map apps to classroom learning tools. But who is that AI built for? Blind and visually impaired (BVI) users are often left out of the design process, but new Georgia Tech research puts their perspectives at the center.",
       "source": "Phys.org \u2013 Technology",
       "source_weight": 80,
-      "published": "2026-12-03T15:00:09",
+      "published": "2026-12-04T08:00:01",
       "score": 80
     },
     {
-      "title": "Water-based formulation turns lignin into electronic ink for wearable health sensors",
-      "link": "https://techxplore.com/news/2026-12-based-lignin-electronic-ink-wearable.html",
-      "summary": "A Purdue University team is bringing together sustainable manufacturing, biomass upcycling and wearable health sensors. The researchers have developed a scalable, patent-pending, water-based formulation that turns lignin, an abundant byproduct of papermaking, into printable ink for wearable sensors, which have applications in fields like health care, sports and fitness, workplace safety, and human-machine interaction. The work could give biomass producers a higher-value use for lignin and offer electronics manufacturers a new material for wearable sensing films.",
+      "title": "Study uncovers the causes of testing bias in GaN betavoltaic cells",
+      "link": "https://techxplore.com/news/2026-12-uncovers-bias-gan-betavoltaic-cells.html",
+      "summary": "A study published in Applied Physics Letters has identified the main causes of testing bias in GaN-based betavoltaic cells under electron-beam irradiation. The study was led by Professor Han Yuncheng at the Institute of Nuclear Energy Safety Technology (INEST) at the Hefei Institutes of Physical Science (HFIPS) of the Chinese Academy of Sciences (CAS), together with collaborators from East China University of Technology, Air Force Engineering University and the Institute of Semiconductors of the CAS.",
       "source": "Phys.org \u2013 Technology",
       "source_weight": 80,
-      "published": "2026-12-03T14:40:04",
+      "published": "2026-12-04T07:40:02",
       "score": 80
     }
   ],
@@ -542,53 +542,6 @@
         "source_weight": 100,
         "published": "2024-03-20T09:06:00-07:00",
         "score": 100
-      }
-    ],
-    "The Verge \u2013 AI": [
-      {
-        "title": "Anthropic, OpenAI, and others push for urgent upgrade to advanced encryption",
-        "link": "https://www.theverge.com/ai-artificial-intelligence/1049263/cisa-anthropic-openai-cryptographic-security-statement",
-        "summary": "An alliance of major US tech giants is calling for organizations to swiftly adopt advanced encryption standards across their systems, backing US government &#8204;guidance for bolstering protections in light of evolving threats posed by AI. The joint statement - issued by Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle - follows a warning from [&#8230;]",
-        "source": "The Verge \u2013 AI",
-        "source_weight": 85,
-        "published": "2026-12-03T05:28:30-05:00",
-        "score": 105
-      },
-      {
-        "title": "OpenAI slapped with a human rights complaint over its climate pollution",
-        "link": "https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate",
-        "summary": "OpenAI is failing to prevent \"human rights harms\" brought on by the effects of energy-hungry AI data centers on climate change, a new complaint filed with the United Nations Human Rights Council alleges. The complaint makes the case that OpenAI is \"failing to take adequate action to prevent or mitigate the human rights harms to [&#8230;]",
-        "source": "The Verge \u2013 AI",
-        "source_weight": 85,
-        "published": "2026-12-03T15:22:46-05:00",
-        "score": 95
-      },
-      {
-        "title": "Google has a new game-making tool for \u2018co-creation\u2019 with AI",
-        "link": "https://www.theverge.com/tech/1049659/google-pillowfort-labs-ai-experiment-gaming",
-        "summary": "Google is announcing a new experimental AI game-making tool called Pillowfort that's designed for \"co-creation with AI,\" according to a blog post. Pillowfort powered by the Gemini 4 model family, and lets people build, iterate on, and publish 2D and 3D games. Google says that studios including Ustwo (which is separate from Monument Valley developer [&#8230;]",
-        "source": "The Verge \u2013 AI",
-        "source_weight": 85,
-        "published": "2026-12-03T13:00:00-05:00",
-        "score": 95
-      },
-      {
-        "title": "My AI shopping agent failed me on Black Friday",
-        "link": "https://www.theverge.com/report/1049633/black-friday-cyber-monday-agentic-ai-shopping-test",
-        "summary": "Leading up to the holiday shopping season, tech companies have introduced consumer-facing bots that can read a person's email, browse the web, and supposedly make purchases on their behalf. The promise is that AI could search for items, go through the checkout process on retailers' sites, and autonomously complete purchases once a human user approves [&#8230;]",
-        "source": "The Verge \u2013 AI",
-        "source_weight": 85,
-        "published": "2026-12-03T12:42:52-05:00",
-        "score": 95
-      },
-      {
-        "title": "Silicon Valley, is this your king?",
-        "link": "https://www.theverge.com/ai-artificial-intelligence/1050049/jensen-huang-disastrous-performance-congress",
-        "summary": "You know, I was told by a lot of AI-boosters that Jensen Huang was an indispensable genius, that Nvidia - no, the entire AI industry - couldn't possibly do without him, that he was ferociously competent and had negotiated supply chain deals no one else possibly could. And what I saw in the Senate Banking [&#8230;]",
-        "source": "The Verge \u2013 AI",
-        "source_weight": 85,
-        "published": "2026-12-03T18:15:00-05:00",
-        "score": 85
       }
     ],
     "ScienceDaily \u2013 AI": [
@@ -667,6 +620,15 @@
         "score": 100
       },
       {
+        "title": "Aikido quadruples its valuation to $4B, becoming Europe\u2019s most valuable cybersecurity startup",
+        "link": "https://techcrunch.com/2026/12/03/aikido-quadruples-its-valuation-to-4b-becoming-europes-most-valuable-cybersecurity-startup/",
+        "summary": "Aikido's revenue has grown 400% in 10 months to about $100 million.",
+        "source": "TechCrunch \u2013 AI",
+        "source_weight": 90,
+        "published": "2026-12-03T16:27:49+00:00",
+        "score": 100
+      },
+      {
         "title": "Warren tears into Nvidia\u2019s Huang over China chip sales and Trump ties",
         "link": "https://techcrunch.com/2026/12/03/warren-tears-into-nvidias-huang-over-china-chip-sales-and-trump-ties/",
         "summary": "Sen. Elizabeth Warren (D-MA) slammed Nvidia CEO Jensen Huang over China chip sales, alleged deception, and ties to the Trump administration, framing the controversy as a national security and political corruption scandal.",
@@ -674,61 +636,99 @@
         "source_weight": 90,
         "published": "2026-12-03T15:48:02+00:00",
         "score": 100
+      }
+    ],
+    "The Verge \u2013 AI": [
+      {
+        "title": "OpenAI slapped with a human rights complaint over its climate pollution",
+        "link": "https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate",
+        "summary": "OpenAI is failing to prevent \"human rights harms\" brought on by the effects of energy-hungry AI data centers on climate change, a new complaint filed with the United Nations Human Rights Council alleges. The complaint makes the case that OpenAI is \"failing to take adequate action to prevent or mitigate the human rights harms to [&#8230;]",
+        "source": "The Verge \u2013 AI",
+        "source_weight": 85,
+        "published": "2026-12-03T15:22:46-05:00",
+        "score": 95
       },
       {
-        "title": "Dew\u2019s new web browser is an Arc alternative with AI agents",
-        "link": "https://techcrunch.com/2026/12/03/dews-new-web-browser-is-an-arc-alternative-featuring-ai-agents/",
-        "summary": "Dew's new browser, an Arc alternative with AI agents, is available only on Mac with support for Linux and Windows planned.",
-        "source": "TechCrunch \u2013 AI",
-        "source_weight": 90,
-        "published": "2026-12-03T15:17:42+00:00",
-        "score": 100
+        "title": "Google has a new game-making tool for \u2018co-creation\u2019 with AI",
+        "link": "https://www.theverge.com/tech/1049659/google-pillowfort-labs-ai-experiment-gaming",
+        "summary": "Google is announcing a new experimental AI game-making tool called Pillowfort that's designed for \"co-creation with AI,\" according to a blog post. Pillowfort powered by the Gemini 4 model family, and lets people build, iterate on, and publish 2D and 3D games. Google says that studios including Ustwo (which is separate from Monument Valley developer [&#8230;]",
+        "source": "The Verge \u2013 AI",
+        "source_weight": 85,
+        "published": "2026-12-03T13:00:00-05:00",
+        "score": 95
+      },
+      {
+        "title": "My AI shopping agent failed me on Black Friday",
+        "link": "https://www.theverge.com/report/1049633/black-friday-cyber-monday-agentic-ai-shopping-test",
+        "summary": "Leading up to the holiday shopping season, tech companies have introduced consumer-facing bots that can read a person's email, browse the web, and supposedly make purchases on their behalf. The promise is that AI could search for items, go through the checkout process on retailers' sites, and autonomously complete purchases once a human user approves [&#8230;]",
+        "source": "The Verge \u2013 AI",
+        "source_weight": 85,
+        "published": "2026-12-03T12:42:52-05:00",
+        "score": 95
+      },
+      {
+        "title": "DoorDash systems were hacked using \u2018automated AI tools\u2019",
+        "link": "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach",
+        "summary": "DoorDash has revealed a data breach that exposed the address and contact information of its users after being hit by a cyberattack in November. According to the notice released by DoorDash, hackers accessed its systems using automated AI tools, and users who have had their information exposed have been directly contacted. \"The user data impacted [&#8230;]",
+        "source": "The Verge \u2013 AI",
+        "source_weight": 85,
+        "published": "2026-12-04T08:57:34-05:00",
+        "score": 85
+      },
+      {
+        "title": "AI video can now reframe reality, making it harder than ever to tell what\u2019s real",
+        "link": "https://www.theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat",
+        "summary": "AI-generated video isn't real. But how would you feel about a video that started with real footage, showed you real people, but also presented them from fake camera angles? In 2026, that's not a hypothetical idea. The latest video tools can use actual footage shot in the real world to anchor the video they create, [&#8230;]",
+        "source": "The Verge \u2013 AI",
+        "source_weight": 85,
+        "published": "2026-12-04T07:00:00-05:00",
+        "score": 85
       }
     ],
     "Phys.org \u2013 Technology": [
       {
-        "title": "Pulsed charging method helps lithium metal batteries heal themselves",
-        "link": "https://techxplore.com/news/2026-12-pulsed-method-lithium-metal-batteries.html",
-        "summary": "What if charging a battery could heal it rather than harm it? Researchers at The University of Texas at Austin have developed a new charging process that could help next-generation batteries last longer by reversing some of the damage that builds up during everyday use and charging. The process may also help advance a promising class of batteries that can power a device for much longer.",
+        "title": "Australia has a plan for quantum-safe security: But how do we know if it's working?",
+        "link": "https://techxplore.com/news/2026-12-australia-quantum-safe.html",
+        "summary": "UNSW Sydney researchers have launched the Australian PQC Observatory, which scans more than 250,000 Australian domains every month to measure whether their websites and email services are using quantum-resistant protections.",
         "source": "Phys.org \u2013 Technology",
         "source_weight": 80,
-        "published": "2026-12-03T16:40:04",
+        "published": "2026-12-04T09:20:07",
         "score": 90
       },
       {
-        "title": "Remotely operated water-driven robotic hand combines strength and flexibility",
-        "link": "https://techxplore.com/news/2026-12-remotely-driven-robotic-combines-strength.html",
-        "summary": "A research team has developed a human-sized robotic hand operated remotely through long, narrow water-filled tubes. The hand combines firm grasping with an adjustable response to external movement, without sensors or active electronics on the hand itself. The study has been accepted for presentation at the 2026 IEEE-RAS 25th International Conference on Humanoid Robots (Humanoids 2026) and is published on the arXiv preprint server.",
+        "title": "Europe's clean energy transition could increase blackout risks, but those risks can be mitigated by securing the grid",
+        "link": "https://techxplore.com/news/2026-12-europe-energy-transition-blackout-mitigated.html",
+        "summary": "Wind turbines and solar panels are key to a clean energy future, but generating greener electricity is only half of the challenge. Reporting in the journal Joule, researchers found that Europe's power grid could become more vulnerable to blackouts as it approaches zero carbon emissions. But an investment of \u20ac1.1 billion to \u20ac2.5 billion annually in power grid stability and transmission infrastructure could reduce the risks.",
         "source": "Phys.org \u2013 Technology",
         "source_weight": 80,
-        "published": "2026-12-04T00:00:04",
+        "published": "2026-12-04T11:00:11",
         "score": 80
       },
       {
-        "title": "How knowing whether the car ahead is moving helps physicists predict traffic flow more accurately",
-        "link": "https://techxplore.com/news/2026-12-car-physicists-traffic-accurately.html",
-        "summary": "You're stuck in a traffic jam on the highway. The line inches forward in fits and starts. As you wait for the car in front to finally get moving, you're already keeping an eye on a detail that was missing from one of the methods physicists use to study traffic jams.",
+        "title": "Passenger transport scientists use AI to accelerate decarbonization research",
+        "link": "https://techxplore.com/news/2026-12-passenger-scientists-ai-decarbonization.html",
+        "summary": "Researchers at Heriot-Watt University in Edinburgh are using artificial intelligence to help build passenger transport simulators that more closely resemble human behavior.",
         "source": "Phys.org \u2013 Technology",
         "source_weight": 80,
-        "published": "2026-12-04T00:00:01",
+        "published": "2026-12-04T10:40:08",
         "score": 80
       },
       {
-        "title": "Biosynthetic fuel gives a boost to the US Navy",
-        "link": "https://techxplore.com/news/2026-12-biosynthetic-fuel-boost-navy.html",
-        "summary": "On June 24, researchers at the Naval Air Warfare Center, Weapons Division (NAWCWD), conducted a test flight with a Class III VTOL drone powered with high-performance fuel derived from biological sources.",
+        "title": "Can AI replace the crowd for ideas? Research finds human experience still matters",
+        "link": "https://techxplore.com/news/2026-12-ai-crowd-ideas-human.html",
+        "summary": "When a company wants to know what its customers want next, it can ask them. For years, firms such as Dell and Salesforce have run online idea boards where users suggest product features they wish existed. The approach, called innovation crowdsourcing, works because the people who use a product know best what frustrates them.",
         "source": "Phys.org \u2013 Technology",
         "source_weight": 80,
-        "published": "2026-12-03T23:20:01",
+        "published": "2026-12-04T10:20:01",
         "score": 80
       },
       {
-        "title": "Reinforcing 3D-printed titanium with rare-earth oxides: A path to stronger turbine blades",
-        "link": "https://techxplore.com/news/2026-12-3d-titanium-rare-earth-oxides.html",
-        "summary": "Researchers from Skoltech\u2014a VEB.RF Group institution\u2014have found a way to make 3D-printed titanium considerably stronger and more resistant to high-temperature oxidation by reinforcing it with rare-earth oxide particles. In laboratory tests, the approach increased the strength of commercially pure titanium by 30% to 80% and halved its oxidation, without making the metal brittle. The reinforced material is a potential candidate for gas turbine blades and other parts that need to be strong, light and oxidation-resistant. The study is published in the journal Materials & Design.",
+        "title": "Irregular spiderweb shape inspires highly sensitive robotic sensor design",
+        "link": "https://techxplore.com/news/2026-12-irregular-spiderweb-highly-sensitive-robotic.html",
+        "summary": "Researchers led by the Swiss Federal Technology Institute of Lausanne (EPFL), in collaboration with the University of Bristol in the U.K., have shown that spider webs are not only resilient but can also be powerful transmitters of information because of their shape. The study, published in the journal Advanced Science, used the interconnected, asymmetrical architecture of orb spider webs to design highly accurate sensors for detecting physical shape changes\u2014deformations\u2014caused by touch.",
         "source": "Phys.org \u2013 Technology",
         "source_weight": 80,
-        "published": "2026-12-03T21:40:04",
+        "published": "2026-12-04T09:40:06",
         "score": 80
       }
     ]
