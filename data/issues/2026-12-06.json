@@ -1,0 +1,736 @@
+{
+  "generated_at": "2026-12-06T14:02:54.230320",
+  "issue_date": "2026-12-06",
+  "topic_of_week": "OpenAI",
+  "top_terms": [
+    [
+      "OpenAI",
+      12
+    ],
+    [
+      "NVIDIA",
+      9
+    ],
+    [
+      "Anthropic",
+      4
+    ],
+    [
+      "agent",
+      3
+    ],
+    [
+      "Google",
+      3
+    ],
+    [
+      "Quantum",
+      3
+    ],
+    [
+      "IBM",
+      2
+    ],
+    [
+      "Generative AI",
+      1
+    ],
+    [
+      "large language model",
+      1
+    ],
+    [
+      "Gemini",
+      1
+    ]
+  ],
+  "articles": [
+    {
+      "title": "Generative AI to quantify uncertainty in weather forecasting",
+      "link": "http://blog.research.google/2024/03/generative-ai-to-quantify-uncertainty.html",
+      "summary": "",
+      "source": "Google AI Blog",
+      "source_weight": 100,
+      "published": "2024-03-29T11:03:00-07:00",
+      "score": 110
+    },
+    {
+      "title": "Talk like a graph: Encoding graphs for large language models",
+      "link": "http://blog.research.google/2024/03/talk-like-graph-encoding-graphs-for.html",
+      "summary": "",
+      "source": "Google AI Blog",
+      "source_weight": 100,
+      "published": "2024-03-12T14:15:00-07:00",
+      "score": 110
+    },
+    {
+      "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities \u2018aren\u2019t an immediate threat\u2019",
+      "link": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+      "summary": "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies.",
+      "source": "TechCrunch \u2013 AI",
+      "source_weight": 90,
+      "published": "2026-12-05T20:22:40+00:00",
+      "score": 110
+    },
+    {
+      "title": "OpenAI and Anthropic found \u2018weaknesses\u2019 in internet cryptography",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
+      "summary": "OpenAI and Anthropic released a joint statement saying they had separately identified weaknesses in the cryptography that underlies internet security. These flaws are baked into the mathematics of our current cryptographic systems. The companies say they immediately disclosed these weaknesses to the US government and acknowledged that they were the \"frontier SI companies\" referred to [&#8230;]",
+      "source": "The Verge \u2013 AI",
+      "source_weight": 85,
+      "published": "2026-12-05T14:49:32-05:00",
+      "score": 105
+    },
+    {
+      "title": "IBM quantum computer solves problem classical computers can\u2019t in just 15 minutes",
+      "link": "https://www.sciencedaily.com/releases/2026/11/261123231244.htm",
+      "summary": "IBM and University of Chicago researchers have demonstrated that a quantum computer can complete an extraordinarily complex calculation in just 15 minutes, beyond the practical reach of leading classical computing methods. A novel error-detection technique also allows scientists to establish confidence in the accuracy of the results, overcoming a major hurdle in quantum computing.",
+      "source": "ScienceDaily \u2013 AI",
+      "source_weight": 85,
+      "published": "2026-11-23T23:46:12",
+      "score": 105
+    },
+    {
+      "title": "AutoBNN: Probabilistic time series forecasting with compositional bayesian neural networks",
+      "link": "http://blog.research.google/2024/03/autobnn-probabilistic-time-series.html",
+      "summary": "",
+      "source": "Google AI Blog",
+      "source_weight": 100,
+      "published": "2024-03-28T13:53:00-07:00",
+      "score": 100
+    },
+    {
+      "title": "Computer-aided diagnosis for lung cancer screening",
+      "link": "http://blog.research.google/2024/03/computer-aided-diagnosis-for-lung.html",
+      "summary": "",
+      "source": "Google AI Blog",
+      "source_weight": 100,
+      "published": "2024-03-20T13:54:00-07:00",
+      "score": 100
+    },
+    {
+      "title": "Using AI to expand global access to reliable flood forecasts",
+      "link": "http://blog.research.google/2024/03/using-ai-to-expand-global-access-to.html",
+      "summary": "",
+      "source": "Google AI Blog",
+      "source_weight": 100,
+      "published": "2024-03-20T09:06:00-07:00",
+      "score": 100
+    },
+    {
+      "title": "ScreenAI: A visual language model for UI and visually-situated language understanding",
+      "link": "http://blog.research.google/2024/03/screenai-visual-language-model-for-ui.html",
+      "summary": "",
+      "source": "Google AI Blog",
+      "source_weight": 100,
+      "published": "2024-03-19T13:15:00-07:00",
+      "score": 100
+    },
+    {
+      "title": "SCIN: A new resource for representative dermatology images",
+      "link": "http://blog.research.google/2024/03/scin-new-resource-for-representative.html",
+      "summary": "",
+      "source": "Google AI Blog",
+      "source_weight": 100,
+      "published": "2024-03-19T08:00:00-07:00",
+      "score": 100
+    },
+    {
+      "title": "MELON: Reconstructing 3D objects from images with unknown poses",
+      "link": "http://blog.research.google/2024/03/melon-reconstructing-3d-objects-from.html",
+      "summary": "",
+      "source": "Google AI Blog",
+      "source_weight": 100,
+      "published": "2024-03-18T11:41:00-07:00",
+      "score": 100
+    },
+    {
+      "title": "HEAL: A framework for health equity assessment of machine learning performance",
+      "link": "http://blog.research.google/2024/03/heal-framework-for-health-equity.html",
+      "summary": "",
+      "source": "Google AI Blog",
+      "source_weight": 100,
+      "published": "2024-03-15T11:22:00-07:00",
+      "score": 100
+    },
+    {
+      "title": "Cappy: Outperforming and boosting large multi-task language models with a small scorer",
+      "link": "http://blog.research.google/2024/03/cappy-outperforming-and-boosting-large.html",
+      "summary": "",
+      "source": "Google AI Blog",
+      "source_weight": 100,
+      "published": "2024-03-14T12:38:00-07:00",
+      "score": 100
+    },
+    {
+      "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
+      "link": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
+      "summary": "Explaining why its quarterly report is late, the company pointed to a problem with the \"tone at the top.\"",
+      "source": "TechCrunch \u2013 AI",
+      "source_weight": 90,
+      "published": "2026-12-05T01:29:08+00:00",
+      "score": 100
+    },
+    {
+      "title": "OpenAI\u2019s annualized revenue reportedly hovers at $50B",
+      "link": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
+      "summary": "Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving.",
+      "source": "TechCrunch \u2013 AI",
+      "source_weight": 90,
+      "published": "2026-12-05T00:14:47+00:00",
+      "score": 100
+    },
+    {
+      "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
+      "link": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
+      "summary": "OpenAI's pilot for hosting independent evaluators in its lab is already running into complaints.",
+      "source": "TechCrunch \u2013 AI",
+      "source_weight": 90,
+      "published": "2026-12-04T21:02:42+00:00",
+      "score": 100
+    },
+    {
+      "title": "Jensen Huang\u2019s testimony has made Nvidia\u2019s mess a lot bigger",
+      "link": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/",
+      "summary": "Jensen Huang went to Capitol Hill to shut down a chip-smuggling story and it had the opposite effect.",
+      "source": "TechCrunch \u2013 AI",
+      "source_weight": 90,
+      "published": "2026-12-04T18:52:15+00:00",
+      "score": 100
+    },
+    {
+      "title": "Nvidia CEO Jensen Huang\u2019s credibility takes a beating in the Senate",
+      "link": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
+      "summary": "Senators from both parties challenged Nvidia CEO Jensen Huang\u2019s credibility, pressing him on chip smuggling to China, his relationship with Trump, and his affair with a former Megaspeed executive.",
+      "source": "TechCrunch \u2013 AI",
+      "source_weight": 90,
+      "published": "2026-12-04T00:35:52+00:00",
+      "score": 100
+    },
+    {
+      "title": "OpenAI slapped with a human rights complaint over its climate pollution",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate",
+      "summary": "OpenAI is failing to prevent \"human rights harms\" brought on by the effects of energy-hungry AI data centers on climate change, a new complaint filed with the United Nations Human Rights Council alleges. The complaint makes the case that OpenAI is \"failing to take adequate action to prevent or mitigate the human rights harms to [&#8230;]",
+      "source": "The Verge \u2013 AI",
+      "source_weight": 85,
+      "published": "2026-12-03T15:22:46-05:00",
+      "score": 95
+    },
+    {
+      "title": "Google has a new game-making tool for \u2018co-creation\u2019 with AI",
+      "link": "https://www.theverge.com/tech/1049659/google-pillowfort-labs-ai-experiment-gaming",
+      "summary": "Google is announcing a new experimental AI game-making tool called Pillowfort that's designed for \"co-creation with AI,\" according to a blog post. Pillowfort powered by the Gemini 4 model family, and lets people build, iterate on, and publish 2D and 3D games. Google says that studios including Ustwo (which is separate from Monument Valley developer [&#8230;]",
+      "source": "The Verge \u2013 AI",
+      "source_weight": 85,
+      "published": "2026-12-03T13:00:00-05:00",
+      "score": 95
+    },
+    {
+      "title": "YouTube says it\u2019s cutting off \u2018fully AI\u2019 tracks from subscription payouts",
+      "link": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
+      "summary": "YouTube stopped short of removing or fully demonetizing AI-generated music.",
+      "source": "TechCrunch \u2013 AI",
+      "source_weight": 90,
+      "published": "2026-12-05T18:51:03+00:00",
+      "score": 90
+    },
+    {
+      "title": "Jensen Huang does not recall",
+      "link": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/",
+      "summary": "Nvidia CEO Jensen Huang said, \u201cI do not recall\u201d 138 times and \u201cI don\u2019t know\u201d 122 times during his closed door congressional testimony.",
+      "source": "TechCrunch \u2013 AI",
+      "source_weight": 90,
+      "published": "2026-12-05T16:45:11+00:00",
+      "score": 90
+    },
+    {
+      "title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
+      "link": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
+      "summary": "You want chips? TSMC is going to pour another $100 billion into its  new Arizona chip factory.",
+      "source": "TechCrunch \u2013 AI",
+      "source_weight": 90,
+      "published": "2026-12-04T22:07:35+00:00",
+      "score": 90
+    },
+    {
+      "title": "The biggest obstacle to runaway AI is paying for compute",
+      "link": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/",
+      "summary": "A surprisingly mundane obstacle may be keeping AI agents from spreading unchecked: finding and paying for the computing power they need to survive.",
+      "source": "TechCrunch \u2013 AI",
+      "source_weight": 90,
+      "published": "2026-12-04T13:00:00+00:00",
+      "score": 90
+    },
+    {
+      "title": "Amazon bets on trust to get businesses using AI agents",
+      "link": "https://techxplore.com/news/2026-12-amazon-businesses-ai-agents.html",
+      "summary": "Tech companies are promising that AI agents can now handle almost any task, but security worries are keeping many businesses from trusting them with real responsibility.",
+      "source": "Phys.org \u2013 Technology",
+      "source_weight": 80,
+      "published": "2026-12-05T07:00:01",
+      "score": 90
+    },
+    {
+      "title": "OpenAI finances under pressure ahead of planned IPO: Reports",
+      "link": "https://techxplore.com/news/2026-12-openai-pressure-ipo.html",
+      "summary": "OpenAI has told employees to prioritize projects that bring in revenue in the near term rather than grow its user base, as the ChatGPT maker faces financial challenges ahead of a planned initial public offering next year, U.S. media reported.",
+      "source": "Phys.org \u2013 Technology",
+      "source_weight": 80,
+      "published": "2026-12-05T06:20:01",
+      "score": 90
+    },
+    {
+      "title": "Nvidia finds control failures tied to Huang probe, delays quarterly report",
+      "link": "https://techxplore.com/news/2026-12-nvidia-failures-huang-probe-delays.html",
+      "summary": "Nvidia said Friday it had found \"material weaknesses\" in its internal financial controls linked to undisclosed relationships involving chief executive Jensen Huang and a former top sales executive.",
+      "source": "Phys.org \u2013 Technology",
+      "source_weight": 80,
+      "published": "2026-12-05T06:00:04",
+      "score": 90
+    },
+    {
+      "title": "Brooklyn art space faces backlash after hosting Palantir holiday party",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party",
+      "summary": "Pioneer Works, a non-profit arts venue in Red Hook, Brooklyn, is facing intense backlash and has been forced to apologize after hosting Palantir's holiday party. Dozens of artists, including residents like DJ Haram, have spoken out against Pioneer Works. And it was forced to cancel its Press Play literary arts festival, and a security guard [&#8230;]",
+      "source": "The Verge \u2013 AI",
+      "source_weight": 85,
+      "published": "2026-12-05T17:46:47-05:00",
+      "score": 85
+    },
+    {
+      "title": "How to train your robot, with Odyssey CEO Oliver Cameron",
+      "link": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation",
+      "summary": "We have a fun episode of Decoder today \u2014 a live taping we did at the AWS re:Invent conference with Oliver Cameron. He\u2019s the CEO of Odyssey, an AI company building what are known as world models that can control robots and other mechanical devices in the real world. Oliver spent years working on self-driving [&#8230;]",
+      "source": "The Verge \u2013 AI",
+      "source_weight": 85,
+      "published": "2026-12-05T10:00:00-05:00",
+      "score": 85
+    },
+    {
+      "title": "Trump is flip-flopping on Jensen Huang \u2014 or is he?",
+      "link": "https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth",
+      "summary": "President Donald Trump is sticking by embattled Nvidia CEO Jensen Huang - for now. Friday morning, after Huang's two-day grilling before the Senate Banking Committee, Trump told reporters that he came away from the hearings thinking there had been \"nothing criminal, certainly.\" Just one day earlier, Trump told The New York Times that \"Republicans should [&#8230;]",
+      "source": "The Verge \u2013 AI",
+      "source_weight": 85,
+      "published": "2026-12-04T13:45:03-05:00",
+      "score": 85
+    },
+    {
+      "title": "DoorDash systems were hacked using \u2018automated AI tools\u2019",
+      "link": "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach",
+      "summary": "DoorDash has revealed a data breach that exposed the address and contact information of its users after being hit by a cyberattack in November. According to the notice released by DoorDash, hackers accessed its systems using \"automated AI tools,\" and users who have had their information exposed have been directly contacted. \"The user data impacted [&#8230;]",
+      "source": "The Verge \u2013 AI",
+      "source_weight": 85,
+      "published": "2026-12-04T08:57:34-05:00",
+      "score": 85
+    },
+    {
+      "title": "AI video can now reframe reality, making it harder than ever to tell what\u2019s real",
+      "link": "https://www.theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat",
+      "summary": "AI-generated video isn't real. But how would you feel about a video that started with real footage, showed you real people, but also presented them from fake camera angles? In 2026, that's not a hypothetical idea. The latest video tools can use actual footage shot in the real world to anchor the video they create, [&#8230;]",
+      "source": "The Verge \u2013 AI",
+      "source_weight": 85,
+      "published": "2026-12-04T07:00:00-05:00",
+      "score": 85
+    },
+    {
+      "title": "Silicon Valley, is this your king?",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1050049/jensen-huang-disastrous-performance-congress",
+      "summary": "You know, I was told by a lot of AI-boosters that Jensen Huang was an indispensable genius, that Nvidia - no, the entire AI industry - couldn't possibly do without him, that he was ferociously competent and had negotiated supply chain deals no one else possibly could. And what I saw in the Senate Banking [&#8230;]",
+      "source": "The Verge \u2013 AI",
+      "source_weight": 85,
+      "published": "2026-12-03T18:15:00-05:00",
+      "score": 85
+    },
+    {
+      "title": "Rumors of the encryption AI apocalypse keep coming",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1049852/encryption-ai-cracked-rumors",
+      "summary": "The warnings have become dire. \"Do not ignore this. Do not underestimate it,\" Cloudflare CEO Matthew Prince wrote on X. \"hearing \u2026 it's probably over for [Bitcoin],\" read a popular X post. More advanced encryption standards are needed \"as soon as possible,\" declared a group of some of the world's most powerful tech companies. Rumors [&#8230;]",
+      "source": "The Verge \u2013 AI",
+      "source_weight": 85,
+      "published": "2026-12-03T17:59:14-05:00",
+      "score": 85
+    },
+    {
+      "title": "A tiny electronic device that learns like the brain could transform AI",
+      "link": "https://www.sciencedaily.com/releases/2026/11/261129014725.htm",
+      "summary": "Researchers have developed brain-inspired electronic components that can process information, store memories, and adapt based on previous activity. The technology uses special oxide materials to mimic fundamental behaviors of neurons and synapses. A single nanoscale component can even perform three different electronic functions.",
+      "source": "ScienceDaily \u2013 AI",
+      "source_weight": 85,
+      "published": "2026-12-01T07:25:47",
+      "score": 85
+    },
+    {
+      "title": "AI reveals why deadly brain cancer may be so difficult to stop",
+      "link": "https://www.sciencedaily.com/releases/2026/11/261129014723.htm",
+      "summary": "A new AI-powered technology reveals how aggressive brain cancer cells change their shape and movement as they invade healthy tissue and respond to treatment. The findings could help scientists develop more effective ways to stop glioblastoma from spreading and returning.",
+      "source": "ScienceDaily \u2013 AI",
+      "source_weight": 85,
+      "published": "2026-12-02T07:25:20",
+      "score": 85
+    },
+    {
+      "title": "Yale scientists develop brain-computer interface that lets you play video games with your mind",
+      "link": "https://www.sciencedaily.com/releases/2026/11/261128193140.htm",
+      "summary": "Yale researchers have developed a technology that lets people control video games with their minds in less than an hour of training. The breakthrough works by tapping into the brain\u2019s natural activity patterns, dramatically accelerating learning compared with approaches that work against them. Scientists also discovered that the brain reorganizes itself as users master the technology.",
+      "source": "ScienceDaily \u2013 AI",
+      "source_weight": 85,
+      "published": "2026-12-02T06:57:59",
+      "score": 85
+    },
+    {
+      "title": "Princeton scientists build a computer with living brain cells that could transform AI",
+      "link": "https://www.sciencedaily.com/releases/2026/11/261128193125.htm",
+      "summary": "Princeton scientists have fused tens of thousands of living brain cells with microscopic electronics to create a new kind of biological computing device. The innovative 3D system successfully learned to distinguish different patterns of electrical signals, demonstrating the computing potential of living neurons. The technology could help researchers harness the brain\u2019s remarkable energy efficiency to develop more sustainable AI systems.",
+      "source": "ScienceDaily \u2013 AI",
+      "source_weight": 85,
+      "published": "2026-11-30T19:06:49",
+      "score": 85
+    },
+    {
+      "title": "What is a thought made of? Why human consciousness may be beyond AI\u2019s reach",
+      "link": "https://www.sciencedaily.com/releases/2026/11/261124055712.htm",
+      "summary": "A new theory suggests that the brain may chemically encode and retrieve memories rather than relying solely on electrical signals. Researchers propose that interactions between brain cells and their molecular surroundings could help explain the intimate connection between memory, emotion, and thought. Their findings challenge the assumption that increasingly powerful computers could eventually develop human-like consciousness.",
+      "source": "ScienceDaily \u2013 AI",
+      "source_weight": 85,
+      "published": "2026-11-25T04:30:54",
+      "score": 85
+    },
+    {
+      "title": "Strange new materials can crawl, walk, and dig like living creatures",
+      "link": "https://www.sciencedaily.com/releases/2026/11/261121221137.htm",
+      "summary": "Scientists have developed remarkable materials that can crawl, walk, and dig using their own internal energy, potentially paving the way for a new generation of autonomous soft robots. They also discovered that making individual components more active can paradoxically make the entire material less responsive, challenging a long-standing principle of engineering.",
+      "source": "ScienceDaily \u2013 AI",
+      "source_weight": 85,
+      "published": "2026-11-23T19:05:29",
+      "score": 85
+    },
+    {
+      "title": "AI may not work like the human brain after all, scientists discover",
+      "link": "https://www.sciencedaily.com/releases/2026/11/261120075701.htm",
+      "summary": "AI may not think like the human brain after all, according to a striking new discovery that challenges how scientists understand artificial intelligence. Researchers found that even AI models that closely predict brain activity may rely on internal processes the brain doesn't use, raising important questions about their reliability in neuroscience research.",
+      "source": "ScienceDaily \u2013 AI",
+      "source_weight": 85,
+      "published": "2026-11-21T10:24:58",
+      "score": 85
+    },
+    {
+      "title": "AI uncovers hidden bladder cancer warning signs years before diagnosis",
+      "link": "https://www.sciencedaily.com/releases/2026/11/261120075604.htm",
+      "summary": "Scientists have developed an AI tool that can uncover hidden warning signs of bladder cancer up to five years before diagnosis, identifying 85% of cases in a major study involving nearly 70,000 patients. By revealing subtle patterns that conventional screening misses, the technology could help doctors detect cancer earlier and spare patients unnecessary invasive procedures.",
+      "source": "ScienceDaily \u2013 AI",
+      "source_weight": 85,
+      "published": "2026-11-21T22:43:18",
+      "score": 85
+    },
+    {
+      "title": "Scientists tracked kids for 8 years. What they found about screen time was surprising",
+      "link": "https://www.sciencedaily.com/releases/2026/11/261116014725.htm",
+      "summary": "A surprising Finnish study found that children who spent more time using screens tended to have better cognitive processing abilities as teenagers, challenging the assumption that screen time is always harmful. Researchers suggest that what children do on screens may matter more than how much time they spend using them.",
+      "source": "ScienceDaily \u2013 AI",
+      "source_weight": 85,
+      "published": "2026-11-17T07:03:58",
+      "score": 85
+    },
+    {
+      "title": "Liquid-metal security device with a hidden thermal fingerprint resists physical and AI-based cloning",
+      "link": "https://techxplore.com/news/2026-12-liquid-metal-device-hidden-thermal.html",
+      "summary": "A counterfeiter may be able to copy the logo and appearance of a luxury handbag, but reproducing a hidden fingerprint that emerges only when heated is another matter. A KAIST research team led by professors Jae-Woong Jeong and Young Min Song from the School of Electrical Engineering has developed a security material that can be attached to products to verify their authenticity. Its fingerprint appears only when heated and changes over time. The material also generates decoy fingerprints, making it difficult for AI to identify and reproduce genuine authentication responses.",
+      "source": "Phys.org \u2013 Technology",
+      "source_weight": 80,
+      "published": "2026-12-05T10:00:04",
+      "score": 80
+    },
+    {
+      "title": "Why a cybersecurity scare sent bitcoin and other cryptocurrencies down sharply",
+      "link": "https://techxplore.com/news/2026-12-cybersecurity-bitcoin-cryptocurrencies-sharply.html",
+      "summary": "Bitcoin and other cryptocurrencies fell sharply this week after U.S. officials warned the math keeping them secure may not hold up forever.",
+      "source": "Phys.org \u2013 Technology",
+      "source_weight": 80,
+      "published": "2026-12-05T06:40:02",
+      "score": 80
+    },
+    {
+      "title": "Bitcoin tumbles below $50,000 as AI advances spread anxiety about the security of cryptocurrencies",
+      "link": "https://techxplore.com/news/2026-12-bitcoin-ai-advances-anxiety-cryptocurrencies.html",
+      "summary": "A sustained sell-off of cryptocurrencies continued Friday, and bitcoin dropped below $50,000 for the first time in three years as advances in artificial intelligence spread anxiety about digital security and cryptocurrency assets.",
+      "source": "Phys.org \u2013 Technology",
+      "source_weight": 80,
+      "published": "2026-12-05T05:34:15",
+      "score": 80
+    },
+    {
+      "title": "Digital twin could help robots blast rock more safely and precisely",
+      "link": "https://techxplore.com/news/2026-12-digital-twin-robots-blast-safely.html",
+      "summary": "Researchers have developed a digital-twin framework that could make robotic tunnel blasting safer, more precise and less reliant on human expertise, advancing the automation of underground construction.",
+      "source": "Phys.org \u2013 Technology",
+      "source_weight": 80,
+      "published": "2026-12-04T20:20:01",
+      "score": 80
+    },
+    {
+      "title": "Lab-grown muscles snap into robots to move grippers and arms",
+      "link": "https://techxplore.com/news/2026-12-lab-grown-muscles-snap-robots.html",
+      "summary": "Biology's innate ability to generate, regenerate and adapt has long inspired the field of engineering, driving decades of interdisciplinary advances from biomimetic robots to biocompatible medical devices. As the field evolves, some researchers have pivoted from design that synthetically replicates biology to design that directly leverages its efficiency by integrating real tissues with existing engineering systems. Now, there are devices made from living muscles that can crawl, swim, pump and grip. But living muscle can be challenging to grow and maintain in an artificial environment and hard to assemble onto functional robotic devices.",
+      "source": "Phys.org \u2013 Technology",
+      "source_weight": 80,
+      "published": "2026-12-04T13:40:03",
+      "score": 80
+    },
+    {
+      "title": "Researchers develop physics-informed AI for faster acoustic simulations",
+      "link": "https://techxplore.com/news/2026-12-physics-ai-faster-acoustic-simulations.html",
+      "summary": "Understanding how sound behaves under different operating conditions is essential for acoustic design, but repeated computer simulations can be time-consuming. Researchers at Jeonbuk National University have developed a machine-learning framework guided by the physical laws of sound propagation to predict how sound travels inside and around enclosed spaces. The framework can quickly predict how changes in sound frequency and source position affect sound propagation, helping engineers evaluate different conditions and develop quieter products.",
+      "source": "Phys.org \u2013 Technology",
+      "source_weight": 80,
+      "published": "2026-12-04T13:20:01",
+      "score": 80
+    },
+    {
+      "title": "AI trains microrobots to navigate simulated blood vessels in under 10 minutes",
+      "link": "https://techxplore.com/news/2026-12-ai-microrobots-simulated-blood-vessels.html",
+      "summary": "Microrobots have great potential in biomedicine. They could be used for targeted drug delivery and minimally invasive interventional treatment, but only if they can navigate precisely through intricate vascular networks. Manual operation is not intuitive, and the microrobots are easily lost during navigation, so stable and reliable autonomous navigation in clinical settings is crucial. At present, clinical development of learning-based microrobot navigation faces two major challenges: the long training times required by deep learning systems and the limited safety and transparency of \"black-box\" learning models.",
+      "source": "Phys.org \u2013 Technology",
+      "source_weight": 80,
+      "published": "2026-12-04T13:00:08",
+      "score": 80
+    }
+  ],
+  "by_source": {
+    "Google AI Blog": [
+      {
+        "title": "Generative AI to quantify uncertainty in weather forecasting",
+        "link": "http://blog.research.google/2024/03/generative-ai-to-quantify-uncertainty.html",
+        "summary": "",
+        "source": "Google AI Blog",
+        "source_weight": 100,
+        "published": "2024-03-29T11:03:00-07:00",
+        "score": 110
+      },
+      {
+        "title": "Talk like a graph: Encoding graphs for large language models",
+        "link": "http://blog.research.google/2024/03/talk-like-graph-encoding-graphs-for.html",
+        "summary": "",
+        "source": "Google AI Blog",
+        "source_weight": 100,
+        "published": "2024-03-12T14:15:00-07:00",
+        "score": 110
+      },
+      {
+        "title": "AutoBNN: Probabilistic time series forecasting with compositional bayesian neural networks",
+        "link": "http://blog.research.google/2024/03/autobnn-probabilistic-time-series.html",
+        "summary": "",
+        "source": "Google AI Blog",
+        "source_weight": 100,
+        "published": "2024-03-28T13:53:00-07:00",
+        "score": 100
+      },
+      {
+        "title": "Computer-aided diagnosis for lung cancer screening",
+        "link": "http://blog.research.google/2024/03/computer-aided-diagnosis-for-lung.html",
+        "summary": "",
+        "source": "Google AI Blog",
+        "source_weight": 100,
+        "published": "2024-03-20T13:54:00-07:00",
+        "score": 100
+      },
+      {
+        "title": "Using AI to expand global access to reliable flood forecasts",
+        "link": "http://blog.research.google/2024/03/using-ai-to-expand-global-access-to.html",
+        "summary": "",
+        "source": "Google AI Blog",
+        "source_weight": 100,
+        "published": "2024-03-20T09:06:00-07:00",
+        "score": 100
+      }
+    ],
+    "TechCrunch \u2013 AI": [
+      {
+        "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities \u2018aren\u2019t an immediate threat\u2019",
+        "link": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+        "summary": "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies.",
+        "source": "TechCrunch \u2013 AI",
+        "source_weight": 90,
+        "published": "2026-12-05T20:22:40+00:00",
+        "score": 110
+      },
+      {
+        "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
+        "link": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
+        "summary": "Explaining why its quarterly report is late, the company pointed to a problem with the \"tone at the top.\"",
+        "source": "TechCrunch \u2013 AI",
+        "source_weight": 90,
+        "published": "2026-12-05T01:29:08+00:00",
+        "score": 100
+      },
+      {
+        "title": "OpenAI\u2019s annualized revenue reportedly hovers at $50B",
+        "link": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
+        "summary": "Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving.",
+        "source": "TechCrunch \u2013 AI",
+        "source_weight": 90,
+        "published": "2026-12-05T00:14:47+00:00",
+        "score": 100
+      },
+      {
+        "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
+        "link": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
+        "summary": "OpenAI's pilot for hosting independent evaluators in its lab is already running into complaints.",
+        "source": "TechCrunch \u2013 AI",
+        "source_weight": 90,
+        "published": "2026-12-04T21:02:42+00:00",
+        "score": 100
+      },
+      {
+        "title": "Jensen Huang\u2019s testimony has made Nvidia\u2019s mess a lot bigger",
+        "link": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/",
+        "summary": "Jensen Huang went to Capitol Hill to shut down a chip-smuggling story and it had the opposite effect.",
+        "source": "TechCrunch \u2013 AI",
+        "source_weight": 90,
+        "published": "2026-12-04T18:52:15+00:00",
+        "score": 100
+      }
+    ],
+    "The Verge \u2013 AI": [
+      {
+        "title": "OpenAI and Anthropic found \u2018weaknesses\u2019 in internet cryptography",
+        "link": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
+        "summary": "OpenAI and Anthropic released a joint statement saying they had separately identified weaknesses in the cryptography that underlies internet security. These flaws are baked into the mathematics of our current cryptographic systems. The companies say they immediately disclosed these weaknesses to the US government and acknowledged that they were the \"frontier SI companies\" referred to [&#8230;]",
+        "source": "The Verge \u2013 AI",
+        "source_weight": 85,
+        "published": "2026-12-05T14:49:32-05:00",
+        "score": 105
+      },
+      {
+        "title": "OpenAI slapped with a human rights complaint over its climate pollution",
+        "link": "https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate",
+        "summary": "OpenAI is failing to prevent \"human rights harms\" brought on by the effects of energy-hungry AI data centers on climate change, a new complaint filed with the United Nations Human Rights Council alleges. The complaint makes the case that OpenAI is \"failing to take adequate action to prevent or mitigate the human rights harms to [&#8230;]",
+        "source": "The Verge \u2013 AI",
+        "source_weight": 85,
+        "published": "2026-12-03T15:22:46-05:00",
+        "score": 95
+      },
+      {
+        "title": "Google has a new game-making tool for \u2018co-creation\u2019 with AI",
+        "link": "https://www.theverge.com/tech/1049659/google-pillowfort-labs-ai-experiment-gaming",
+        "summary": "Google is announcing a new experimental AI game-making tool called Pillowfort that's designed for \"co-creation with AI,\" according to a blog post. Pillowfort powered by the Gemini 4 model family, and lets people build, iterate on, and publish 2D and 3D games. Google says that studios including Ustwo (which is separate from Monument Valley developer [&#8230;]",
+        "source": "The Verge \u2013 AI",
+        "source_weight": 85,
+        "published": "2026-12-03T13:00:00-05:00",
+        "score": 95
+      },
+      {
+        "title": "Brooklyn art space faces backlash after hosting Palantir holiday party",
+        "link": "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party",
+        "summary": "Pioneer Works, a non-profit arts venue in Red Hook, Brooklyn, is facing intense backlash and has been forced to apologize after hosting Palantir's holiday party. Dozens of artists, including residents like DJ Haram, have spoken out against Pioneer Works. And it was forced to cancel its Press Play literary arts festival, and a security guard [&#8230;]",
+        "source": "The Verge \u2013 AI",
+        "source_weight": 85,
+        "published": "2026-12-05T17:46:47-05:00",
+        "score": 85
+      },
+      {
+        "title": "How to train your robot, with Odyssey CEO Oliver Cameron",
+        "link": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation",
+        "summary": "We have a fun episode of Decoder today \u2014 a live taping we did at the AWS re:Invent conference with Oliver Cameron. He\u2019s the CEO of Odyssey, an AI company building what are known as world models that can control robots and other mechanical devices in the real world. Oliver spent years working on self-driving [&#8230;]",
+        "source": "The Verge \u2013 AI",
+        "source_weight": 85,
+        "published": "2026-12-05T10:00:00-05:00",
+        "score": 85
+      }
+    ],
+    "ScienceDaily \u2013 AI": [
+      {
+        "title": "IBM quantum computer solves problem classical computers can\u2019t in just 15 minutes",
+        "link": "https://www.sciencedaily.com/releases/2026/11/261123231244.htm",
+        "summary": "IBM and University of Chicago researchers have demonstrated that a quantum computer can complete an extraordinarily complex calculation in just 15 minutes, beyond the practical reach of leading classical computing methods. A novel error-detection technique also allows scientists to establish confidence in the accuracy of the results, overcoming a major hurdle in quantum computing.",
+        "source": "ScienceDaily \u2013 AI",
+        "source_weight": 85,
+        "published": "2026-11-23T23:46:12",
+        "score": 105
+      },
+      {
+        "title": "A tiny electronic device that learns like the brain could transform AI",
+        "link": "https://www.sciencedaily.com/releases/2026/11/261129014725.htm",
+        "summary": "Researchers have developed brain-inspired electronic components that can process information, store memories, and adapt based on previous activity. The technology uses special oxide materials to mimic fundamental behaviors of neurons and synapses. A single nanoscale component can even perform three different electronic functions.",
+        "source": "ScienceDaily \u2013 AI",
+        "source_weight": 85,
+        "published": "2026-12-01T07:25:47",
+        "score": 85
+      },
+      {
+        "title": "AI reveals why deadly brain cancer may be so difficult to stop",
+        "link": "https://www.sciencedaily.com/releases/2026/11/261129014723.htm",
+        "summary": "A new AI-powered technology reveals how aggressive brain cancer cells change their shape and movement as they invade healthy tissue and respond to treatment. The findings could help scientists develop more effective ways to stop glioblastoma from spreading and returning.",
+        "source": "ScienceDaily \u2013 AI",
+        "source_weight": 85,
+        "published": "2026-12-02T07:25:20",
+        "score": 85
+      },
+      {
+        "title": "Yale scientists develop brain-computer interface that lets you play video games with your mind",
+        "link": "https://www.sciencedaily.com/releases/2026/11/261128193140.htm",
+        "summary": "Yale researchers have developed a technology that lets people control video games with their minds in less than an hour of training. The breakthrough works by tapping into the brain\u2019s natural activity patterns, dramatically accelerating learning compared with approaches that work against them. Scientists also discovered that the brain reorganizes itself as users master the technology.",
+        "source": "ScienceDaily \u2013 AI",
+        "source_weight": 85,
+        "published": "2026-12-02T06:57:59",
+        "score": 85
+      },
+      {
+        "title": "Princeton scientists build a computer with living brain cells that could transform AI",
+        "link": "https://www.sciencedaily.com/releases/2026/11/261128193125.htm",
+        "summary": "Princeton scientists have fused tens of thousands of living brain cells with microscopic electronics to create a new kind of biological computing device. The innovative 3D system successfully learned to distinguish different patterns of electrical signals, demonstrating the computing potential of living neurons. The technology could help researchers harness the brain\u2019s remarkable energy efficiency to develop more sustainable AI systems.",
+        "source": "ScienceDaily \u2013 AI",
+        "source_weight": 85,
+        "published": "2026-11-30T19:06:49",
+        "score": 85
+      }
+    ],
+    "Phys.org \u2013 Technology": [
+      {
+        "title": "Amazon bets on trust to get businesses using AI agents",
+        "link": "https://techxplore.com/news/2026-12-amazon-businesses-ai-agents.html",
+        "summary": "Tech companies are promising that AI agents can now handle almost any task, but security worries are keeping many businesses from trusting them with real responsibility.",
+        "source": "Phys.org \u2013 Technology",
+        "source_weight": 80,
+        "published": "2026-12-05T07:00:01",
+        "score": 90
+      },
+      {
+        "title": "OpenAI finances under pressure ahead of planned IPO: Reports",
+        "link": "https://techxplore.com/news/2026-12-openai-pressure-ipo.html",
+        "summary": "OpenAI has told employees to prioritize projects that bring in revenue in the near term rather than grow its user base, as the ChatGPT maker faces financial challenges ahead of a planned initial public offering next year, U.S. media reported.",
+        "source": "Phys.org \u2013 Technology",
+        "source_weight": 80,
+        "published": "2026-12-05T06:20:01",
+        "score": 90
+      },
+      {
+        "title": "Nvidia finds control failures tied to Huang probe, delays quarterly report",
+        "link": "https://techxplore.com/news/2026-12-nvidia-failures-huang-probe-delays.html",
+        "summary": "Nvidia said Friday it had found \"material weaknesses\" in its internal financial controls linked to undisclosed relationships involving chief executive Jensen Huang and a former top sales executive.",
+        "source": "Phys.org \u2013 Technology",
+        "source_weight": 80,
+        "published": "2026-12-05T06:00:04",
+        "score": 90
+      },
+      {
+        "title": "Liquid-metal security device with a hidden thermal fingerprint resists physical and AI-based cloning",
+        "link": "https://techxplore.com/news/2026-12-liquid-metal-device-hidden-thermal.html",
+        "summary": "A counterfeiter may be able to copy the logo and appearance of a luxury handbag, but reproducing a hidden fingerprint that emerges only when heated is another matter. A KAIST research team led by professors Jae-Woong Jeong and Young Min Song from the School of Electrical Engineering has developed a security material that can be attached to products to verify their authenticity. Its fingerprint appears only when heated and changes over time. The material also generates decoy fingerprints, making it difficult for AI to identify and reproduce genuine authentication responses.",
+        "source": "Phys.org \u2013 Technology",
+        "source_weight": 80,
+        "published": "2026-12-05T10:00:04",
+        "score": 80
+      },
+      {
+        "title": "Why a cybersecurity scare sent bitcoin and other cryptocurrencies down sharply",
+        "link": "https://techxplore.com/news/2026-12-cybersecurity-bitcoin-cryptocurrencies-sharply.html",
+        "summary": "Bitcoin and other cryptocurrencies fell sharply this week after U.S. officials warned the math keeping them secure may not hold up forever.",
+        "source": "Phys.org \u2013 Technology",
+        "source_weight": 80,
+        "published": "2026-12-05T06:40:02",
+        "score": 80
+      }
+    ]
+  }
+}
