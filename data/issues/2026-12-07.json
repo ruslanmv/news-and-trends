@@ -1,0 +1,736 @@
+{
+  "generated_at": "2026-12-07T16:30:25.989000",
+  "issue_date": "2026-12-07",
+  "topic_of_week": "OpenAI",
+  "top_terms": [
+    [
+      "OpenAI",
+      8
+    ],
+    [
+      "Anthropic",
+      6
+    ],
+    [
+      "NVIDIA",
+      4
+    ],
+    [
+      "Quantum",
+      3
+    ],
+    [
+      "Meta",
+      3
+    ],
+    [
+      "ChatGPT",
+      2
+    ],
+    [
+      "agent",
+      2
+    ],
+    [
+      "IBM",
+      2
+    ],
+    [
+      "Generative AI",
+      1
+    ],
+    [
+      "large language model",
+      1
+    ]
+  ],
+  "articles": [
+    {
+      "title": "Generative AI to quantify uncertainty in weather forecasting",
+      "link": "http://blog.research.google/2024/03/generative-ai-to-quantify-uncertainty.html",
+      "summary": "",
+      "source": "Google AI Blog",
+      "source_weight": 100,
+      "published": "2024-03-29T11:03:00-07:00",
+      "score": 110
+    },
+    {
+      "title": "Talk like a graph: Encoding graphs for large language models",
+      "link": "http://blog.research.google/2024/03/talk-like-graph-encoding-graphs-for.html",
+      "summary": "",
+      "source": "Google AI Blog",
+      "source_weight": 100,
+      "published": "2024-03-12T14:15:00-07:00",
+      "score": 110
+    },
+    {
+      "title": "OpenAI moves to dismiss school shooting lawsuits after judge rejects bid to seal ChatGPT conversations",
+      "link": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/",
+      "summary": "OpenAI seeks to dismiss the Tumbler Ridge school shooting lawsuits, denying legal responsibility days after a federal judge rejected its bid to keep excerpts of ChatGPT conversations under seal.",
+      "source": "TechCrunch \u2013 AI",
+      "source_weight": 90,
+      "published": "2026-12-07T15:47:33+00:00",
+      "score": 110
+    },
+    {
+      "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities \u2018aren\u2019t an immediate threat\u2019",
+      "link": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+      "summary": "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies.",
+      "source": "TechCrunch \u2013 AI",
+      "source_weight": 90,
+      "published": "2026-12-05T20:22:40+00:00",
+      "score": 110
+    },
+    {
+      "title": "OpenAI and Anthropic found \u2018weaknesses\u2019 in internet cryptography",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
+      "summary": "OpenAI and Anthropic released a joint statement saying they had separately identified weaknesses in the cryptography that underlies internet security. These flaws are baked into the mathematics of our current cryptographic systems. The companies say they immediately disclosed these weaknesses to the US government and acknowledged that they were the \"frontier SI companies\" referred to [&#8230;]",
+      "source": "The Verge \u2013 AI",
+      "source_weight": 85,
+      "published": "2026-12-05T14:49:32-05:00",
+      "score": 105
+    },
+    {
+      "title": "IBM quantum computer solves problem classical computers can\u2019t in just 15 minutes",
+      "link": "https://www.sciencedaily.com/releases/2026/11/261123231244.htm",
+      "summary": "IBM and University of Chicago researchers have demonstrated that a quantum computer can complete an extraordinarily complex calculation in just 15 minutes, beyond the practical reach of leading classical computing methods. A novel error-detection technique also allows scientists to establish confidence in the accuracy of the results, overcoming a major hurdle in quantum computing.",
+      "source": "ScienceDaily \u2013 AI",
+      "source_weight": 85,
+      "published": "2026-11-23T23:46:12",
+      "score": 105
+    },
+    {
+      "title": "AutoBNN: Probabilistic time series forecasting with compositional bayesian neural networks",
+      "link": "http://blog.research.google/2024/03/autobnn-probabilistic-time-series.html",
+      "summary": "",
+      "source": "Google AI Blog",
+      "source_weight": 100,
+      "published": "2024-03-28T13:53:00-07:00",
+      "score": 100
+    },
+    {
+      "title": "Computer-aided diagnosis for lung cancer screening",
+      "link": "http://blog.research.google/2024/03/computer-aided-diagnosis-for-lung.html",
+      "summary": "",
+      "source": "Google AI Blog",
+      "source_weight": 100,
+      "published": "2024-03-20T13:54:00-07:00",
+      "score": 100
+    },
+    {
+      "title": "Using AI to expand global access to reliable flood forecasts",
+      "link": "http://blog.research.google/2024/03/using-ai-to-expand-global-access-to.html",
+      "summary": "",
+      "source": "Google AI Blog",
+      "source_weight": 100,
+      "published": "2024-03-20T09:06:00-07:00",
+      "score": 100
+    },
+    {
+      "title": "ScreenAI: A visual language model for UI and visually-situated language understanding",
+      "link": "http://blog.research.google/2024/03/screenai-visual-language-model-for-ui.html",
+      "summary": "",
+      "source": "Google AI Blog",
+      "source_weight": 100,
+      "published": "2024-03-19T13:15:00-07:00",
+      "score": 100
+    },
+    {
+      "title": "SCIN: A new resource for representative dermatology images",
+      "link": "http://blog.research.google/2024/03/scin-new-resource-for-representative.html",
+      "summary": "",
+      "source": "Google AI Blog",
+      "source_weight": 100,
+      "published": "2024-03-19T08:00:00-07:00",
+      "score": 100
+    },
+    {
+      "title": "MELON: Reconstructing 3D objects from images with unknown poses",
+      "link": "http://blog.research.google/2024/03/melon-reconstructing-3d-objects-from.html",
+      "summary": "",
+      "source": "Google AI Blog",
+      "source_weight": 100,
+      "published": "2024-03-18T11:41:00-07:00",
+      "score": 100
+    },
+    {
+      "title": "HEAL: A framework for health equity assessment of machine learning performance",
+      "link": "http://blog.research.google/2024/03/heal-framework-for-health-equity.html",
+      "summary": "",
+      "source": "Google AI Blog",
+      "source_weight": 100,
+      "published": "2024-03-15T11:22:00-07:00",
+      "score": 100
+    },
+    {
+      "title": "Cappy: Outperforming and boosting large multi-task language models with a small scorer",
+      "link": "http://blog.research.google/2024/03/cappy-outperforming-and-boosting-large.html",
+      "summary": "",
+      "source": "Google AI Blog",
+      "source_weight": 100,
+      "published": "2024-03-14T12:38:00-07:00",
+      "score": 100
+    },
+    {
+      "title": "Attorney General Todd Blanche doesn\u2019t think Nvidia committed any crimes",
+      "link": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/",
+      "summary": "The U.S. attorney general appeared on multiple Sunday news shows to defend Nvidia.",
+      "source": "TechCrunch \u2013 AI",
+      "source_weight": 90,
+      "published": "2026-12-06T20:29:22+00:00",
+      "score": 100
+    },
+    {
+      "title": "Apple could build an App Store for AI agents",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
+      "summary": "We know Apple is racing to turn Siri into a fully agentic AI chatbot and is working to integrate it with third-party services. There had been speculation that those third-party extensions could get their own section of the App Store. But the latest from Bloomberg's Mark Gurman suggests the company might go further, essentially bundling [&#8230;]",
+      "source": "The Verge \u2013 AI",
+      "source_weight": 85,
+      "published": "2026-12-06T14:11:59-05:00",
+      "score": 95
+    },
+    {
+      "title": "Tesla, SpaceX call off merger over disagreements on valuation",
+      "link": "https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/",
+      "summary": "Tesla said it is also dissolving its special committee that was formed to handle the merger.",
+      "source": "TechCrunch \u2013 AI",
+      "source_weight": 90,
+      "published": "2026-12-07T14:09:15+00:00",
+      "score": 90
+    },
+    {
+      "title": "Cohere updates its open-source transcription model, launches a nano version",
+      "link": "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/",
+      "summary": "Cohere's Transcription model has a mode to clean speech, which is suitable for dictation",
+      "source": "TechCrunch \u2013 AI",
+      "source_weight": 90,
+      "published": "2026-12-07T14:00:00+00:00",
+      "score": 90
+    },
+    {
+      "title": "QIZ Security raises $19 million Series A, promising better encryption in a time of cyber anxiety",
+      "link": "https://techcrunch.com/2026/12/07/qiz-security-raises-19-million-series-a-promising-better-encryption-in-a-time-of-cyber-anxiety/",
+      "summary": "QIZ Security is honing in on an omnipresent but often overlooked part of online security: encryption.",
+      "source": "TechCrunch \u2013 AI",
+      "source_weight": 90,
+      "published": "2026-12-07T13:00:00+00:00",
+      "score": 90
+    },
+    {
+      "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
+      "link": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
+      "summary": "Anything is recommending that its app-building customers migrate to rival Replit.",
+      "source": "TechCrunch \u2013 AI",
+      "source_weight": 90,
+      "published": "2026-12-06T21:42:49+00:00",
+      "score": 90
+    },
+    {
+      "title": "SNL lampoons the \u2018bipartisan whoopass\u2019 of Jensen Huang\u2019s Senate hearing",
+      "link": "https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing/",
+      "summary": "This was probably inevitable.",
+      "source": "TechCrunch \u2013 AI",
+      "source_weight": 90,
+      "published": "2026-12-06T21:03:40+00:00",
+      "score": 90
+    },
+    {
+      "title": "Pangram CEO says we should \u2018not pretend\u2019 its AI detector is \u2018infallible\u2019",
+      "link": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/",
+      "summary": "Even Pangram CEO Max Spero thinks that it\u2019s a mistake to treat the startup\u2019s AI detection tool as \u201cinfallible.\u201d",
+      "source": "TechCrunch \u2013 AI",
+      "source_weight": 90,
+      "published": "2026-12-06T16:32:36+00:00",
+      "score": 90
+    },
+    {
+      "title": "YouTube says it\u2019s cutting off \u2018fully AI\u2019 tracks from subscription payouts",
+      "link": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
+      "summary": "YouTube stopped short of removing or fully demonetizing AI-generated music.",
+      "source": "TechCrunch \u2013 AI",
+      "source_weight": 90,
+      "published": "2026-12-05T18:51:03+00:00",
+      "score": 90
+    },
+    {
+      "title": "Model built on lab tests predicts how complex 3D-printed metal parts will fail",
+      "link": "https://techxplore.com/news/2026-12-built-lab-complex-3d-metal.html",
+      "summary": "Additive manufacturing, otherwise known as 3D printing, has the potential to revolutionize how metal parts are routinely manufactured. Mechanics, for example, could one day print lightweight, complex replacement parts for helicopters and airplanes on site instead of placing an order with a conventional supplier. But the industry still has challenges to overcome before the technology can be adopted at scale, including predicting with confidence how a complex 3D-printed metal part will perform in the field.",
+      "source": "Phys.org \u2013 Technology",
+      "source_weight": 80,
+      "published": "2026-12-07T10:44:16",
+      "score": 90
+    },
+    {
+      "title": "OpenAI's Altman says US government to oversee cryptography",
+      "link": "https://techxplore.com/news/2026-12-openai-altman-oversee-cryptography.html",
+      "summary": "OpenAI CEO Sam Altman said the U.S. government wants to oversee the work leading artificial intelligence companies are doing on cryptography, according to a podcast posted online Sunday.",
+      "source": "Phys.org \u2013 Technology",
+      "source_weight": 80,
+      "published": "2026-12-07T05:00:24",
+      "score": 90
+    },
+    {
+      "title": "Anthropic boss backs global AI pause if China included",
+      "link": "https://techxplore.com/news/2026-12-anthropic-boss-global-ai-china.html",
+      "summary": "Anthropic chief executive Dario Amodei said Sunday that the world should aim for a \"truly global, verifiable pause\" in artificial intelligence development if China takes part.",
+      "source": "Phys.org \u2013 Technology",
+      "source_weight": 80,
+      "published": "2026-12-07T04:40:01",
+      "score": 90
+    },
+    {
+      "title": "Welcome to the age of AI paranoia",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1049105/shrek-5-dragon-ai-paranoia",
+      "summary": "Hollywood has increasingly embraced AI, but many people have made it clear that they won't support entertainment that in any way uses machine-generated assets, which is probably why many studios aren't open about when they use the technology. But that opaqueness is feeding into a culture of paranoia where people are seeing AI that isn't [&#8230;]",
+      "source": "The Verge \u2013 AI",
+      "source_weight": 85,
+      "published": "2026-12-07T07:30:00-05:00",
+      "score": 85
+    },
+    {
+      "title": "YouTube is demonetizing AI music",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music",
+      "summary": "YouTube is demonetizing AI-generated music across its platforms. The move comes after other streaming platforms including Tidal and Deezer have taken steps to remove most fully AI-generated music from their royalty pools. It's also launching a new likeness detection tool for flagging AI imitators that steal artists' voices. YouTube already had likeness detection for videos, [&#8230;]",
+      "source": "The Verge \u2013 AI",
+      "source_weight": 85,
+      "published": "2026-12-06T11:21:15-05:00",
+      "score": 85
+    },
+    {
+      "title": "Brooklyn art space faces backlash after hosting Palantir holiday party",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party",
+      "summary": "Pioneer Works, a non-profit arts venue in Red Hook, Brooklyn, is facing intense backlash and has been forced to apologize after hosting Palantir's holiday party. Dozens of artists, including residents like DJ Haram, have spoken out against Pioneer Works. And it was forced to cancel its Press Play literary arts festival, and a security guard [&#8230;]",
+      "source": "The Verge \u2013 AI",
+      "source_weight": 85,
+      "published": "2026-12-05T17:46:47-05:00",
+      "score": 85
+    },
+    {
+      "title": "How to train your robot, with Odyssey CEO Oliver Cameron",
+      "link": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation",
+      "summary": "We have a fun episode of Decoder today \u2014 a live taping we did at the AWS re:Invent conference with Oliver Cameron. He\u2019s the CEO of Odyssey, an AI company building what are known as world models that can control robots and other mechanical devices in the real world. Oliver spent years working on self-driving [&#8230;]",
+      "source": "The Verge \u2013 AI",
+      "source_weight": 85,
+      "published": "2026-12-05T10:00:00-05:00",
+      "score": 85
+    },
+    {
+      "title": "Trump is flip-flopping on Jensen Huang \u2014 or is he?",
+      "link": "https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth",
+      "summary": "President Donald Trump is sticking by embattled Nvidia CEO Jensen Huang - for now. Friday morning, after Huang's two-day grilling before the Senate Banking Committee, Trump told reporters that he came away from the hearings thinking there had been \"nothing criminal, certainly.\" Just one day earlier, Trump told The New York Times that \"Republicans should [&#8230;]",
+      "source": "The Verge \u2013 AI",
+      "source_weight": 85,
+      "published": "2026-12-04T13:45:03-05:00",
+      "score": 85
+    },
+    {
+      "title": "DoorDash systems were hacked using \u2018automated AI tools\u2019",
+      "link": "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach",
+      "summary": "DoorDash has revealed a data breach that exposed the address and contact information of its users after being hit by a cyberattack in November. According to the notice released by DoorDash, hackers accessed its systems using \"automated AI tools,\" and users who have had their information exposed have been directly contacted. \"The user data impacted [&#8230;]",
+      "source": "The Verge \u2013 AI",
+      "source_weight": 85,
+      "published": "2026-12-04T08:57:34-05:00",
+      "score": 85
+    },
+    {
+      "title": "AI video can now reframe reality, making it harder than ever to tell what\u2019s real",
+      "link": "https://www.theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat",
+      "summary": "AI-generated video isn't real. But how would you feel about a video that started with real footage, showed you real people, but also presented them from fake camera angles? In 2026, that's not a hypothetical idea. The latest video tools can use actual footage shot in the real world to anchor the video they create, [&#8230;]",
+      "source": "The Verge \u2013 AI",
+      "source_weight": 85,
+      "published": "2026-12-04T07:00:00-05:00",
+      "score": 85
+    },
+    {
+      "title": "Silicon Valley, is this your king?",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1050049/jensen-huang-disastrous-performance-congress",
+      "summary": "You know, I was told by a lot of AI-boosters that Jensen Huang was an indispensable genius, that Nvidia - no, the entire AI industry - couldn't possibly do without him, that he was ferociously competent and had negotiated supply chain deals no one else possibly could. And what I saw in the Senate Banking [&#8230;]",
+      "source": "The Verge \u2013 AI",
+      "source_weight": 85,
+      "published": "2026-12-03T18:15:00-05:00",
+      "score": 85
+    },
+    {
+      "title": "A tiny electronic device that learns like the brain could transform AI",
+      "link": "https://www.sciencedaily.com/releases/2026/11/261129014725.htm",
+      "summary": "Researchers have developed brain-inspired electronic components that can process information, store memories, and adapt based on previous activity. The technology uses special oxide materials to mimic fundamental behaviors of neurons and synapses. A single nanoscale component can even perform three different electronic functions.",
+      "source": "ScienceDaily \u2013 AI",
+      "source_weight": 85,
+      "published": "2026-12-01T07:25:47",
+      "score": 85
+    },
+    {
+      "title": "AI reveals why deadly brain cancer may be so difficult to stop",
+      "link": "https://www.sciencedaily.com/releases/2026/11/261129014723.htm",
+      "summary": "A new AI-powered technology reveals how aggressive brain cancer cells change their shape and movement as they invade healthy tissue and respond to treatment. The findings could help scientists develop more effective ways to stop glioblastoma from spreading and returning.",
+      "source": "ScienceDaily \u2013 AI",
+      "source_weight": 85,
+      "published": "2026-12-02T07:25:20",
+      "score": 85
+    },
+    {
+      "title": "Yale scientists develop brain-computer interface that lets you play video games with your mind",
+      "link": "https://www.sciencedaily.com/releases/2026/11/261128193140.htm",
+      "summary": "Yale researchers have developed a technology that lets people control video games with their minds in less than an hour of training. The breakthrough works by tapping into the brain\u2019s natural activity patterns, dramatically accelerating learning compared with approaches that work against them. Scientists also discovered that the brain reorganizes itself as users master the technology.",
+      "source": "ScienceDaily \u2013 AI",
+      "source_weight": 85,
+      "published": "2026-12-02T06:57:59",
+      "score": 85
+    },
+    {
+      "title": "Princeton scientists build a computer with living brain cells that could transform AI",
+      "link": "https://www.sciencedaily.com/releases/2026/11/261128193125.htm",
+      "summary": "Princeton scientists have fused tens of thousands of living brain cells with microscopic electronics to create a new kind of biological computing device. The innovative 3D system successfully learned to distinguish different patterns of electrical signals, demonstrating the computing potential of living neurons. The technology could help researchers harness the brain\u2019s remarkable energy efficiency to develop more sustainable AI systems.",
+      "source": "ScienceDaily \u2013 AI",
+      "source_weight": 85,
+      "published": "2026-11-30T19:06:49",
+      "score": 85
+    },
+    {
+      "title": "What is a thought made of? Why human consciousness may be beyond AI\u2019s reach",
+      "link": "https://www.sciencedaily.com/releases/2026/11/261124055712.htm",
+      "summary": "A new theory suggests that the brain may chemically encode and retrieve memories rather than relying solely on electrical signals. Researchers propose that interactions between brain cells and their molecular surroundings could help explain the intimate connection between memory, emotion, and thought. Their findings challenge the assumption that increasingly powerful computers could eventually develop human-like consciousness.",
+      "source": "ScienceDaily \u2013 AI",
+      "source_weight": 85,
+      "published": "2026-11-25T04:30:54",
+      "score": 85
+    },
+    {
+      "title": "Strange new materials can crawl, walk, and dig like living creatures",
+      "link": "https://www.sciencedaily.com/releases/2026/11/261121221137.htm",
+      "summary": "Scientists have developed remarkable materials that can crawl, walk, and dig using their own internal energy, potentially paving the way for a new generation of autonomous soft robots. They also discovered that making individual components more active can paradoxically make the entire material less responsive, challenging a long-standing principle of engineering.",
+      "source": "ScienceDaily \u2013 AI",
+      "source_weight": 85,
+      "published": "2026-11-23T19:05:29",
+      "score": 85
+    },
+    {
+      "title": "AI may not work like the human brain after all, scientists discover",
+      "link": "https://www.sciencedaily.com/releases/2026/11/261120075701.htm",
+      "summary": "AI may not think like the human brain after all, according to a striking new discovery that challenges how scientists understand artificial intelligence. Researchers found that even AI models that closely predict brain activity may rely on internal processes the brain doesn't use, raising important questions about their reliability in neuroscience research.",
+      "source": "ScienceDaily \u2013 AI",
+      "source_weight": 85,
+      "published": "2026-11-21T10:24:58",
+      "score": 85
+    },
+    {
+      "title": "AI uncovers hidden bladder cancer warning signs years before diagnosis",
+      "link": "https://www.sciencedaily.com/releases/2026/11/261120075604.htm",
+      "summary": "Scientists have developed an AI tool that can uncover hidden warning signs of bladder cancer up to five years before diagnosis, identifying 85% of cases in a major study involving nearly 70,000 patients. By revealing subtle patterns that conventional screening misses, the technology could help doctors detect cancer earlier and spare patients unnecessary invasive procedures.",
+      "source": "ScienceDaily \u2013 AI",
+      "source_weight": 85,
+      "published": "2026-11-21T22:43:18",
+      "score": 85
+    },
+    {
+      "title": "Scientists tracked kids for 8 years. What they found about screen time was surprising",
+      "link": "https://www.sciencedaily.com/releases/2026/11/261116014725.htm",
+      "summary": "A surprising Finnish study found that children who spent more time using screens tended to have better cognitive processing abilities as teenagers, challenging the assumption that screen time is always harmful. Researchers suggest that what children do on screens may matter more than how much time they spend using them.",
+      "source": "ScienceDaily \u2013 AI",
+      "source_weight": 85,
+      "published": "2026-11-17T07:03:58",
+      "score": 85
+    },
+    {
+      "title": "Researchers find that architectural backdoors in AI models are harder to exploit in the real world",
+      "link": "https://techxplore.com/news/2026-12-architectural-backdoors-ai-harder-exploit.html",
+      "summary": "Imagine a vehicle powered by artificial intelligence whose object detection system has been secretly modified to misidentify stop signs whenever a particular visual pattern appears in its camera feed. Unlike traditional AI backdoors, which manipulate a model's learned parameters, architectural backdoors hide malicious instructions directly in the code that defines how the model operates.",
+      "source": "Phys.org \u2013 Technology",
+      "source_weight": 80,
+      "published": "2026-12-07T11:00:01",
+      "score": 80
+    },
+    {
+      "title": "Australia's data center boom exposes gaps in planning rules",
+      "link": "https://techxplore.com/news/2026-12-australia-center-boom-exposes-gaps.html",
+      "summary": "Australia has about 165 data centers in operation and another 225 proposed, mostly in Western Sydney and Melbourne. As governments prepare national standards for large data centers, a new analysis released today finds existing rules give regulators limited ways to assess what happens when several large data centers draw on the same electricity network or water supply.",
+      "source": "Phys.org \u2013 Technology",
+      "source_weight": 80,
+      "published": "2026-12-07T10:20:06",
+      "score": 80
+    },
+    {
+      "title": "New research: Unregulated data centers put Australians at risk",
+      "link": "https://techxplore.com/news/2026-12-unregulated-centers-australians.html",
+      "summary": "Australia's swift rollout of AI data centers means the public might carry their social, environmental and health costs while the immediate benefits go to a few private firms, most of them overseas, warns new research from top universities.",
+      "source": "Phys.org \u2013 Technology",
+      "source_weight": 80,
+      "published": "2026-12-07T10:00:07",
+      "score": 80
+    },
+    {
+      "title": "New fuel electrode reduces required firing temperatures for reversible protonic ceramic cells",
+      "link": "https://techxplore.com/news/2026-12-fuel-electrode-required-temperatures-reversible.html",
+      "summary": "An international research team from Sejong University in South Korea and Nanyang Technological University (NTU) in Singapore has developed a fuel electrode architecture that significantly lowers the sintering temperature required to manufacture reversible protonic ceramic cells (RPCCs) while improving their performance and durability. The findings are published in the journal Energy & Environmental Science.",
+      "source": "Phys.org \u2013 Technology",
+      "source_weight": 80,
+      "published": "2026-12-07T09:40:04",
+      "score": 80
+    },
+    {
+      "title": "Team uses laser light to create 'neuromorphic memory' for brain-inspired AI technology",
+      "link": "https://techxplore.com/news/2026-12-team-laser-neuromorphic-memory-brain.html",
+      "summary": "A technology that uses laser light to create the brain's \"memory function\" in semiconductors has been developed by KAIST researchers. A team led by professor Keon Jae Lee of the Department of Materials Science and Engineering successfully converted parts of a single semiconductor thin film that processed signals into regions that store information simply by irradiating them with light. The work, published in Materials Today, presents a new approach to developing brain-inspired AI semiconductors that operate with very little power.",
+      "source": "Phys.org \u2013 Technology",
+      "source_weight": 80,
+      "published": "2026-12-07T09:16:35",
+      "score": 80
+    },
+    {
+      "title": "Human babies are better than AI at learning language",
+      "link": "https://techxplore.com/news/2026-12-human-babies-ai-language.html",
+      "summary": "Can computers learn language as quickly as babies? That was the core question explored at the recently completed fourth annual BabyLM Challenge\u2014a yearly olympiad for artificial intelligence (AI) models trained on only as many words as a 10-year-old might have encountered (roughly 100 million).",
+      "source": "Phys.org \u2013 Technology",
+      "source_weight": 80,
+      "published": "2026-12-07T08:54:27",
+      "score": 80
+    },
+    {
+      "title": "Virtual puddles reveal hidden pavement damage for smarter parking lot maintenance",
+      "link": "https://techxplore.com/news/2026-12-virtual-puddles-reveal-hidden-pavement.html",
+      "summary": "Parking lots are an essential part of everyday infrastructure, serving residential areas, commercial facilities, hospitals and transportation hubs. Over time, their paved surfaces can develop shallow depressions that collect rainwater, accelerate pavement deterioration and create potential hazards for pedestrians and vehicles.",
+      "source": "Phys.org \u2013 Technology",
+      "source_weight": 80,
+      "published": "2026-12-07T06:02:54",
+      "score": 80
+    }
+  ],
+  "by_source": {
+    "Google AI Blog": [
+      {
+        "title": "Generative AI to quantify uncertainty in weather forecasting",
+        "link": "http://blog.research.google/2024/03/generative-ai-to-quantify-uncertainty.html",
+        "summary": "",
+        "source": "Google AI Blog",
+        "source_weight": 100,
+        "published": "2024-03-29T11:03:00-07:00",
+        "score": 110
+      },
+      {
+        "title": "Talk like a graph: Encoding graphs for large language models",
+        "link": "http://blog.research.google/2024/03/talk-like-graph-encoding-graphs-for.html",
+        "summary": "",
+        "source": "Google AI Blog",
+        "source_weight": 100,
+        "published": "2024-03-12T14:15:00-07:00",
+        "score": 110
+      },
+      {
+        "title": "AutoBNN: Probabilistic time series forecasting with compositional bayesian neural networks",
+        "link": "http://blog.research.google/2024/03/autobnn-probabilistic-time-series.html",
+        "summary": "",
+        "source": "Google AI Blog",
+        "source_weight": 100,
+        "published": "2024-03-28T13:53:00-07:00",
+        "score": 100
+      },
+      {
+        "title": "Computer-aided diagnosis for lung cancer screening",
+        "link": "http://blog.research.google/2024/03/computer-aided-diagnosis-for-lung.html",
+        "summary": "",
+        "source": "Google AI Blog",
+        "source_weight": 100,
+        "published": "2024-03-20T13:54:00-07:00",
+        "score": 100
+      },
+      {
+        "title": "Using AI to expand global access to reliable flood forecasts",
+        "link": "http://blog.research.google/2024/03/using-ai-to-expand-global-access-to.html",
+        "summary": "",
+        "source": "Google AI Blog",
+        "source_weight": 100,
+        "published": "2024-03-20T09:06:00-07:00",
+        "score": 100
+      }
+    ],
+    "TechCrunch \u2013 AI": [
+      {
+        "title": "OpenAI moves to dismiss school shooting lawsuits after judge rejects bid to seal ChatGPT conversations",
+        "link": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/",
+        "summary": "OpenAI seeks to dismiss the Tumbler Ridge school shooting lawsuits, denying legal responsibility days after a federal judge rejected its bid to keep excerpts of ChatGPT conversations under seal.",
+        "source": "TechCrunch \u2013 AI",
+        "source_weight": 90,
+        "published": "2026-12-07T15:47:33+00:00",
+        "score": 110
+      },
+      {
+        "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities \u2018aren\u2019t an immediate threat\u2019",
+        "link": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+        "summary": "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies.",
+        "source": "TechCrunch \u2013 AI",
+        "source_weight": 90,
+        "published": "2026-12-05T20:22:40+00:00",
+        "score": 110
+      },
+      {
+        "title": "Attorney General Todd Blanche doesn\u2019t think Nvidia committed any crimes",
+        "link": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/",
+        "summary": "The U.S. attorney general appeared on multiple Sunday news shows to defend Nvidia.",
+        "source": "TechCrunch \u2013 AI",
+        "source_weight": 90,
+        "published": "2026-12-06T20:29:22+00:00",
+        "score": 100
+      },
+      {
+        "title": "Tesla, SpaceX call off merger over disagreements on valuation",
+        "link": "https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/",
+        "summary": "Tesla said it is also dissolving its special committee that was formed to handle the merger.",
+        "source": "TechCrunch \u2013 AI",
+        "source_weight": 90,
+        "published": "2026-12-07T14:09:15+00:00",
+        "score": 90
+      },
+      {
+        "title": "Cohere updates its open-source transcription model, launches a nano version",
+        "link": "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/",
+        "summary": "Cohere's Transcription model has a mode to clean speech, which is suitable for dictation",
+        "source": "TechCrunch \u2013 AI",
+        "source_weight": 90,
+        "published": "2026-12-07T14:00:00+00:00",
+        "score": 90
+      }
+    ],
+    "The Verge \u2013 AI": [
+      {
+        "title": "OpenAI and Anthropic found \u2018weaknesses\u2019 in internet cryptography",
+        "link": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
+        "summary": "OpenAI and Anthropic released a joint statement saying they had separately identified weaknesses in the cryptography that underlies internet security. These flaws are baked into the mathematics of our current cryptographic systems. The companies say they immediately disclosed these weaknesses to the US government and acknowledged that they were the \"frontier SI companies\" referred to [&#8230;]",
+        "source": "The Verge \u2013 AI",
+        "source_weight": 85,
+        "published": "2026-12-05T14:49:32-05:00",
+        "score": 105
+      },
+      {
+        "title": "Apple could build an App Store for AI agents",
+        "link": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
+        "summary": "We know Apple is racing to turn Siri into a fully agentic AI chatbot and is working to integrate it with third-party services. There had been speculation that those third-party extensions could get their own section of the App Store. But the latest from Bloomberg's Mark Gurman suggests the company might go further, essentially bundling [&#8230;]",
+        "source": "The Verge \u2013 AI",
+        "source_weight": 85,
+        "published": "2026-12-06T14:11:59-05:00",
+        "score": 95
+      },
+      {
+        "title": "Welcome to the age of AI paranoia",
+        "link": "https://www.theverge.com/ai-artificial-intelligence/1049105/shrek-5-dragon-ai-paranoia",
+        "summary": "Hollywood has increasingly embraced AI, but many people have made it clear that they won't support entertainment that in any way uses machine-generated assets, which is probably why many studios aren't open about when they use the technology. But that opaqueness is feeding into a culture of paranoia where people are seeing AI that isn't [&#8230;]",
+        "source": "The Verge \u2013 AI",
+        "source_weight": 85,
+        "published": "2026-12-07T07:30:00-05:00",
+        "score": 85
+      },
+      {
+        "title": "YouTube is demonetizing AI music",
+        "link": "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music",
+        "summary": "YouTube is demonetizing AI-generated music across its platforms. The move comes after other streaming platforms including Tidal and Deezer have taken steps to remove most fully AI-generated music from their royalty pools. It's also launching a new likeness detection tool for flagging AI imitators that steal artists' voices. YouTube already had likeness detection for videos, [&#8230;]",
+        "source": "The Verge \u2013 AI",
+        "source_weight": 85,
+        "published": "2026-12-06T11:21:15-05:00",
+        "score": 85
+      },
+      {
+        "title": "Brooklyn art space faces backlash after hosting Palantir holiday party",
+        "link": "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party",
+        "summary": "Pioneer Works, a non-profit arts venue in Red Hook, Brooklyn, is facing intense backlash and has been forced to apologize after hosting Palantir's holiday party. Dozens of artists, including residents like DJ Haram, have spoken out against Pioneer Works. And it was forced to cancel its Press Play literary arts festival, and a security guard [&#8230;]",
+        "source": "The Verge \u2013 AI",
+        "source_weight": 85,
+        "published": "2026-12-05T17:46:47-05:00",
+        "score": 85
+      }
+    ],
+    "ScienceDaily \u2013 AI": [
+      {
+        "title": "IBM quantum computer solves problem classical computers can\u2019t in just 15 minutes",
+        "link": "https://www.sciencedaily.com/releases/2026/11/261123231244.htm",
+        "summary": "IBM and University of Chicago researchers have demonstrated that a quantum computer can complete an extraordinarily complex calculation in just 15 minutes, beyond the practical reach of leading classical computing methods. A novel error-detection technique also allows scientists to establish confidence in the accuracy of the results, overcoming a major hurdle in quantum computing.",
+        "source": "ScienceDaily \u2013 AI",
+        "source_weight": 85,
+        "published": "2026-11-23T23:46:12",
+        "score": 105
+      },
+      {
+        "title": "A tiny electronic device that learns like the brain could transform AI",
+        "link": "https://www.sciencedaily.com/releases/2026/11/261129014725.htm",
+        "summary": "Researchers have developed brain-inspired electronic components that can process information, store memories, and adapt based on previous activity. The technology uses special oxide materials to mimic fundamental behaviors of neurons and synapses. A single nanoscale component can even perform three different electronic functions.",
+        "source": "ScienceDaily \u2013 AI",
+        "source_weight": 85,
+        "published": "2026-12-01T07:25:47",
+        "score": 85
+      },
+      {
+        "title": "AI reveals why deadly brain cancer may be so difficult to stop",
+        "link": "https://www.sciencedaily.com/releases/2026/11/261129014723.htm",
+        "summary": "A new AI-powered technology reveals how aggressive brain cancer cells change their shape and movement as they invade healthy tissue and respond to treatment. The findings could help scientists develop more effective ways to stop glioblastoma from spreading and returning.",
+        "source": "ScienceDaily \u2013 AI",
+        "source_weight": 85,
+        "published": "2026-12-02T07:25:20",
+        "score": 85
+      },
+      {
+        "title": "Yale scientists develop brain-computer interface that lets you play video games with your mind",
+        "link": "https://www.sciencedaily.com/releases/2026/11/261128193140.htm",
+        "summary": "Yale researchers have developed a technology that lets people control video games with their minds in less than an hour of training. The breakthrough works by tapping into the brain\u2019s natural activity patterns, dramatically accelerating learning compared with approaches that work against them. Scientists also discovered that the brain reorganizes itself as users master the technology.",
+        "source": "ScienceDaily \u2013 AI",
+        "source_weight": 85,
+        "published": "2026-12-02T06:57:59",
+        "score": 85
+      },
+      {
+        "title": "Princeton scientists build a computer with living brain cells that could transform AI",
+        "link": "https://www.sciencedaily.com/releases/2026/11/261128193125.htm",
+        "summary": "Princeton scientists have fused tens of thousands of living brain cells with microscopic electronics to create a new kind of biological computing device. The innovative 3D system successfully learned to distinguish different patterns of electrical signals, demonstrating the computing potential of living neurons. The technology could help researchers harness the brain\u2019s remarkable energy efficiency to develop more sustainable AI systems.",
+        "source": "ScienceDaily \u2013 AI",
+        "source_weight": 85,
+        "published": "2026-11-30T19:06:49",
+        "score": 85
+      }
+    ],
+    "Phys.org \u2013 Technology": [
+      {
+        "title": "Model built on lab tests predicts how complex 3D-printed metal parts will fail",
+        "link": "https://techxplore.com/news/2026-12-built-lab-complex-3d-metal.html",
+        "summary": "Additive manufacturing, otherwise known as 3D printing, has the potential to revolutionize how metal parts are routinely manufactured. Mechanics, for example, could one day print lightweight, complex replacement parts for helicopters and airplanes on site instead of placing an order with a conventional supplier. But the industry still has challenges to overcome before the technology can be adopted at scale, including predicting with confidence how a complex 3D-printed metal part will perform in the field.",
+        "source": "Phys.org \u2013 Technology",
+        "source_weight": 80,
+        "published": "2026-12-07T10:44:16",
+        "score": 90
+      },
+      {
+        "title": "OpenAI's Altman says US government to oversee cryptography",
+        "link": "https://techxplore.com/news/2026-12-openai-altman-oversee-cryptography.html",
+        "summary": "OpenAI CEO Sam Altman said the U.S. government wants to oversee the work leading artificial intelligence companies are doing on cryptography, according to a podcast posted online Sunday.",
+        "source": "Phys.org \u2013 Technology",
+        "source_weight": 80,
+        "published": "2026-12-07T05:00:24",
+        "score": 90
+      },
+      {
+        "title": "Anthropic boss backs global AI pause if China included",
+        "link": "https://techxplore.com/news/2026-12-anthropic-boss-global-ai-china.html",
+        "summary": "Anthropic chief executive Dario Amodei said Sunday that the world should aim for a \"truly global, verifiable pause\" in artificial intelligence development if China takes part.",
+        "source": "Phys.org \u2013 Technology",
+        "source_weight": 80,
+        "published": "2026-12-07T04:40:01",
+        "score": 90
+      },
+      {
+        "title": "Researchers find that architectural backdoors in AI models are harder to exploit in the real world",
+        "link": "https://techxplore.com/news/2026-12-architectural-backdoors-ai-harder-exploit.html",
+        "summary": "Imagine a vehicle powered by artificial intelligence whose object detection system has been secretly modified to misidentify stop signs whenever a particular visual pattern appears in its camera feed. Unlike traditional AI backdoors, which manipulate a model's learned parameters, architectural backdoors hide malicious instructions directly in the code that defines how the model operates.",
+        "source": "Phys.org \u2013 Technology",
+        "source_weight": 80,
+        "published": "2026-12-07T11:00:01",
+        "score": 80
+      },
+      {
+        "title": "Australia's data center boom exposes gaps in planning rules",
+        "link": "https://techxplore.com/news/2026-12-australia-center-boom-exposes-gaps.html",
+        "summary": "Australia has about 165 data centers in operation and another 225 proposed, mostly in Western Sydney and Melbourne. As governments prepare national standards for large data centers, a new analysis released today finds existing rules give regulators limited ways to assess what happens when several large data centers draw on the same electricity network or water supply.",
+        "source": "Phys.org \u2013 Technology",
+        "source_weight": 80,
+        "published": "2026-12-07T10:20:06",
+        "score": 80
+      }
+    ]
+  }
+}
