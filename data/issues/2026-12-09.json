@@ -1,0 +1,736 @@
+{
+  "generated_at": "2026-12-09T18:34:40.206233",
+  "issue_date": "2026-12-09",
+  "topic_of_week": "agent",
+  "top_terms": [
+    [
+      "agent",
+      14
+    ],
+    [
+      "Google",
+      10
+    ],
+    [
+      "Quantum",
+      9
+    ],
+    [
+      "Gemini",
+      6
+    ],
+    [
+      "Anthropic",
+      3
+    ],
+    [
+      "Claude",
+      3
+    ],
+    [
+      "Meta",
+      2
+    ],
+    [
+      "ChatGPT",
+      2
+    ],
+    [
+      "AGI",
+      2
+    ],
+    [
+      "regulation",
+      2
+    ]
+  ],
+  "articles": [
+    {
+      "title": "As Google launches its AI agent \u2018minis,\u2019 Meta\u2019s Muse comes to Messenger",
+      "link": "https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/",
+      "summary": "Meta's Muse is now available in Messenger's app and in Messenger on Facebook.",
+      "source": "TechCrunch \u2013 AI",
+      "source_weight": 90,
+      "published": "2026-12-09T17:50:19+00:00",
+      "score": 120
+    },
+    {
+      "title": "Google is rolling out its Gemini AI agent for work",
+      "link": "https://www.theverge.com/tech/1052532/google-gemini-ai-agent-work-minis",
+      "summary": "Google is now globally rolling out the Gemini agent, a work-focused AI agent that can accomplish tasks inside Google Workspace products and other connected services like Slack, and it's also announcing that people will be able to make specialized \"Minis\" AI agents for individual or team use. The Gemini agent runs in the cloud, meaning [&#8230;]",
+      "source": "The Verge \u2013 AI",
+      "source_weight": 85,
+      "published": "2026-12-09T09:30:00-05:00",
+      "score": 115
+    },
+    {
+      "title": "Google launches Gemini minis, cute assistants like Dots and Muse meant to help you with work",
+      "link": "https://techcrunch.com/2026/12/09/google-launches-gemini-minis-cute-assistants-like-dots-and-muse-meant-to-help-you-with-work/",
+      "summary": "Google has launched its own breed of cute little AI helpers.",
+      "source": "TechCrunch \u2013 AI",
+      "source_weight": 90,
+      "published": "2026-12-09T14:30:00+00:00",
+      "score": 110
+    },
+    {
+      "title": "Anthropic blocks Claude from cybersecurity research that could crack encryption",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research",
+      "summary": "Anthropic will now prevent Claude from developing new or improved ways to break cryptography - the backbone of internet security. In its announcement, Anthropic says it's updating its usage policy in light of recent advancements that led its AI models to find weaknesses in cryptography. The safeguards will prevent users from using Claude to research [&#8230;]",
+      "source": "The Verge \u2013 AI",
+      "source_weight": 85,
+      "published": "2026-12-08T16:31:00-05:00",
+      "score": 105
+    },
+    {
+      "title": "Generative AI to quantify uncertainty in weather forecasting",
+      "link": "http://blog.research.google/2024/03/generative-ai-to-quantify-uncertainty.html",
+      "summary": "",
+      "source": "Google AI Blog",
+      "source_weight": 100,
+      "published": "2024-03-29T11:03:00-07:00",
+      "score": 100
+    },
+    {
+      "title": "AutoBNN: Probabilistic time series forecasting with compositional bayesian neural networks",
+      "link": "http://blog.research.google/2024/03/autobnn-probabilistic-time-series.html",
+      "summary": "",
+      "source": "Google AI Blog",
+      "source_weight": 100,
+      "published": "2024-03-28T13:53:00-07:00",
+      "score": 100
+    },
+    {
+      "title": "Computer-aided diagnosis for lung cancer screening",
+      "link": "http://blog.research.google/2024/03/computer-aided-diagnosis-for-lung.html",
+      "summary": "",
+      "source": "Google AI Blog",
+      "source_weight": 100,
+      "published": "2024-03-20T13:54:00-07:00",
+      "score": 100
+    },
+    {
+      "title": "Using AI to expand global access to reliable flood forecasts",
+      "link": "http://blog.research.google/2024/03/using-ai-to-expand-global-access-to.html",
+      "summary": "",
+      "source": "Google AI Blog",
+      "source_weight": 100,
+      "published": "2024-03-20T09:06:00-07:00",
+      "score": 100
+    },
+    {
+      "title": "ScreenAI: A visual language model for UI and visually-situated language understanding",
+      "link": "http://blog.research.google/2024/03/screenai-visual-language-model-for-ui.html",
+      "summary": "",
+      "source": "Google AI Blog",
+      "source_weight": 100,
+      "published": "2024-03-19T13:15:00-07:00",
+      "score": 100
+    },
+    {
+      "title": "SCIN: A new resource for representative dermatology images",
+      "link": "http://blog.research.google/2024/03/scin-new-resource-for-representative.html",
+      "summary": "",
+      "source": "Google AI Blog",
+      "source_weight": 100,
+      "published": "2024-03-19T08:00:00-07:00",
+      "score": 100
+    },
+    {
+      "title": "MELON: Reconstructing 3D objects from images with unknown poses",
+      "link": "http://blog.research.google/2024/03/melon-reconstructing-3d-objects-from.html",
+      "summary": "",
+      "source": "Google AI Blog",
+      "source_weight": 100,
+      "published": "2024-03-18T11:41:00-07:00",
+      "score": 100
+    },
+    {
+      "title": "HEAL: A framework for health equity assessment of machine learning performance",
+      "link": "http://blog.research.google/2024/03/heal-framework-for-health-equity.html",
+      "summary": "",
+      "source": "Google AI Blog",
+      "source_weight": 100,
+      "published": "2024-03-15T11:22:00-07:00",
+      "score": 100
+    },
+    {
+      "title": "Cappy: Outperforming and boosting large multi-task language models with a small scorer",
+      "link": "http://blog.research.google/2024/03/cappy-outperforming-and-boosting-large.html",
+      "summary": "",
+      "source": "Google AI Blog",
+      "source_weight": 100,
+      "published": "2024-03-14T12:38:00-07:00",
+      "score": 100
+    },
+    {
+      "title": "Talk like a graph: Encoding graphs for large language models",
+      "link": "http://blog.research.google/2024/03/talk-like-graph-encoding-graphs-for.html",
+      "summary": "",
+      "source": "Google AI Blog",
+      "source_weight": 100,
+      "published": "2024-03-12T14:15:00-07:00",
+      "score": 100
+    },
+    {
+      "title": "ChatGPT is once again Apple\u2019s most downloaded free iPhone app in the US",
+      "link": "https://techcrunch.com/2026/12/09/chatgpt-is-once-again-apples-most-downloaded-free-iphone-app-in-the-us/",
+      "summary": "ChatGPT was followed by Google Gemini, TikTok, WhatsApp, Google, Threads, YouTube, Instagram, Gmail, and CapCut.",
+      "source": "TechCrunch \u2013 AI",
+      "source_weight": 90,
+      "published": "2026-12-09T17:47:47+00:00",
+      "score": 100
+    },
+    {
+      "title": "AgentPhone raises $4.5M to give AI agents their own phone numbers",
+      "link": "https://techcrunch.com/2026/12/09/agentphone-raises-4-5m-to-give-ai-agents-their-own-phone-numbers/",
+      "summary": "The YC-backed startup lets AI agents sign themselves up for phone numbers and communicate across multiple messaging platforms.",
+      "source": "TechCrunch \u2013 AI",
+      "source_weight": 90,
+      "published": "2026-12-09T15:25:26+00:00",
+      "score": 100
+    },
+    {
+      "title": "Microsoft calls for AI laws, warning that agents are slipping out of human control",
+      "link": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/",
+      "summary": "Microsoft on Tuesday warned that AI has already gotten so out of control, agents have created their own language to communicate in ways humans can't understand. It is calling for immediate regulation of AI labs building dangerous models.",
+      "source": "TechCrunch \u2013 AI",
+      "source_weight": 90,
+      "published": "2026-12-08T23:06:51+00:00",
+      "score": 100
+    },
+    {
+      "title": "The transition to post-quantum cryptography is urgent but confusing",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1052977/the-transition-to-post-quantum-cryptography-is-urgent-but-confusing",
+      "summary": "The security of much of the internet rests on the assumption that some mathematical problems are just too hard to solve. But between the NSA releasing guidance about the need to \"immediately accelerate the transition to post-quantum cryptography\" and the world's tech giants sounding the alarm about secretive AI findings that underscore \"weaknesses in some [&#8230;]",
+      "source": "The Verge \u2013 AI",
+      "source_weight": 85,
+      "published": "2026-12-09T12:34:17-05:00",
+      "score": 95
+    },
+    {
+      "title": "Canva\u2019s new AI agent can design across its entire platform",
+      "link": "https://www.theverge.com/tech/1052003/canva-cora-ai-agent-launch",
+      "summary": "Canva says it is upgrading its platform with a new AI agent that has a deeper understanding of its formats and tools, allowing it to create better designs more efficiently. The AI agent, called Cora, uses Canva's creative suite to generate presentations, docs, sheets, websites, social media posts, videos, and more, and it lets you [&#8230;]",
+      "source": "The Verge \u2013 AI",
+      "source_weight": 85,
+      "published": "2026-12-08T13:00:00-05:00",
+      "score": 95
+    },
+    {
+      "title": "Google\u2019s Nano Banana 3 AI image generator can match your custom style",
+      "link": "https://www.theverge.com/tech/1051620/google-gemini-nano-banana-3-ai-image-generator",
+      "summary": "Google is announcing its new Nano Banana 3 image model today alongside an updated image generation experience in the Gemini app. As part of the changes, you can now build a \"custom style\" to use with images and make simple tweaks that sometimes would be done in more powerful editors like Photoshop or Canva. One [&#8230;]",
+      "source": "The Verge \u2013 AI",
+      "source_weight": 85,
+      "published": "2026-12-08T12:00:00-05:00",
+      "score": 95
+    },
+    {
+      "title": "IBM quantum computer solves problem classical computers can\u2019t in just 15 minutes",
+      "link": "https://www.sciencedaily.com/releases/2026/11/261123231244.htm",
+      "summary": "IBM and University of Chicago researchers have demonstrated that a quantum computer can complete an extraordinarily complex calculation in just 15 minutes, beyond the practical reach of leading classical computing methods. A novel error-detection technique also allows scientists to establish confidence in the accuracy of the results, overcoming a major hurdle in quantum computing.",
+      "source": "ScienceDaily \u2013 AI",
+      "source_weight": 85,
+      "published": "2026-11-23T23:46:12",
+      "score": 95
+    },
+    {
+      "title": "Founder who sold Fig to Amazon raises $41M to bring vibe coding to businesses",
+      "link": "https://techcrunch.com/2026/12/09/founder-who-sold-fig-to-amazon-raises-41m-to-bring-vibe-coding-to-businesses/",
+      "summary": "Hercules, backed by General Catalyst and a16z, aims to help businesses replace off-the-shelf software with AI-generated custom applications.",
+      "source": "TechCrunch \u2013 AI",
+      "source_weight": 90,
+      "published": "2026-12-09T17:00:00+00:00",
+      "score": 90
+    },
+    {
+      "title": "Billionaire investor Chamath Palihapitiya is betting Arizona will be the next AI data center hotspot",
+      "link": "https://techcrunch.com/2026/12/09/billionaire-investor-chamath-palihapitiya-is-betting-arizona-will-be-the-next-ai-data-center-hotspot/",
+      "summary": "Chamath Palihapitiya and Anita Verma-Lallian are betting hundreds of millions on Arizona becoming the next AI infrastructure hub, as power constraints and community opposition threaten data center development across the country.",
+      "source": "TechCrunch \u2013 AI",
+      "source_weight": 90,
+      "published": "2026-12-09T16:30:00+00:00",
+      "score": 90
+    },
+    {
+      "title": "This tiny pink gadget from Amazon listened to my conversations for four days, and everyone else\u2019s, too",
+      "link": "https://techcrunch.com/2026/12/09/nobody-likes-my-pretty-pink-surveillance-device/",
+      "summary": "Amazon's Bee Eclipse is an always-on AI device that continues a troubling onslaught of gadgets that threaten privacy.",
+      "source": "TechCrunch \u2013 AI",
+      "source_weight": 90,
+      "published": "2026-12-09T14:00:00+00:00",
+      "score": 90
+    },
+    {
+      "title": "Reflection Robotics\u2019 new model aims to one-shot electronics manufacturing",
+      "link": "https://techcrunch.com/2026/12/09/reflection-robotics-new-model-aims-to-one-shot-electronics-manufacturing/",
+      "summary": "It&#8217;s been a season of hype for physical AI, but Reflection Robotics took a quieter approach. The team closed a $12 million seed round in July, co-led by Cota Capital and Fusion Fund, with plans to train a deep-learning model that could be quickly taught how to perform precise tasks. &#8220;We told him stay stealth [&#8230;]",
+      "source": "TechCrunch \u2013 AI",
+      "source_weight": 90,
+      "published": "2026-12-09T12:00:00+00:00",
+      "score": 90
+    },
+    {
+      "title": "Elon Musk\u2019s Tesla-SpaceX mega-merger was never going to add up",
+      "link": "https://techcrunch.com/2026/12/08/elon-musks-tesla-spacex-mega-merger-was-never-going-to-add-up/",
+      "summary": "A whole list of reasons killed the merger. Even so, these companies will continue to get closer.",
+      "source": "TechCrunch \u2013 AI",
+      "source_weight": 90,
+      "published": "2026-12-08T23:54:44+00:00",
+      "score": 90
+    },
+    {
+      "title": "AI regulation in Asian countries focuses more on stability and efficiency",
+      "link": "https://techxplore.com/news/2026-12-ai-asian-countries-focuses-stability.html",
+      "summary": "Asian countries make extensive use of AI to carry out government tasks. What are their core principles and what are the consequences for global AI policy?",
+      "source": "Phys.org \u2013 Technology",
+      "source_weight": 80,
+      "published": "2026-12-09T11:40:06",
+      "score": 90
+    },
+    {
+      "title": "AI method helps recover hidden information from quantum computations",
+      "link": "https://techxplore.com/news/2026-12-ai-method-recover-hidden-quantum.html",
+      "summary": "To make sense of the often error-ridden results of quantum computations, researchers in Sweden have now developed a machine-learning method that can recover information that would otherwise be obscured. Published in the journal Algorithms, the research aims to solve a persistent problem. Computers performing quantum calculations often produce what's referred to as \"noise\"\u2014an output that's distorted due to any number of influences, from minute environmental fluctuations to hardware imperfections.",
+      "source": "Phys.org \u2013 Technology",
+      "source_weight": 80,
+      "published": "2026-12-09T10:13:15",
+      "score": 90
+    },
+    {
+      "title": "Matthew Prince\u2019s security warning has turned X into crypto vs. Cloudflare",
+      "link": "https://www.theverge.com/tech/1052926/matthew-prince-x-crypto-vs-cloudflare",
+      "summary": "Cloudflare CEO Matthew Prince has ignited a firestorm on X, turning the crypto community against him after vaguely alluding to security flaws in Bitcoin. On Tuesday, Prince quote-posted X user Sami Ferahi. Ferahi lashed out at Bitcoin holders, accusing them of being naive and failing to take the threat of quantum computing seriously. Prince chimed [&#8230;]",
+      "source": "The Verge \u2013 AI",
+      "source_weight": 85,
+      "published": "2026-12-09T13:20:18-05:00",
+      "score": 85
+    },
+    {
+      "title": "New York governor says she made \u2018over 500\u2019 reforms with the help of AI",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1052708/new-york-governor-kathy-hochul-ai-reforms",
+      "summary": "New York Governor Kathy Hochul announced hundreds of regulatory reforms and changes across dozens of state agencies on Wednesday as part of a sweeping effort to cut red tape using artificial intelligence - with more changes on the horizon. In a draft document shared with The Verge, Hochul's office outlined 516 proposed regulatory changes across [&#8230;]",
+      "source": "The Verge \u2013 AI",
+      "source_weight": 85,
+      "published": "2026-12-09T07:00:00-05:00",
+      "score": 85
+    },
+    {
+      "title": "DOJ links Megaspeed to alleged Nvidia chip smuggling",
+      "link": "https://www.theverge.com/tech/1052234/megaspeed-chip-diversion-indictment-us-doj",
+      "summary": "The US Department of Justice claims a Chinese tech executive worked on behalf of Megaspeed to divert Nvidia's powerful AI chips to China, as reported earlier by The Associated Press and The New York Times. The updated indictment, unsealed today, builds on a federal case against other individuals, including Super Micro cofounder Yih-Shyan \"Wally\" Liaw, [&#8230;]",
+      "source": "The Verge \u2013 AI",
+      "source_weight": 85,
+      "published": "2026-12-08T14:40:46-05:00",
+      "score": 85
+    },
+    {
+      "title": "Microsoft says \u2018humanity has lost control\u2019 of AI, and it\u2019s time to do something about it",
+      "link": "https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety",
+      "summary": "Microsoft President Brad Smith delivered a stark warning to a crowd gathered in Washington, DC, on Tuesday: \"Humanity has lost control, collectively, over the AI we have created.\" The response, he said, should be swift legislative action as Congress' balance of power shifts. Smith said that IT teams across universities, utilities, and every other sector [&#8230;]",
+      "source": "The Verge \u2013 AI",
+      "source_weight": 85,
+      "published": "2026-12-08T13:21:20-05:00",
+      "score": 85
+    },
+    {
+      "title": "Nothing\u2019s Ear Note is a meeting recorder in a nice pair of headphones",
+      "link": "https://www.theverge.com/tech/1051816/nothing-ear-note-recorder-headphones",
+      "summary": "The AI gadget era might still be a ways off, but there is one type of product that's already a hit. It goes by many names: Plaud, Pocket, Notta, HiDock. Its job is to record your life, or at least your meetings, and help you remember all the most important stuff. It's not the sexiest [&#8230;]",
+      "source": "The Verge \u2013 AI",
+      "source_weight": 85,
+      "published": "2026-12-08T11:00:00-05:00",
+      "score": 85
+    },
+    {
+      "title": "AI reveals a hidden weakness in the deadliest form of brain cancer",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261202080923.htm",
+      "summary": "Scientists have cracked some of the hidden rules that allow glioblastoma cells to change their identities and evade treatment. By manipulating key molecular switches, researchers were able to make these aggressive cancer cells less dangerous, revealing a promising new direction for brain cancer therapy.",
+      "source": "ScienceDaily \u2013 AI",
+      "source_weight": 85,
+      "published": "2026-12-08T07:30:59",
+      "score": 85
+    },
+    {
+      "title": "A tiny electronic device that learns like the brain could transform AI",
+      "link": "https://www.sciencedaily.com/releases/2026/11/261129014725.htm",
+      "summary": "Researchers have developed brain-inspired electronic components that can process information, store memories, and adapt based on previous activity. The technology uses special oxide materials to mimic fundamental behaviors of neurons and synapses. A single nanoscale component can even perform three different electronic functions.",
+      "source": "ScienceDaily \u2013 AI",
+      "source_weight": 85,
+      "published": "2026-12-01T07:25:47",
+      "score": 85
+    },
+    {
+      "title": "AI reveals why deadly brain cancer may be so difficult to stop",
+      "link": "https://www.sciencedaily.com/releases/2026/11/261129014723.htm",
+      "summary": "A new AI-powered technology reveals how aggressive brain cancer cells change their shape and movement as they invade healthy tissue and respond to treatment. The findings could help scientists develop more effective ways to stop glioblastoma from spreading and returning.",
+      "source": "ScienceDaily \u2013 AI",
+      "source_weight": 85,
+      "published": "2026-12-02T07:25:20",
+      "score": 85
+    },
+    {
+      "title": "Yale scientists develop brain-computer interface that lets you play video games with your mind",
+      "link": "https://www.sciencedaily.com/releases/2026/11/261128193140.htm",
+      "summary": "Yale researchers have developed a technology that lets people control video games with their minds in less than an hour of training. The breakthrough works by tapping into the brain\u2019s natural activity patterns, dramatically accelerating learning compared with approaches that work against them. Scientists also discovered that the brain reorganizes itself as users master the technology.",
+      "source": "ScienceDaily \u2013 AI",
+      "source_weight": 85,
+      "published": "2026-12-02T06:57:59",
+      "score": 85
+    },
+    {
+      "title": "Princeton scientists build a computer with living brain cells that could transform AI",
+      "link": "https://www.sciencedaily.com/releases/2026/11/261128193125.htm",
+      "summary": "Princeton scientists have fused tens of thousands of living brain cells with microscopic electronics to create a new kind of biological computing device. The innovative 3D system successfully learned to distinguish different patterns of electrical signals, demonstrating the computing potential of living neurons. The technology could help researchers harness the brain\u2019s remarkable energy efficiency to develop more sustainable AI systems.",
+      "source": "ScienceDaily \u2013 AI",
+      "source_weight": 85,
+      "published": "2026-11-30T19:06:49",
+      "score": 85
+    },
+    {
+      "title": "What is a thought made of? Why human consciousness may be beyond AI\u2019s reach",
+      "link": "https://www.sciencedaily.com/releases/2026/11/261124055712.htm",
+      "summary": "A new theory suggests that the brain may chemically encode and retrieve memories rather than relying solely on electrical signals. Researchers propose that interactions between brain cells and their molecular surroundings could help explain the intimate connection between memory, emotion, and thought. Their findings challenge the assumption that increasingly powerful computers could eventually develop human-like consciousness.",
+      "source": "ScienceDaily \u2013 AI",
+      "source_weight": 85,
+      "published": "2026-11-25T04:30:54",
+      "score": 85
+    },
+    {
+      "title": "Strange new materials can crawl, walk, and dig like living creatures",
+      "link": "https://www.sciencedaily.com/releases/2026/11/261121221137.htm",
+      "summary": "Scientists have developed remarkable materials that can crawl, walk, and dig using their own internal energy, potentially paving the way for a new generation of autonomous soft robots. They also discovered that making individual components more active can paradoxically make the entire material less responsive, challenging a long-standing principle of engineering.",
+      "source": "ScienceDaily \u2013 AI",
+      "source_weight": 85,
+      "published": "2026-11-23T19:05:29",
+      "score": 85
+    },
+    {
+      "title": "AI may not work like the human brain after all, scientists discover",
+      "link": "https://www.sciencedaily.com/releases/2026/11/261120075701.htm",
+      "summary": "AI may not think like the human brain after all, according to a striking new discovery that challenges how scientists understand artificial intelligence. Researchers found that even AI models that closely predict brain activity may rely on internal processes the brain doesn't use, raising important questions about their reliability in neuroscience research.",
+      "source": "ScienceDaily \u2013 AI",
+      "source_weight": 85,
+      "published": "2026-11-21T10:24:58",
+      "score": 85
+    },
+    {
+      "title": "AI uncovers hidden bladder cancer warning signs years before diagnosis",
+      "link": "https://www.sciencedaily.com/releases/2026/11/261120075604.htm",
+      "summary": "Scientists have developed an AI tool that can uncover hidden warning signs of bladder cancer up to five years before diagnosis, identifying 85% of cases in a major study involving nearly 70,000 patients. By revealing subtle patterns that conventional screening misses, the technology could help doctors detect cancer earlier and spare patients unnecessary invasive procedures.",
+      "source": "ScienceDaily \u2013 AI",
+      "source_weight": 85,
+      "published": "2026-11-21T22:43:18",
+      "score": 85
+    },
+    {
+      "title": "Aligning crystals to unlock a new generation of semiconductors",
+      "link": "https://techxplore.com/news/2026-12-aligning-crystals-generation-semiconductors.html",
+      "summary": "Semiconductors form the foundation of almost all modern electronics and play an important role in technologies that convert light into electricity or drive chemical reactions. A new scientific discovery could unlock the full potential of certain semiconductor materials for a range of applications from optoelectronic sensors to sustainable fuel production.",
+      "source": "Phys.org \u2013 Technology",
+      "source_weight": 80,
+      "published": "2026-12-09T12:32:17",
+      "score": 80
+    },
+    {
+      "title": "Civil engineering lab reveals a bright idea for safer crosswalks",
+      "link": "https://techxplore.com/news/2026-12-civil-lab-reveals-bright-idea.html",
+      "summary": "Does the color \"temperature\" of lighting at crosswalks help drivers detect pedestrians earlier, giving them more time to react? The answer could be lifesaving, said Tom Shi, a University of Wisconsin\u2013Milwaukee (UWM) assistant professor of civil and environmental engineering.",
+      "source": "Phys.org \u2013 Technology",
+      "source_weight": 80,
+      "published": "2026-12-09T11:20:13",
+      "score": 80
+    },
+    {
+      "title": "A rolling edible robot could feed disaster survivors",
+      "link": "https://techxplore.com/news/2026-12-edible-robot-disaster-survivors.html",
+      "summary": "When natural disasters or other emergencies occur and people become trapped, time is of the essence. The longer they go without food and water, the slimmer their chances of survival. While search-and-rescue robots can help deliver emergency supplies, their bulky mechanical and electronic components limit how much they can carry.",
+      "source": "Phys.org \u2013 Technology",
+      "source_weight": 80,
+      "published": "2026-12-09T11:20:09",
+      "score": 80
+    },
+    {
+      "title": "Vibrations at the wrist can produce localized sensations across the hand for more immersive virtual experiences",
+      "link": "https://techxplore.com/news/2026-12-vibrations-wrist-localized-sensations-immersive.html",
+      "summary": "Imagine pressing a virtual button and feeling it beneath your fingertip or reaching out to touch a digital object and feeling it against your palm\u2014all without wearing a glove or holding a controller. Researchers at Rice University are exploring how the natural mechanics of the human hand could make that possible.",
+      "source": "Phys.org \u2013 Technology",
+      "source_weight": 80,
+      "published": "2026-12-09T11:00:27",
+      "score": 80
+    },
+    {
+      "title": "Q&A: Why self-driving cars aren't everywhere yet",
+      "link": "https://techxplore.com/news/2026-12-qa-cars.html",
+      "summary": "Driverless taxis now carry paying riders, but it's not just government policies that restrict the technology to a handful of cities. Expanding robotaxi operations to new environments and scenarios can reduce safety in situations that these vehicles had previously mastered, according to a team of academic and industry researchers led by University of Michigan Engineering professor Liu.",
+      "source": "Phys.org \u2013 Technology",
+      "source_weight": 80,
+      "published": "2026-12-09T11:00:11",
+      "score": 80
+    },
+    {
+      "title": "Designing deep-learning models that require less memory and power when deployed",
+      "link": "https://techxplore.com/news/2026-12-deep-require-memory-power-deployed.html",
+      "summary": "When creating deep-learning models, engineers are often forced to use certain model designs because they are easier to train\u2014even if the model, once deployed, is less efficient or less interpretable (meaning its reasoning is difficult for a human to discern).",
+      "source": "Phys.org \u2013 Technology",
+      "source_weight": 80,
+      "published": "2026-12-09T10:40:03",
+      "score": 80
+    },
+    {
+      "title": "Engineers use existing fiber-optic cables to detect ground vibrations",
+      "link": "https://techxplore.com/news/2026-12-fiber-optic-cables-ground-vibrations.html",
+      "summary": "Over three days this spring, tens of thousands of fans of K-pop supergroup BTS streamed into Stanford Stadium for a trio of sold-out shows. The university routed traffic, closed roads and set up a special pickup and drop-off area for rideshares to manage the massive crowds. As the band played, more than 50,000 fans jumped to the beat, cheered and sang along with the lyrics.",
+      "source": "Phys.org \u2013 Technology",
+      "source_weight": 80,
+      "published": "2026-12-09T10:20:01",
+      "score": 80
+    },
+    {
+      "title": "AI saves time for a sliver of the workforce, survey shows",
+      "link": "https://techxplore.com/news/2026-12-ai-sliver-workforce-survey.html",
+      "summary": "From digging through databases to farming out emails to bots, using AI at work might seem like the new normal. Hand off the busywork and get some of your day back\u2014that's the hope.",
+      "source": "Phys.org \u2013 Technology",
+      "source_weight": 80,
+      "published": "2026-12-09T08:50:01",
+      "score": 80
+    }
+  ],
+  "by_source": {
+    "TechCrunch \u2013 AI": [
+      {
+        "title": "As Google launches its AI agent \u2018minis,\u2019 Meta\u2019s Muse comes to Messenger",
+        "link": "https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/",
+        "summary": "Meta's Muse is now available in Messenger's app and in Messenger on Facebook.",
+        "source": "TechCrunch \u2013 AI",
+        "source_weight": 90,
+        "published": "2026-12-09T17:50:19+00:00",
+        "score": 120
+      },
+      {
+        "title": "Google launches Gemini minis, cute assistants like Dots and Muse meant to help you with work",
+        "link": "https://techcrunch.com/2026/12/09/google-launches-gemini-minis-cute-assistants-like-dots-and-muse-meant-to-help-you-with-work/",
+        "summary": "Google has launched its own breed of cute little AI helpers.",
+        "source": "TechCrunch \u2013 AI",
+        "source_weight": 90,
+        "published": "2026-12-09T14:30:00+00:00",
+        "score": 110
+      },
+      {
+        "title": "ChatGPT is once again Apple\u2019s most downloaded free iPhone app in the US",
+        "link": "https://techcrunch.com/2026/12/09/chatgpt-is-once-again-apples-most-downloaded-free-iphone-app-in-the-us/",
+        "summary": "ChatGPT was followed by Google Gemini, TikTok, WhatsApp, Google, Threads, YouTube, Instagram, Gmail, and CapCut.",
+        "source": "TechCrunch \u2013 AI",
+        "source_weight": 90,
+        "published": "2026-12-09T17:47:47+00:00",
+        "score": 100
+      },
+      {
+        "title": "AgentPhone raises $4.5M to give AI agents their own phone numbers",
+        "link": "https://techcrunch.com/2026/12/09/agentphone-raises-4-5m-to-give-ai-agents-their-own-phone-numbers/",
+        "summary": "The YC-backed startup lets AI agents sign themselves up for phone numbers and communicate across multiple messaging platforms.",
+        "source": "TechCrunch \u2013 AI",
+        "source_weight": 90,
+        "published": "2026-12-09T15:25:26+00:00",
+        "score": 100
+      },
+      {
+        "title": "Microsoft calls for AI laws, warning that agents are slipping out of human control",
+        "link": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/",
+        "summary": "Microsoft on Tuesday warned that AI has already gotten so out of control, agents have created their own language to communicate in ways humans can't understand. It is calling for immediate regulation of AI labs building dangerous models.",
+        "source": "TechCrunch \u2013 AI",
+        "source_weight": 90,
+        "published": "2026-12-08T23:06:51+00:00",
+        "score": 100
+      }
+    ],
+    "The Verge \u2013 AI": [
+      {
+        "title": "Google is rolling out its Gemini AI agent for work",
+        "link": "https://www.theverge.com/tech/1052532/google-gemini-ai-agent-work-minis",
+        "summary": "Google is now globally rolling out the Gemini agent, a work-focused AI agent that can accomplish tasks inside Google Workspace products and other connected services like Slack, and it's also announcing that people will be able to make specialized \"Minis\" AI agents for individual or team use. The Gemini agent runs in the cloud, meaning [&#8230;]",
+        "source": "The Verge \u2013 AI",
+        "source_weight": 85,
+        "published": "2026-12-09T09:30:00-05:00",
+        "score": 115
+      },
+      {
+        "title": "Anthropic blocks Claude from cybersecurity research that could crack encryption",
+        "link": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research",
+        "summary": "Anthropic will now prevent Claude from developing new or improved ways to break cryptography - the backbone of internet security. In its announcement, Anthropic says it's updating its usage policy in light of recent advancements that led its AI models to find weaknesses in cryptography. The safeguards will prevent users from using Claude to research [&#8230;]",
+        "source": "The Verge \u2013 AI",
+        "source_weight": 85,
+        "published": "2026-12-08T16:31:00-05:00",
+        "score": 105
+      },
+      {
+        "title": "The transition to post-quantum cryptography is urgent but confusing",
+        "link": "https://www.theverge.com/ai-artificial-intelligence/1052977/the-transition-to-post-quantum-cryptography-is-urgent-but-confusing",
+        "summary": "The security of much of the internet rests on the assumption that some mathematical problems are just too hard to solve. But between the NSA releasing guidance about the need to \"immediately accelerate the transition to post-quantum cryptography\" and the world's tech giants sounding the alarm about secretive AI findings that underscore \"weaknesses in some [&#8230;]",
+        "source": "The Verge \u2013 AI",
+        "source_weight": 85,
+        "published": "2026-12-09T12:34:17-05:00",
+        "score": 95
+      },
+      {
+        "title": "Canva\u2019s new AI agent can design across its entire platform",
+        "link": "https://www.theverge.com/tech/1052003/canva-cora-ai-agent-launch",
+        "summary": "Canva says it is upgrading its platform with a new AI agent that has a deeper understanding of its formats and tools, allowing it to create better designs more efficiently. The AI agent, called Cora, uses Canva's creative suite to generate presentations, docs, sheets, websites, social media posts, videos, and more, and it lets you [&#8230;]",
+        "source": "The Verge \u2013 AI",
+        "source_weight": 85,
+        "published": "2026-12-08T13:00:00-05:00",
+        "score": 95
+      },
+      {
+        "title": "Google\u2019s Nano Banana 3 AI image generator can match your custom style",
+        "link": "https://www.theverge.com/tech/1051620/google-gemini-nano-banana-3-ai-image-generator",
+        "summary": "Google is announcing its new Nano Banana 3 image model today alongside an updated image generation experience in the Gemini app. As part of the changes, you can now build a \"custom style\" to use with images and make simple tweaks that sometimes would be done in more powerful editors like Photoshop or Canva. One [&#8230;]",
+        "source": "The Verge \u2013 AI",
+        "source_weight": 85,
+        "published": "2026-12-08T12:00:00-05:00",
+        "score": 95
+      }
+    ],
+    "Google AI Blog": [
+      {
+        "title": "Generative AI to quantify uncertainty in weather forecasting",
+        "link": "http://blog.research.google/2024/03/generative-ai-to-quantify-uncertainty.html",
+        "summary": "",
+        "source": "Google AI Blog",
+        "source_weight": 100,
+        "published": "2024-03-29T11:03:00-07:00",
+        "score": 100
+      },
+      {
+        "title": "AutoBNN: Probabilistic time series forecasting with compositional bayesian neural networks",
+        "link": "http://blog.research.google/2024/03/autobnn-probabilistic-time-series.html",
+        "summary": "",
+        "source": "Google AI Blog",
+        "source_weight": 100,
+        "published": "2024-03-28T13:53:00-07:00",
+        "score": 100
+      },
+      {
+        "title": "Computer-aided diagnosis for lung cancer screening",
+        "link": "http://blog.research.google/2024/03/computer-aided-diagnosis-for-lung.html",
+        "summary": "",
+        "source": "Google AI Blog",
+        "source_weight": 100,
+        "published": "2024-03-20T13:54:00-07:00",
+        "score": 100
+      },
+      {
+        "title": "Using AI to expand global access to reliable flood forecasts",
+        "link": "http://blog.research.google/2024/03/using-ai-to-expand-global-access-to.html",
+        "summary": "",
+        "source": "Google AI Blog",
+        "source_weight": 100,
+        "published": "2024-03-20T09:06:00-07:00",
+        "score": 100
+      },
+      {
+        "title": "ScreenAI: A visual language model for UI and visually-situated language understanding",
+        "link": "http://blog.research.google/2024/03/screenai-visual-language-model-for-ui.html",
+        "summary": "",
+        "source": "Google AI Blog",
+        "source_weight": 100,
+        "published": "2024-03-19T13:15:00-07:00",
+        "score": 100
+      }
+    ],
+    "ScienceDaily \u2013 AI": [
+      {
+        "title": "IBM quantum computer solves problem classical computers can\u2019t in just 15 minutes",
+        "link": "https://www.sciencedaily.com/releases/2026/11/261123231244.htm",
+        "summary": "IBM and University of Chicago researchers have demonstrated that a quantum computer can complete an extraordinarily complex calculation in just 15 minutes, beyond the practical reach of leading classical computing methods. A novel error-detection technique also allows scientists to establish confidence in the accuracy of the results, overcoming a major hurdle in quantum computing.",
+        "source": "ScienceDaily \u2013 AI",
+        "source_weight": 85,
+        "published": "2026-11-23T23:46:12",
+        "score": 95
+      },
+      {
+        "title": "AI reveals a hidden weakness in the deadliest form of brain cancer",
+        "link": "https://www.sciencedaily.com/releases/2026/12/261202080923.htm",
+        "summary": "Scientists have cracked some of the hidden rules that allow glioblastoma cells to change their identities and evade treatment. By manipulating key molecular switches, researchers were able to make these aggressive cancer cells less dangerous, revealing a promising new direction for brain cancer therapy.",
+        "source": "ScienceDaily \u2013 AI",
+        "source_weight": 85,
+        "published": "2026-12-08T07:30:59",
+        "score": 85
+      },
+      {
+        "title": "A tiny electronic device that learns like the brain could transform AI",
+        "link": "https://www.sciencedaily.com/releases/2026/11/261129014725.htm",
+        "summary": "Researchers have developed brain-inspired electronic components that can process information, store memories, and adapt based on previous activity. The technology uses special oxide materials to mimic fundamental behaviors of neurons and synapses. A single nanoscale component can even perform three different electronic functions.",
+        "source": "ScienceDaily \u2013 AI",
+        "source_weight": 85,
+        "published": "2026-12-01T07:25:47",
+        "score": 85
+      },
+      {
+        "title": "AI reveals why deadly brain cancer may be so difficult to stop",
+        "link": "https://www.sciencedaily.com/releases/2026/11/261129014723.htm",
+        "summary": "A new AI-powered technology reveals how aggressive brain cancer cells change their shape and movement as they invade healthy tissue and respond to treatment. The findings could help scientists develop more effective ways to stop glioblastoma from spreading and returning.",
+        "source": "ScienceDaily \u2013 AI",
+        "source_weight": 85,
+        "published": "2026-12-02T07:25:20",
+        "score": 85
+      },
+      {
+        "title": "Yale scientists develop brain-computer interface that lets you play video games with your mind",
+        "link": "https://www.sciencedaily.com/releases/2026/11/261128193140.htm",
+        "summary": "Yale researchers have developed a technology that lets people control video games with their minds in less than an hour of training. The breakthrough works by tapping into the brain\u2019s natural activity patterns, dramatically accelerating learning compared with approaches that work against them. Scientists also discovered that the brain reorganizes itself as users master the technology.",
+        "source": "ScienceDaily \u2013 AI",
+        "source_weight": 85,
+        "published": "2026-12-02T06:57:59",
+        "score": 85
+      }
+    ],
+    "Phys.org \u2013 Technology": [
+      {
+        "title": "AI regulation in Asian countries focuses more on stability and efficiency",
+        "link": "https://techxplore.com/news/2026-12-ai-asian-countries-focuses-stability.html",
+        "summary": "Asian countries make extensive use of AI to carry out government tasks. What are their core principles and what are the consequences for global AI policy?",
+        "source": "Phys.org \u2013 Technology",
+        "source_weight": 80,
+        "published": "2026-12-09T11:40:06",
+        "score": 90
+      },
+      {
+        "title": "AI method helps recover hidden information from quantum computations",
+        "link": "https://techxplore.com/news/2026-12-ai-method-recover-hidden-quantum.html",
+        "summary": "To make sense of the often error-ridden results of quantum computations, researchers in Sweden have now developed a machine-learning method that can recover information that would otherwise be obscured. Published in the journal Algorithms, the research aims to solve a persistent problem. Computers performing quantum calculations often produce what's referred to as \"noise\"\u2014an output that's distorted due to any number of influences, from minute environmental fluctuations to hardware imperfections.",
+        "source": "Phys.org \u2013 Technology",
+        "source_weight": 80,
+        "published": "2026-12-09T10:13:15",
+        "score": 90
+      },
+      {
+        "title": "Aligning crystals to unlock a new generation of semiconductors",
+        "link": "https://techxplore.com/news/2026-12-aligning-crystals-generation-semiconductors.html",
+        "summary": "Semiconductors form the foundation of almost all modern electronics and play an important role in technologies that convert light into electricity or drive chemical reactions. A new scientific discovery could unlock the full potential of certain semiconductor materials for a range of applications from optoelectronic sensors to sustainable fuel production.",
+        "source": "Phys.org \u2013 Technology",
+        "source_weight": 80,
+        "published": "2026-12-09T12:32:17",
+        "score": 80
+      },
+      {
+        "title": "Civil engineering lab reveals a bright idea for safer crosswalks",
+        "link": "https://techxplore.com/news/2026-12-civil-lab-reveals-bright-idea.html",
+        "summary": "Does the color \"temperature\" of lighting at crosswalks help drivers detect pedestrians earlier, giving them more time to react? The answer could be lifesaving, said Tom Shi, a University of Wisconsin\u2013Milwaukee (UWM) assistant professor of civil and environmental engineering.",
+        "source": "Phys.org \u2013 Technology",
+        "source_weight": 80,
+        "published": "2026-12-09T11:20:13",
+        "score": 80
+      },
+      {
+        "title": "A rolling edible robot could feed disaster survivors",
+        "link": "https://techxplore.com/news/2026-12-edible-robot-disaster-survivors.html",
+        "summary": "When natural disasters or other emergencies occur and people become trapped, time is of the essence. The longer they go without food and water, the slimmer their chances of survival. While search-and-rescue robots can help deliver emergency supplies, their bulky mechanical and electronic components limit how much they can carry.",
+        "source": "Phys.org \u2013 Technology",
+        "source_weight": 80,
+        "published": "2026-12-09T11:20:09",
+        "score": 80
+      }
+    ]
+  }
+}
