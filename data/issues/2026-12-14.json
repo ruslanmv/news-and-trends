@@ -1,0 +1,736 @@
+{
+  "generated_at": "2026-12-14T21:48:10.695550",
+  "issue_date": "2026-12-14",
+  "topic_of_week": "agent",
+  "top_terms": [
+    [
+      "agent",
+      11
+    ],
+    [
+      "OpenAI",
+      10
+    ],
+    [
+      "Google",
+      7
+    ],
+    [
+      "Meta",
+      6
+    ],
+    [
+      "Gemini",
+      5
+    ],
+    [
+      "Claude",
+      3
+    ],
+    [
+      "Anthropic",
+      3
+    ],
+    [
+      "ChatGPT",
+      3
+    ],
+    [
+      "Quantum",
+      3
+    ],
+    [
+      "large language model",
+      2
+    ]
+  ],
+  "articles": [
+    {
+      "title": "Google\u2019s new Gemini agent takes on Muse and Instinct",
+      "link": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/",
+      "summary": "Google is making the new Gemini agent available to users in the U.S., Canada, Australia, and South Korea.",
+      "source": "TechCrunch \u2013 AI",
+      "source_weight": 90,
+      "published": "2026-12-14T17:00:00+00:00",
+      "score": 120
+    },
+    {
+      "title": "Talk like a graph: Encoding graphs for large language models",
+      "link": "http://blog.research.google/2024/03/talk-like-graph-encoding-graphs-for.html",
+      "summary": "",
+      "source": "Google AI Blog",
+      "source_weight": 100,
+      "published": "2024-03-12T14:15:00-07:00",
+      "score": 110
+    },
+    {
+      "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
+      "link": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
+      "summary": "Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concerns that competitive pressures inside the labs have undermined efforts to ensure AI safety.",
+      "source": "TechCrunch \u2013 AI",
+      "source_weight": 90,
+      "published": "2026-12-12T18:00:00+00:00",
+      "score": 110
+    },
+    {
+      "title": "OpenAI claims ChatGPT will use your computer faster than you can with Skydive",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use",
+      "summary": "OpenAI is rolling out a big upgrade to ChatGPT's macOS desktop app, saying it can now control your computer to get things done \"in a fraction of the time it would take a human.\" It's calling the speedier interface Skydive, and it operates using OpenAI's new GPT-6.1 Terra model, allowing it to click through apps, [&#8230;]",
+      "source": "The Verge \u2013 AI",
+      "source_weight": 85,
+      "published": "2026-12-14T14:00:00-05:00",
+      "score": 105
+    },
+    {
+      "title": "Gemini AI is getting a Muse-like agentic makeover",
+      "link": "https://www.theverge.com/tech/1055733/google-gemini-ai-agent",
+      "summary": "Google is giving Gemini a big revamp that makes it look and work more similarly to buzzy AI agents like Meta's Muse. Google is playing a little catch-up here. While Google arguably beat Meta to AI agents with the impressive Gemini Spark earlier this year, that was initially gated behind Google's AI Ultra plan, and [&#8230;]",
+      "source": "The Verge \u2013 AI",
+      "source_weight": 85,
+      "published": "2026-12-14T12:00:00-05:00",
+      "score": 105
+    },
+    {
+      "title": "Generative AI to quantify uncertainty in weather forecasting",
+      "link": "http://blog.research.google/2024/03/generative-ai-to-quantify-uncertainty.html",
+      "summary": "",
+      "source": "Google AI Blog",
+      "source_weight": 100,
+      "published": "2024-03-29T11:03:00-07:00",
+      "score": 100
+    },
+    {
+      "title": "AutoBNN: Probabilistic time series forecasting with compositional bayesian neural networks",
+      "link": "http://blog.research.google/2024/03/autobnn-probabilistic-time-series.html",
+      "summary": "",
+      "source": "Google AI Blog",
+      "source_weight": 100,
+      "published": "2024-03-28T13:53:00-07:00",
+      "score": 100
+    },
+    {
+      "title": "Computer-aided diagnosis for lung cancer screening",
+      "link": "http://blog.research.google/2024/03/computer-aided-diagnosis-for-lung.html",
+      "summary": "",
+      "source": "Google AI Blog",
+      "source_weight": 100,
+      "published": "2024-03-20T13:54:00-07:00",
+      "score": 100
+    },
+    {
+      "title": "Using AI to expand global access to reliable flood forecasts",
+      "link": "http://blog.research.google/2024/03/using-ai-to-expand-global-access-to.html",
+      "summary": "",
+      "source": "Google AI Blog",
+      "source_weight": 100,
+      "published": "2024-03-20T09:06:00-07:00",
+      "score": 100
+    },
+    {
+      "title": "ScreenAI: A visual language model for UI and visually-situated language understanding",
+      "link": "http://blog.research.google/2024/03/screenai-visual-language-model-for-ui.html",
+      "summary": "",
+      "source": "Google AI Blog",
+      "source_weight": 100,
+      "published": "2024-03-19T13:15:00-07:00",
+      "score": 100
+    },
+    {
+      "title": "SCIN: A new resource for representative dermatology images",
+      "link": "http://blog.research.google/2024/03/scin-new-resource-for-representative.html",
+      "summary": "",
+      "source": "Google AI Blog",
+      "source_weight": 100,
+      "published": "2024-03-19T08:00:00-07:00",
+      "score": 100
+    },
+    {
+      "title": "MELON: Reconstructing 3D objects from images with unknown poses",
+      "link": "http://blog.research.google/2024/03/melon-reconstructing-3d-objects-from.html",
+      "summary": "",
+      "source": "Google AI Blog",
+      "source_weight": 100,
+      "published": "2024-03-18T11:41:00-07:00",
+      "score": 100
+    },
+    {
+      "title": "HEAL: A framework for health equity assessment of machine learning performance",
+      "link": "http://blog.research.google/2024/03/heal-framework-for-health-equity.html",
+      "summary": "",
+      "source": "Google AI Blog",
+      "source_weight": 100,
+      "published": "2024-03-15T11:22:00-07:00",
+      "score": 100
+    },
+    {
+      "title": "Cappy: Outperforming and boosting large multi-task language models with a small scorer",
+      "link": "http://blog.research.google/2024/03/cappy-outperforming-and-boosting-large.html",
+      "summary": "",
+      "source": "Google AI Blog",
+      "source_weight": 100,
+      "published": "2024-03-14T12:38:00-07:00",
+      "score": 100
+    },
+    {
+      "title": "OpenAI\u2019s Skydive offers high-speed voice-controlled computer use",
+      "link": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/",
+      "summary": "Skydive allows you to control your computer by speaking to OpenAI's models directly.",
+      "source": "TechCrunch \u2013 AI",
+      "source_weight": 90,
+      "published": "2026-12-14T19:38:11+00:00",
+      "score": 100
+    },
+    {
+      "title": "Claude users\u2019 biggest request is AI safety",
+      "link": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
+      "summary": "Anthropic asked 490,074 Claude and Claude Code users about how AI has affected their lives and what they want from the company.",
+      "source": "TechCrunch \u2013 AI",
+      "source_weight": 90,
+      "published": "2026-12-13T19:33:17+00:00",
+      "score": 100
+    },
+    {
+      "title": "Google may have paused its work with data-labeling startup Mercor",
+      "link": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
+      "summary": "The news is ostensibly unrelated to accusations about Mercor's business in China.",
+      "source": "TechCrunch \u2013 AI",
+      "source_weight": 90,
+      "published": "2026-12-12T20:50:56+00:00",
+      "score": 100
+    },
+    {
+      "title": "Publishers say Meta planned book-scanning operation to train AI on millions of titles",
+      "link": "https://www.theverge.com/tech/1055677/meta-project-vellum-book-scanning",
+      "summary": "Meta aimed to avoid book piracy concerns when training its AI models by purchasing millions of physical copies and running them through industrial scanners - potentially destroying them in the process, according to a report from Politico. Internal documents revealed as part of copyright lawsuits against Meta lay out \"Project Vellum,\" an operation that at [&#8230;]",
+      "source": "The Verge \u2013 AI",
+      "source_weight": 85,
+      "published": "2026-12-14T10:27:04-05:00",
+      "score": 95
+    },
+    {
+      "title": "OpenAI\u2019s new water and power numbers are missing the big picture",
+      "link": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
+      "summary": "OpenAI is measuring its environmental impact in sesame seeds and seconds of TV watched, not the toll data centers actually take in communities. In a new technical report and blog post published this week, OpenAI revealed that a single ChatGPT query uses a median 0.33 watt-hours of energy - or roughly 15 seconds of television [&#8230;]",
+      "source": "The Verge \u2013 AI",
+      "source_weight": 85,
+      "published": "2026-12-12T12:24:57-05:00",
+      "score": 95
+    },
+    {
+      "title": "IBM quantum computer solves problem classical computers can\u2019t in just 15 minutes",
+      "link": "https://www.sciencedaily.com/releases/2026/11/261123231244.htm",
+      "summary": "IBM and University of Chicago researchers have demonstrated that a quantum computer can complete an extraordinarily complex calculation in just 15 minutes, beyond the practical reach of leading classical computing methods. A novel error-detection technique also allows scientists to establish confidence in the accuracy of the results, overcoming a major hurdle in quantum computing.",
+      "source": "ScienceDaily \u2013 AI",
+      "source_weight": 85,
+      "published": "2026-11-23T23:46:12",
+      "score": 95
+    },
+    {
+      "title": "Perplexity raises at $35 billion valuation with participation from Nvidia",
+      "link": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/",
+      "summary": "Perplexity's pivot to enterprise AI is working.",
+      "source": "TechCrunch \u2013 AI",
+      "source_weight": 90,
+      "published": "2026-12-14T20:41:52+00:00",
+      "score": 90
+    },
+    {
+      "title": "Apple says Siri Recap and Live Rewind won\u2019t ship with its latest software update",
+      "link": "https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update/",
+      "summary": "Apple says it\u2019s continuing to refine its Audio Intelligence features while rolling out new Siri AI tools across its apps and devices.",
+      "source": "TechCrunch \u2013 AI",
+      "source_weight": 90,
+      "published": "2026-12-14T19:32:28+00:00",
+      "score": 90
+    },
+    {
+      "title": "In 2027, Apple could launch smart glasses and so many iPhones",
+      "link": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/",
+      "summary": "Apple will mark the 20-year anniversary of the iPhone with a barrage of new products.",
+      "source": "TechCrunch \u2013 AI",
+      "source_weight": 90,
+      "published": "2026-12-13T21:51:05+00:00",
+      "score": 90
+    },
+    {
+      "title": "There\u2019s more to the AI viking slop that\u2019s circulating on the internet",
+      "link": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-on-the-internet/",
+      "summary": "These videos echo Viking-inspired imagery that lingers around far-right political movements.",
+      "source": "TechCrunch \u2013 AI",
+      "source_weight": 90,
+      "published": "2026-12-13T16:00:00+00:00",
+      "score": 90
+    },
+    {
+      "title": "Researchers found that video games like Tetris can hinder AI cyberattacks",
+      "link": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/",
+      "summary": "Researchers identified an unusual tool that could help combat the growing threat of AI-powered cyberattacks.",
+      "source": "TechCrunch \u2013 AI",
+      "source_weight": 90,
+      "published": "2026-12-13T15:00:00+00:00",
+      "score": 90
+    },
+    {
+      "title": "AI telephone experiment: How messages change as they pass from one agent to the next",
+      "link": "https://techxplore.com/news/2026-12-ai-messages-agent.html",
+      "summary": "Most people now understand that large language model (LLM) agents talk to one another, even though it may not be in a language we humans recognize. Interestingly, AI agents even have their own social media channels, which (like our common social platforms) have a reputation for occasionally passing along false or inaccurate information.",
+      "source": "Phys.org \u2013 Technology",
+      "source_weight": 80,
+      "published": "2026-12-14T14:40:10",
+      "score": 90
+    },
+    {
+      "title": "Apple\u2019s iOS 27.3 update expands Siri AI",
+      "link": "https://www.theverge.com/tech/1055610/apple-ios-27-3-update-availability",
+      "summary": "Apple has just released iOS 27.3, introducing expanded capabilities for Siri AI alongside additional updates to the Safari, Health, and Apple TV apps on iPhones. It's another big software update since Apple launched its long-awaited Siri AI overhaul with iOS 27 in September, with Bloomberg reporting that even bigger multitasking-focused updates are expected for iOS [&#8230;]",
+      "source": "The Verge \u2013 AI",
+      "source_weight": 85,
+      "published": "2026-12-14T13:32:19-05:00",
+      "score": 85
+    },
+    {
+      "title": "Apple is delaying Siri Recap and Live Rewind",
+      "link": "https://www.theverge.com/news/1055729/apple-is-delaying-siri-recap-and-live-rewind",
+      "summary": "Apple is delaying Siri Recap and Live Rewind, two features that would've let users turn the Apple Watch Series 12 and Ultra 4 into always-listening devices. \"We are delaying the public release of Siri Recap and Live Rewind while we continue to refine them and address feedback from customers and the broader community,\" Apple spokesperson [&#8230;]",
+      "source": "The Verge \u2013 AI",
+      "source_weight": 85,
+      "published": "2026-12-14T13:16:12-05:00",
+      "score": 85
+    },
+    {
+      "title": "Apple CEO John Ternus says he uses AI \u2018many times a day,\u2019 and not just Siri",
+      "link": "https://www.theverge.com/tech/1055800/john-ternus-omr-podcast-apple-ai-interview",
+      "summary": "If you ask John Ternus, Apple isn't \"passive\" on AI - it just doesn't want to \"ship technology for technology's sake.\" Apple's sluggish roll-out of its AI features was one of the biggest problems facing Apple's new CEO when he took over for Tim Cook earlier this year, as the company continues to lag behind [&#8230;]",
+      "source": "The Verge \u2013 AI",
+      "source_weight": 85,
+      "published": "2026-12-14T12:37:01-05:00",
+      "score": 85
+    },
+    {
+      "title": "Stack Overflow\u2019s boss insists it isn\u2019t dying",
+      "link": "https://www.theverge.com/podcast/1049447/stack-overflow-ceo-prashanth-chandrasekar-ai-coding-agents-claude-code-codex",
+      "summary": "Today, I&#8217;m talking with Stack Overflow CEO Prashanth Chandrasekar. It\u2019s Prasanth\u2019s third time on the show, and it\u2019s fair to say our conversations about what Stack Overflow is and who it\u2019s for have been radically different every time. That\u2019s because of AI, of course; agents are now writing an enormous amount of code, and Stack [&#8230;]",
+      "source": "The Verge \u2013 AI",
+      "source_weight": 85,
+      "published": "2026-12-14T10:00:00-05:00",
+      "score": 85
+    },
+    {
+      "title": "Researchers derailed AI cyberattacks with video games",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
+      "summary": "Security firm Tracebit demonstrated that, in some cases, video games could distract AI agents tasked with executing cyberattacks. In an experimental setting, researchers asked several agents to perform a security assessment of a vulnerable AWS environment. But the researchers left roadblocks in their way, in the form of games modeled on Tetris, Space Invaders, Breakout, [&#8230;]",
+      "source": "The Verge \u2013 AI",
+      "source_weight": 85,
+      "published": "2026-12-12T14:13:02-05:00",
+      "score": 85
+    },
+    {
+      "title": "AI fan films have none of their low-budget predecessors\u2019 human charm",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1055263/ai-desi-batman",
+      "summary": "Most of this year's bigger AI \"films\" like Odysseus: The Fall have just been pale imitations of studio blockbusters. They've been sloppy, but you could see how their creators were trying to mimic the look and feel of professionally produced, prestige features. But one of the latest series of AI productions to hit the internet [&#8230;]",
+      "source": "The Verge \u2013 AI",
+      "source_weight": 85,
+      "published": "2026-12-12T07:00:00-05:00",
+      "score": 85
+    },
+    {
+      "title": "Tiny wires that outperform copper could revolutionize computer chips",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261213004654.htm",
+      "summary": "Stanford researchers have discovered that niobium phosphide becomes better at conducting electricity as it shrinks, defying the limitations of conventional copper wiring. The breakthrough could unlock a new generation of smaller, more powerful, and energy-efficient computer chips.",
+      "source": "ScienceDaily \u2013 AI",
+      "source_weight": 85,
+      "published": "2026-12-14T06:31:17",
+      "score": 85
+    },
+    {
+      "title": "AI beats humans at creative writing but has one surprising weakness",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261209235637.htm",
+      "summary": "Scientists have discovered that humans and AI bring surprisingly complementary strengths to creative tasks, with AI boosting imagination and humans preserving diversity. Working together, they achieved a balance of creativity and originality that neither could match independently.",
+      "source": "ScienceDaily \u2013 AI",
+      "source_weight": 85,
+      "published": "2026-12-11T07:54:29",
+      "score": 85
+    },
+    {
+      "title": "AI reveals a hidden weakness in the deadliest form of brain cancer",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261202080923.htm",
+      "summary": "Scientists have cracked some of the hidden rules that allow glioblastoma cells to change their identities and evade treatment. By manipulating key molecular switches, researchers were able to make these aggressive cancer cells less dangerous, revealing a promising new direction for brain cancer therapy.",
+      "source": "ScienceDaily \u2013 AI",
+      "source_weight": 85,
+      "published": "2026-12-08T07:30:59",
+      "score": 85
+    },
+    {
+      "title": "A tiny electronic device that learns like the brain could transform AI",
+      "link": "https://www.sciencedaily.com/releases/2026/11/261129014725.htm",
+      "summary": "Researchers have developed brain-inspired electronic components that can process information, store memories, and adapt based on previous activity. The technology uses special oxide materials to mimic fundamental behaviors of neurons and synapses. A single nanoscale component can even perform three different electronic functions.",
+      "source": "ScienceDaily \u2013 AI",
+      "source_weight": 85,
+      "published": "2026-12-01T07:25:47",
+      "score": 85
+    },
+    {
+      "title": "AI reveals why deadly brain cancer may be so difficult to stop",
+      "link": "https://www.sciencedaily.com/releases/2026/11/261129014723.htm",
+      "summary": "A new AI-powered technology reveals how aggressive brain cancer cells change their shape and movement as they invade healthy tissue and respond to treatment. The findings could help scientists develop more effective ways to stop glioblastoma from spreading and returning.",
+      "source": "ScienceDaily \u2013 AI",
+      "source_weight": 85,
+      "published": "2026-12-02T07:25:20",
+      "score": 85
+    },
+    {
+      "title": "Yale scientists develop brain-computer interface that lets you play video games with your mind",
+      "link": "https://www.sciencedaily.com/releases/2026/11/261128193140.htm",
+      "summary": "Yale researchers have developed a technology that lets people control video games with their minds in less than an hour of training. The breakthrough works by tapping into the brain\u2019s natural activity patterns, dramatically accelerating learning compared with approaches that work against them. Scientists also discovered that the brain reorganizes itself as users master the technology.",
+      "source": "ScienceDaily \u2013 AI",
+      "source_weight": 85,
+      "published": "2026-12-02T06:57:59",
+      "score": 85
+    },
+    {
+      "title": "Princeton scientists build a computer with living brain cells that could transform AI",
+      "link": "https://www.sciencedaily.com/releases/2026/11/261128193125.htm",
+      "summary": "Princeton scientists have fused tens of thousands of living brain cells with microscopic electronics to create a new kind of biological computing device. The innovative 3D system successfully learned to distinguish different patterns of electrical signals, demonstrating the computing potential of living neurons. The technology could help researchers harness the brain\u2019s remarkable energy efficiency to develop more sustainable AI systems.",
+      "source": "ScienceDaily \u2013 AI",
+      "source_weight": 85,
+      "published": "2026-11-30T19:06:49",
+      "score": 85
+    },
+    {
+      "title": "What is a thought made of? Why human consciousness may be beyond AI\u2019s reach",
+      "link": "https://www.sciencedaily.com/releases/2026/11/261124055712.htm",
+      "summary": "A new theory suggests that the brain may chemically encode and retrieve memories rather than relying solely on electrical signals. Researchers propose that interactions between brain cells and their molecular surroundings could help explain the intimate connection between memory, emotion, and thought. Their findings challenge the assumption that increasingly powerful computers could eventually develop human-like consciousness.",
+      "source": "ScienceDaily \u2013 AI",
+      "source_weight": 85,
+      "published": "2026-11-25T04:30:54",
+      "score": 85
+    },
+    {
+      "title": "Strange new materials can crawl, walk, and dig like living creatures",
+      "link": "https://www.sciencedaily.com/releases/2026/11/261121221137.htm",
+      "summary": "Scientists have developed remarkable materials that can crawl, walk, and dig using their own internal energy, potentially paving the way for a new generation of autonomous soft robots. They also discovered that making individual components more active can paradoxically make the entire material less responsive, challenging a long-standing principle of engineering.",
+      "source": "ScienceDaily \u2013 AI",
+      "source_weight": 85,
+      "published": "2026-11-23T19:05:29",
+      "score": 85
+    },
+    {
+      "title": "Morse code benchmark puts brain-inspired AI's sense of timing to the test",
+      "link": "https://techxplore.com/news/2026-12-morse-code-benchmark-brain-ai.html",
+      "summary": "Researchers at Boise State University have created TEMPO, the Temporal Encoding Morse Protocol for Operators. It is an openly available benchmark that tests whether spiking neural networks actually use timing to process information. These brain-inspired networks are a leading approach for low-power neuromorphic computing. TEMPO is built on Morse code and the natural variation in how people send it. The paper appears in Neuromorphic Computing and Engineering's focus issue on the Neuromorphic Computing Ecosystem.",
+      "source": "Phys.org \u2013 Technology",
+      "source_weight": 80,
+      "published": "2026-12-14T16:40:08",
+      "score": 80
+    },
+    {
+      "title": "New AI system may shed light on the invisible mechanics of how human bodies move",
+      "link": "https://techxplore.com/news/2026-12-ai-invisible-mechanics-human-bodies.html",
+      "summary": "Computers have proved remarkably adept at a certain kind of intelligence, the kind that can crack a cipher, solve a math problem, beat a chess grandmaster, win on \"Jeopardy!\" and write a college essay. Far more challenging for machines is the kind of intelligence needed to walk without falling over.",
+      "source": "Phys.org \u2013 Technology",
+      "source_weight": 80,
+      "published": "2026-12-14T15:20:10",
+      "score": 80
+    },
+    {
+      "title": "Tuning how electrolytes interact with copper could help next-generation EV batteries last longer",
+      "link": "https://techxplore.com/news/2026-12-tuning-electrolytes-interact-copper-generation.html",
+      "summary": "Researchers at the Korea Advanced Institute of Science and Technology (KAIST) have demonstrated that the initial surface chemistry of copper plays a critical role in determining the cycle life of next-generation batteries. In anode-free lithium-metal batteries, the research team, led by Professor Nam-Soon Choi from the Department of Chemical and Biomolecular Engineering and Professor Seungbum Hong from the Department of Materials Science and Engineering, showed that controlling which electrolyte components adsorb onto the copper surface before the initial charge can significantly reduce lithium loss and extend battery life.",
+      "source": "Phys.org \u2013 Technology",
+      "source_weight": 80,
+      "published": "2026-12-14T15:00:04",
+      "score": 80
+    },
+    {
+      "title": "Canada launches public AI literacy training",
+      "link": "https://techxplore.com/news/2026-12-canada-ai-literacy.html",
+      "summary": "Canada on Monday launched a free AI literacy training program to help people understand the fundamentals of the fast-changing technology.",
+      "source": "Phys.org \u2013 Technology",
+      "source_weight": 80,
+      "published": "2026-12-14T14:40:06",
+      "score": 80
+    },
+    {
+      "title": "California's privacy law improved website fine print, but cookie tracking continues",
+      "link": "https://techxplore.com/news/2026-12-california-privacy-law-website-fine.html",
+      "summary": "Pop-ups asking for your cookie preferences are now a regular part of using the internet in California, but how much are they doing to actually protect your privacy on the web?",
+      "source": "Phys.org \u2013 Technology",
+      "source_weight": 80,
+      "published": "2026-12-14T14:20:01",
+      "score": 80
+    },
+    {
+      "title": "A privacy-preserving camera that collects as little information as necessary",
+      "link": "https://techxplore.com/news/2026-12-privacy-camera.html",
+      "summary": "Most cameras take pictures that human eyes will never see. Often mounted in public spaces, these cameras spot roadway accidents, monitor the flow of traffic or keep tabs on crowd sizes in public transit stations. The computer vision algorithms that accomplish these tasks typically don't need detailed images\u2014yet many of the cameras capture enough data to identify individual people.",
+      "source": "Phys.org \u2013 Technology",
+      "source_weight": 80,
+      "published": "2026-12-14T14:00:10",
+      "score": 80
+    },
+    {
+      "title": "Coin-sized helicopter can lift four times its weight\u2014a first for tiny flying robots",
+      "link": "https://techxplore.com/news/2026-12-coin-sized-helicopter-weight-tiny.html",
+      "summary": "In industries like farming and manufacturing, tiny flying robots offer all sorts of opportunities. They can disperse across farm fields to monitor soil humidity or tuck into hard-to-reach corners of a factory to check on a possible leak. But getting devices that weigh the same as a paper clip\u2014around 1 gram (0.04 ounces)\u2014to power their own flight is a challenge. Larger drones use four rotors to keep themselves upright and maneuver, but shrinking motors below a certain size makes them too inefficient for flight.",
+      "source": "Phys.org \u2013 Technology",
+      "source_weight": 80,
+      "published": "2026-12-14T13:40:01",
+      "score": 80
+    },
+    {
+      "title": "Dual-site additive stabilizes perovskite solar cells by binding lithium ions",
+      "link": "https://techxplore.com/news/2026-12-dual-site-additive-stabilizes-perovskite.html",
+      "summary": "Solar cells, technologies that can convert sunlight into electricity, are contributing to the reduction of greenhouse gas emissions associated with the energy sector. While most commercially available cells are based on silicon, researchers have been exploring the potential of other light-absorbing materials.",
+      "source": "Phys.org \u2013 Technology",
+      "source_weight": 80,
+      "published": "2026-12-14T13:20:10",
+      "score": 80
+    },
+    {
+      "title": "Grand Theft Auto VI's commitment to deaf, low\u2011vision and physically disabled gamers sends a message to developers",
+      "link": "https://techxplore.com/news/2026-12-grand-theft-auto-vi-commitment.html",
+      "summary": "\"Grand Theft Auto VI,\" a game more than a decade in the making, was the biggest video game launch of all time. For most reviewers, it hasn't disappointed; the game has been hailed for its expansive world, engaging story and technical achievements.",
+      "source": "Phys.org \u2013 Technology",
+      "source_weight": 80,
+      "published": "2026-12-14T13:00:01",
+      "score": 80
+    }
+  ],
+  "by_source": {
+    "TechCrunch \u2013 AI": [
+      {
+        "title": "Google\u2019s new Gemini agent takes on Muse and Instinct",
+        "link": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/",
+        "summary": "Google is making the new Gemini agent available to users in the U.S., Canada, Australia, and South Korea.",
+        "source": "TechCrunch \u2013 AI",
+        "source_weight": 90,
+        "published": "2026-12-14T17:00:00+00:00",
+        "score": 120
+      },
+      {
+        "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
+        "link": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
+        "summary": "Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concerns that competitive pressures inside the labs have undermined efforts to ensure AI safety.",
+        "source": "TechCrunch \u2013 AI",
+        "source_weight": 90,
+        "published": "2026-12-12T18:00:00+00:00",
+        "score": 110
+      },
+      {
+        "title": "OpenAI\u2019s Skydive offers high-speed voice-controlled computer use",
+        "link": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/",
+        "summary": "Skydive allows you to control your computer by speaking to OpenAI's models directly.",
+        "source": "TechCrunch \u2013 AI",
+        "source_weight": 90,
+        "published": "2026-12-14T19:38:11+00:00",
+        "score": 100
+      },
+      {
+        "title": "Claude users\u2019 biggest request is AI safety",
+        "link": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
+        "summary": "Anthropic asked 490,074 Claude and Claude Code users about how AI has affected their lives and what they want from the company.",
+        "source": "TechCrunch \u2013 AI",
+        "source_weight": 90,
+        "published": "2026-12-13T19:33:17+00:00",
+        "score": 100
+      },
+      {
+        "title": "Google may have paused its work with data-labeling startup Mercor",
+        "link": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
+        "summary": "The news is ostensibly unrelated to accusations about Mercor's business in China.",
+        "source": "TechCrunch \u2013 AI",
+        "source_weight": 90,
+        "published": "2026-12-12T20:50:56+00:00",
+        "score": 100
+      }
+    ],
+    "Google AI Blog": [
+      {
+        "title": "Talk like a graph: Encoding graphs for large language models",
+        "link": "http://blog.research.google/2024/03/talk-like-graph-encoding-graphs-for.html",
+        "summary": "",
+        "source": "Google AI Blog",
+        "source_weight": 100,
+        "published": "2024-03-12T14:15:00-07:00",
+        "score": 110
+      },
+      {
+        "title": "Generative AI to quantify uncertainty in weather forecasting",
+        "link": "http://blog.research.google/2024/03/generative-ai-to-quantify-uncertainty.html",
+        "summary": "",
+        "source": "Google AI Blog",
+        "source_weight": 100,
+        "published": "2024-03-29T11:03:00-07:00",
+        "score": 100
+      },
+      {
+        "title": "AutoBNN: Probabilistic time series forecasting with compositional bayesian neural networks",
+        "link": "http://blog.research.google/2024/03/autobnn-probabilistic-time-series.html",
+        "summary": "",
+        "source": "Google AI Blog",
+        "source_weight": 100,
+        "published": "2024-03-28T13:53:00-07:00",
+        "score": 100
+      },
+      {
+        "title": "Computer-aided diagnosis for lung cancer screening",
+        "link": "http://blog.research.google/2024/03/computer-aided-diagnosis-for-lung.html",
+        "summary": "",
+        "source": "Google AI Blog",
+        "source_weight": 100,
+        "published": "2024-03-20T13:54:00-07:00",
+        "score": 100
+      },
+      {
+        "title": "Using AI to expand global access to reliable flood forecasts",
+        "link": "http://blog.research.google/2024/03/using-ai-to-expand-global-access-to.html",
+        "summary": "",
+        "source": "Google AI Blog",
+        "source_weight": 100,
+        "published": "2024-03-20T09:06:00-07:00",
+        "score": 100
+      }
+    ],
+    "The Verge \u2013 AI": [
+      {
+        "title": "OpenAI claims ChatGPT will use your computer faster than you can with Skydive",
+        "link": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use",
+        "summary": "OpenAI is rolling out a big upgrade to ChatGPT's macOS desktop app, saying it can now control your computer to get things done \"in a fraction of the time it would take a human.\" It's calling the speedier interface Skydive, and it operates using OpenAI's new GPT-6.1 Terra model, allowing it to click through apps, [&#8230;]",
+        "source": "The Verge \u2013 AI",
+        "source_weight": 85,
+        "published": "2026-12-14T14:00:00-05:00",
+        "score": 105
+      },
+      {
+        "title": "Gemini AI is getting a Muse-like agentic makeover",
+        "link": "https://www.theverge.com/tech/1055733/google-gemini-ai-agent",
+        "summary": "Google is giving Gemini a big revamp that makes it look and work more similarly to buzzy AI agents like Meta's Muse. Google is playing a little catch-up here. While Google arguably beat Meta to AI agents with the impressive Gemini Spark earlier this year, that was initially gated behind Google's AI Ultra plan, and [&#8230;]",
+        "source": "The Verge \u2013 AI",
+        "source_weight": 85,
+        "published": "2026-12-14T12:00:00-05:00",
+        "score": 105
+      },
+      {
+        "title": "Publishers say Meta planned book-scanning operation to train AI on millions of titles",
+        "link": "https://www.theverge.com/tech/1055677/meta-project-vellum-book-scanning",
+        "summary": "Meta aimed to avoid book piracy concerns when training its AI models by purchasing millions of physical copies and running them through industrial scanners - potentially destroying them in the process, according to a report from Politico. Internal documents revealed as part of copyright lawsuits against Meta lay out \"Project Vellum,\" an operation that at [&#8230;]",
+        "source": "The Verge \u2013 AI",
+        "source_weight": 85,
+        "published": "2026-12-14T10:27:04-05:00",
+        "score": 95
+      },
+      {
+        "title": "OpenAI\u2019s new water and power numbers are missing the big picture",
+        "link": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
+        "summary": "OpenAI is measuring its environmental impact in sesame seeds and seconds of TV watched, not the toll data centers actually take in communities. In a new technical report and blog post published this week, OpenAI revealed that a single ChatGPT query uses a median 0.33 watt-hours of energy - or roughly 15 seconds of television [&#8230;]",
+        "source": "The Verge \u2013 AI",
+        "source_weight": 85,
+        "published": "2026-12-12T12:24:57-05:00",
+        "score": 95
+      },
+      {
+        "title": "Apple\u2019s iOS 27.3 update expands Siri AI",
+        "link": "https://www.theverge.com/tech/1055610/apple-ios-27-3-update-availability",
+        "summary": "Apple has just released iOS 27.3, introducing expanded capabilities for Siri AI alongside additional updates to the Safari, Health, and Apple TV apps on iPhones. It's another big software update since Apple launched its long-awaited Siri AI overhaul with iOS 27 in September, with Bloomberg reporting that even bigger multitasking-focused updates are expected for iOS [&#8230;]",
+        "source": "The Verge \u2013 AI",
+        "source_weight": 85,
+        "published": "2026-12-14T13:32:19-05:00",
+        "score": 85
+      }
+    ],
+    "ScienceDaily \u2013 AI": [
+      {
+        "title": "IBM quantum computer solves problem classical computers can\u2019t in just 15 minutes",
+        "link": "https://www.sciencedaily.com/releases/2026/11/261123231244.htm",
+        "summary": "IBM and University of Chicago researchers have demonstrated that a quantum computer can complete an extraordinarily complex calculation in just 15 minutes, beyond the practical reach of leading classical computing methods. A novel error-detection technique also allows scientists to establish confidence in the accuracy of the results, overcoming a major hurdle in quantum computing.",
+        "source": "ScienceDaily \u2013 AI",
+        "source_weight": 85,
+        "published": "2026-11-23T23:46:12",
+        "score": 95
+      },
+      {
+        "title": "Tiny wires that outperform copper could revolutionize computer chips",
+        "link": "https://www.sciencedaily.com/releases/2026/12/261213004654.htm",
+        "summary": "Stanford researchers have discovered that niobium phosphide becomes better at conducting electricity as it shrinks, defying the limitations of conventional copper wiring. The breakthrough could unlock a new generation of smaller, more powerful, and energy-efficient computer chips.",
+        "source": "ScienceDaily \u2013 AI",
+        "source_weight": 85,
+        "published": "2026-12-14T06:31:17",
+        "score": 85
+      },
+      {
+        "title": "AI beats humans at creative writing but has one surprising weakness",
+        "link": "https://www.sciencedaily.com/releases/2026/12/261209235637.htm",
+        "summary": "Scientists have discovered that humans and AI bring surprisingly complementary strengths to creative tasks, with AI boosting imagination and humans preserving diversity. Working together, they achieved a balance of creativity and originality that neither could match independently.",
+        "source": "ScienceDaily \u2013 AI",
+        "source_weight": 85,
+        "published": "2026-12-11T07:54:29",
+        "score": 85
+      },
+      {
+        "title": "AI reveals a hidden weakness in the deadliest form of brain cancer",
+        "link": "https://www.sciencedaily.com/releases/2026/12/261202080923.htm",
+        "summary": "Scientists have cracked some of the hidden rules that allow glioblastoma cells to change their identities and evade treatment. By manipulating key molecular switches, researchers were able to make these aggressive cancer cells less dangerous, revealing a promising new direction for brain cancer therapy.",
+        "source": "ScienceDaily \u2013 AI",
+        "source_weight": 85,
+        "published": "2026-12-08T07:30:59",
+        "score": 85
+      },
+      {
+        "title": "A tiny electronic device that learns like the brain could transform AI",
+        "link": "https://www.sciencedaily.com/releases/2026/11/261129014725.htm",
+        "summary": "Researchers have developed brain-inspired electronic components that can process information, store memories, and adapt based on previous activity. The technology uses special oxide materials to mimic fundamental behaviors of neurons and synapses. A single nanoscale component can even perform three different electronic functions.",
+        "source": "ScienceDaily \u2013 AI",
+        "source_weight": 85,
+        "published": "2026-12-01T07:25:47",
+        "score": 85
+      }
+    ],
+    "Phys.org \u2013 Technology": [
+      {
+        "title": "AI telephone experiment: How messages change as they pass from one agent to the next",
+        "link": "https://techxplore.com/news/2026-12-ai-messages-agent.html",
+        "summary": "Most people now understand that large language model (LLM) agents talk to one another, even though it may not be in a language we humans recognize. Interestingly, AI agents even have their own social media channels, which (like our common social platforms) have a reputation for occasionally passing along false or inaccurate information.",
+        "source": "Phys.org \u2013 Technology",
+        "source_weight": 80,
+        "published": "2026-12-14T14:40:10",
+        "score": 90
+      },
+      {
+        "title": "Morse code benchmark puts brain-inspired AI's sense of timing to the test",
+        "link": "https://techxplore.com/news/2026-12-morse-code-benchmark-brain-ai.html",
+        "summary": "Researchers at Boise State University have created TEMPO, the Temporal Encoding Morse Protocol for Operators. It is an openly available benchmark that tests whether spiking neural networks actually use timing to process information. These brain-inspired networks are a leading approach for low-power neuromorphic computing. TEMPO is built on Morse code and the natural variation in how people send it. The paper appears in Neuromorphic Computing and Engineering's focus issue on the Neuromorphic Computing Ecosystem.",
+        "source": "Phys.org \u2013 Technology",
+        "source_weight": 80,
+        "published": "2026-12-14T16:40:08",
+        "score": 80
+      },
+      {
+        "title": "New AI system may shed light on the invisible mechanics of how human bodies move",
+        "link": "https://techxplore.com/news/2026-12-ai-invisible-mechanics-human-bodies.html",
+        "summary": "Computers have proved remarkably adept at a certain kind of intelligence, the kind that can crack a cipher, solve a math problem, beat a chess grandmaster, win on \"Jeopardy!\" and write a college essay. Far more challenging for machines is the kind of intelligence needed to walk without falling over.",
+        "source": "Phys.org \u2013 Technology",
+        "source_weight": 80,
+        "published": "2026-12-14T15:20:10",
+        "score": 80
+      },
+      {
+        "title": "Tuning how electrolytes interact with copper could help next-generation EV batteries last longer",
+        "link": "https://techxplore.com/news/2026-12-tuning-electrolytes-interact-copper-generation.html",
+        "summary": "Researchers at the Korea Advanced Institute of Science and Technology (KAIST) have demonstrated that the initial surface chemistry of copper plays a critical role in determining the cycle life of next-generation batteries. In anode-free lithium-metal batteries, the research team, led by Professor Nam-Soon Choi from the Department of Chemical and Biomolecular Engineering and Professor Seungbum Hong from the Department of Materials Science and Engineering, showed that controlling which electrolyte components adsorb onto the copper surface before the initial charge can significantly reduce lithium loss and extend battery life.",
+        "source": "Phys.org \u2013 Technology",
+        "source_weight": 80,
+        "published": "2026-12-14T15:00:04",
+        "score": 80
+      },
+      {
+        "title": "Canada launches public AI literacy training",
+        "link": "https://techxplore.com/news/2026-12-canada-ai-literacy.html",
+        "summary": "Canada on Monday launched a free AI literacy training program to help people understand the fundamentals of the fast-changing technology.",
+        "source": "Phys.org \u2013 Technology",
+        "source_weight": 80,
+        "published": "2026-12-14T14:40:06",
+        "score": 80
+      }
+    ]
+  }
+}
