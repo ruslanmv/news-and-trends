@@ -1,22 +1,26 @@
 {
-  "generated_at": "2026-12-16T00:51:08.571585",
+  "generated_at": "2026-12-16T15:43:31.543877",
   "issue_date": "2026-12-16",
-  "topic_of_week": "agent",
+  "topic_of_week": "Meta",
   "top_terms": [
     [
+      "Meta",
+      7
+    ],
+    [
       "agent",
-      9
+      7
     ],
     [
       "Google",
-      6
+      7
     ],
     [
       "NVIDIA",
       4
     ],
     [
-      "Meta",
+      "ChatGPT",
       4
     ],
     [
@@ -24,7 +28,7 @@
       4
     ],
     [
-      "Claude",
+      "OpenAI",
       3
     ],
     [
@@ -32,15 +36,11 @@
       2
     ],
     [
-      "OpenAI",
-      2
-    ],
-    [
       "large language model",
       1
     ],
     [
-      "AI safety",
+      "Anthropic",
       1
     ]
   ],
@@ -136,9 +136,36 @@
       "score": 100
     },
     {
-      "title": "Goodfire, one of OpenAI\u2019s safety auditors,  raises $200M at $2.1B valuation",
+      "title": "Meta adds teen safety features, including 15-minute break reminders, after $18B settlement",
+      "link": "https://techcrunch.com/2026/12/16/meta-adds-teen-safety-features-including-15-minute-break-reminders-after-18b-settlement/",
+      "summary": "Meta will also limit teens to two hours of usage across Instagram and Facebook starting next year.",
+      "source": "TechCrunch \u2013 AI",
+      "source_weight": 90,
+      "published": "2026-12-16T15:34:04+00:00",
+      "score": 100
+    },
+    {
+      "title": "Adobe will let Photoshop and Lightroom users turn off generative AI",
+      "link": "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/",
+      "summary": "Adobe's new setting will turn off features like Generative Fill. The move follows complaints from photographers over AI editing tools and concerns about the authenticity of their images.",
+      "source": "TechCrunch \u2013 AI",
+      "source_weight": 90,
+      "published": "2026-12-16T14:00:00+00:00",
+      "score": 100
+    },
+    {
+      "title": "Meta brings Muse to India after forcing Instinct off WhatsApp",
+      "link": "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/",
+      "summary": "Muse app will be available only on iOS in India at launch",
+      "source": "TechCrunch \u2013 AI",
+      "source_weight": 90,
+      "published": "2026-12-16T03:42:00+00:00",
+      "score": 100
+    },
+    {
+      "title": "Goodfire, one of OpenAI\u2019s safety auditors, raises $200M at $2.1B valuation",
       "link": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/",
-      "summary": "Goodfire, launched in 2024, was one  of a handful just hired by OpenAI to help it better understand (and control) the powerful models that it creates.",
+      "summary": "Goodfire, launched in 2024, was one of a handful just hired by OpenAI to help it better understand (and control) the powerful models that it creates.",
       "source": "TechCrunch \u2013 AI",
       "source_weight": 90,
       "published": "2026-12-15T23:35:00+00:00",
@@ -156,7 +183,7 @@
     {
       "title": "A new kind of cyberattack is targeting coding agents",
       "link": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/",
-      "summary": "The virus works by altering a targets\u2019 configuration files, which are read every time an AI agent begins a session.",
+      "summary": "The virus works by altering a target's configuration files, which are read every time an AI agent begins a session.",
       "source": "TechCrunch \u2013 AI",
       "source_weight": 90,
       "published": "2026-12-15T20:49:47+00:00",
@@ -181,22 +208,13 @@
       "score": 100
     },
     {
-      "title": "UK\u2019s CMA orders WhatsApp to allow other AI agents after it blocked Instinct",
-      "link": "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/",
-      "summary": "CMA said that Meta has to allow rival agents on WhatsApp while its investigation continues.",
-      "source": "TechCrunch \u2013 AI",
-      "source_weight": 90,
-      "published": "2026-12-15T12:41:58+00:00",
-      "score": 100
-    },
-    {
-      "title": "Claude now lets you create widgets on iOS and Android",
-      "link": "https://techcrunch.com/2026/12/15/claude-now-lets-you-create-widgets-on-ios-and-android/",
-      "summary": "The company says users can simply describe the widget to Claude, and it'll put one together for you.",
-      "source": "TechCrunch \u2013 AI",
-      "source_weight": 90,
-      "published": "2026-12-15T12:24:20+00:00",
-      "score": 100
+      "title": "ChatGPT\u2019s Skydive is a wild vision of the AI computer future",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1056919/chatgpt-skydive-voice-control-hands-on",
+      "summary": "I'm usually averse to talking to technology when a reasonable alternative exists. But having used ChatGPT's Skydive voice control mode for a bit, I'm completely rethinking that stance. It's quick and almost eerie how good it is - and best of all, it's a silent partner. Skydive is part of ChatGPT's desktop app, and it's [&#8230;]",
+      "source": "The Verge \u2013 AI",
+      "source_weight": 85,
+      "published": "2026-12-16T08:00:00-05:00",
+      "score": 95
     },
     {
       "title": "Gemini\u2019s computer use is now free on Mac",
@@ -244,13 +262,22 @@
       "score": 90
     },
     {
-      "title": "Freebuff raises $15M as it bets ads can pay for free AI tools",
-      "link": "https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/",
-      "summary": "The Y Combinator-backed startup says it has 1 million users and a $7.5 million annual run rate.",
-      "source": "TechCrunch \u2013 AI",
-      "source_weight": 90,
-      "published": "2026-12-15T14:00:00+00:00",
-      "score": 90
+      "title": "States sue AI giants to halt \u2018ultrahazardous\u2019 AI development",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity",
+      "summary": "Four states are suing some of the world's biggest AI companies, including OpenAI, Anthropic, Google, Meta, and SpaceX, in an attempt to stop the development of increasingly powerful AI models that they say pose a threat to public safety. The lawsuit, first reported by The New York Times, comes amid mounting concerns that AI companies [&#8230;]",
+      "source": "The Verge \u2013 AI",
+      "source_weight": 85,
+      "published": "2026-12-16T08:13:06-05:00",
+      "score": 85
+    },
+    {
+      "title": "AI shopping is glitchy, messy, and maybe great for business",
+      "link": "https://www.theverge.com/report/1054844/agentic-shopping-bots-blockers-capitalism",
+      "summary": "The spirit of enterprise was alive and well in September 1916 at a new grocery store in Memphis, Tennessee. There, at the opening of the first Piggly Wiggly, a novel way to shop was introduced: Customers walked the aisles, inspected the store's offerings, and selected and grabbed their own groceries. Until then, grocery shopping as [&#8230;]",
+      "source": "The Verge \u2013 AI",
+      "source_weight": 85,
+      "published": "2026-12-16T07:00:00-05:00",
+      "score": 85
     },
     {
       "title": "AI is getting smarter \u2014 and better at hiding what it\u2019s up to",
@@ -286,33 +313,6 @@
       "source": "The Verge \u2013 AI",
       "source_weight": 85,
       "published": "2026-12-15T11:30:00-05:00",
-      "score": 85
-    },
-    {
-      "title": "Public\u2019s new trading platform is built around AI",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1056406/public-pro-ai-native-trading-platform",
-      "summary": "The digital brokerage Public is launching the waitlist for a new trading platform with AI capabilities built in. The platform, called Public Pro, allows traders to speak to an AI assistant to pull up stocks and surface trend indicators, as well as to create custom trading tools. In an example shared by Public, traders could [&#8230;]",
-      "source": "The Verge \u2013 AI",
-      "source_weight": 85,
-      "published": "2026-12-15T11:03:16-05:00",
-      "score": 85
-    },
-    {
-      "title": "In 2026, AI entertainment was still too sloppy for its own good",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1049455/2026-ai-films-movies-david-fincher-interpositive-ash-koosha-darren-aronofsky",
-      "summary": "Last year, there was far more discussion about how generative AI could transform Hollywood than there were actual films or series created with the technology. But in 2026, a number of different studios and tech companies released projects that showcased what present-day AI is capable of onscreen. Though many of them were reminders of how [&#8230;]",
-      "source": "The Verge \u2013 AI",
-      "source_weight": 85,
-      "published": "2026-12-15T07:00:00-05:00",
-      "score": 85
-    },
-    {
-      "title": "Fujifilm issues warning as vibe-coded firmware goes viral",
-      "link": "https://www.theverge.com/gadgets/1056214/fujifilm-warning-vibe-code-camera-software",
-      "summary": "Custom camera firmware has exploded in popularity with the advent of accessible AI coding tools, but Fujifilm is dissuading photographers from jumping on the trend. In a statement released on Monday, Fujifilm warns that users who modify specifications or install anything other than \"Genuine Software\" on its digital cameras may \"cause damage\" to the device [&#8230;]",
-      "source": "The Verge \u2013 AI",
-      "source_weight": 85,
-      "published": "2026-12-15T06:30:59-05:00",
       "score": 85
     },
     {
@@ -406,93 +406,93 @@
       "score": 85
     },
     {
-      "title": "EU unveils rules to boost recycling of strategic materials",
-      "link": "https://techxplore.com/news/2026-12-eu-unveils-boost-recycling-strategic.html",
-      "summary": "The European Union on Tuesday unveiled legislation to try to significantly boost waste recycling across the continent, including the recycling of critical raw materials retrieved from electronic devices.",
+      "title": "A new way to transfer knowledge between AI models by guiding learning priorities",
+      "link": "https://techxplore.com/news/2026-12-knowledge-ai-priorities.html",
+      "summary": "Researchers at Kumamoto University have developed a new method to improve how artificial intelligence (AI) learns from data, particularly when that data contains errors or misleading information. The approach, called Reference-Guided Training (RG), uses comparisons with a reference model to identify which examples may benefit from greater emphasis during training, helping AI models learn more effectively.",
       "source": "Phys.org \u2013 Technology",
       "source_weight": 80,
-      "published": "2026-12-15T15:40:03",
+      "published": "2026-12-16T10:40:10",
       "score": 80
     },
     {
-      "title": "Soft robotic sensor can feel a muscle tense or a tomato soften",
-      "link": "https://techxplore.com/news/2026-12-soft-robotic-sensor-muscle-tense.html",
-      "summary": "A gentle pinch can tell us a lot. Doctors use it to sense when something is not quite right beneath the skin, and shoppers use it to check whether fruit is ripe. Now, researchers from Japan have built a soft, wearable robotic sensor that does the same thing and keeps doing it for hours.",
+      "title": "A vision-language model that uses the trees to see the forest",
+      "link": "https://techxplore.com/news/2026-12-vision-language-trees-forest.html",
+      "summary": "Inspired by human perception, a new vision-language model developed at University of Michigan Engineering outcompetes previous models at matching images to long, detailed captions without extra labeling by humans. CAFT, short for Cross-domain Alignment of Forest and Trees, achieves this by identifying individual parts\u2014the trees\u2014first and composing them into the full scene\u2014the forest.",
       "source": "Phys.org \u2013 Technology",
       "source_weight": 80,
-      "published": "2026-12-15T15:00:10",
+      "published": "2026-12-16T10:20:03",
       "score": 80
     },
     {
-      "title": "Can AI models think creatively? Scientists fed them fake universes to find out",
-      "link": "https://techxplore.com/news/2026-12-ai-creatively-scientists-fed-fake.html",
-      "summary": "Filling the gaps in our knowledge of the cosmos\u2014from the origins of the universe to the mysterious dark energy pulling it apart\u2014requires not just technological know-how and data but creativity and out-of-the-box thinking. Is that something AI can provide, or is it too constrained by its training data to come up with novel physics based on new observations of the cosmos?",
+      "title": "AI analysis of smart glasses video is unnerving but still attractive to users, new research reveals",
+      "link": "https://techxplore.com/news/2026-12-ai-analysis-smart-glasses-video.html",
+      "summary": "As smart glasses that can capture video of users' surroundings become more sophisticated, they are being paired with built-in AI that can analyze the footage gathered to draw conclusions about the wearer's lifestyle and habits. New research suggests that users might be unnerved by the perceived accuracy of the insight that AI analysis can offer about their lives\u2014but that they could still be willing to share their personal data in return for the benefits that smart glasses can provide.",
       "source": "Phys.org \u2013 Technology",
       "source_weight": 80,
-      "published": "2026-12-15T14:40:13",
+      "published": "2026-12-16T10:20:01",
       "score": 80
     },
     {
-      "title": "Companies must not be allowed to use AI to fire workers, EU says",
-      "link": "https://techxplore.com/news/2026-12-companies-ai-workers-eu.html",
-      "summary": "Companies should be banned from allowing artificial intelligence to fire workers, the European Union said on Tuesday, as it proposed new rules, including a bloc-wide right to \"disconnect,\" to better protect employees.",
+      "title": "Researchers give old cement second life in 60 seconds",
+      "link": "https://techxplore.com/news/2026-12-cement-life-seconds.html",
+      "summary": "Products made from recycled materials usually bring to mind small, everyday items like bottles, cans and paper. But Rice University professors Jim Tour and Kai Gong have taken this idea to a much larger scale: the concrete used in buildings, roads and bridges.",
       "source": "Phys.org \u2013 Technology",
       "source_weight": 80,
-      "published": "2026-12-15T14:40:02",
+      "published": "2026-12-16T09:46:36",
       "score": 80
     },
     {
-      "title": "Research reveals new clues about how vision influences hearing in virtual reality",
-      "link": "https://techxplore.com/news/2026-12-reveals-clues-vision-virtual-reality.html",
-      "summary": "A Carnegie Mellon University student's research into how people perceive sound in virtual reality uncovered unexpected findings about the influence of vision on hearing. The discoveries point to challenges in designing immersive technologies while opening new avenues for research into how people locate sounds in three-dimensional environments.",
+      "title": "New signal processing helps radar tell objects just 30 centimeters apart",
+      "link": "https://techxplore.com/news/2026-12-radar-centimeters.html",
+      "summary": "A research team has developed a high-resolution radar signal processing technique that accurately distinguishes two closely spaced objects without replacing hardware or increasing the frequency bandwidth. The findings were published online in the international journal IEEE Transactions on Aerospace and Electronic Systems.",
       "source": "Phys.org \u2013 Technology",
       "source_weight": 80,
-      "published": "2026-12-15T14:20:05",
+      "published": "2026-12-16T09:43:49",
       "score": 80
     },
     {
-      "title": "Italy's Kyon robot switches between feet and wheels with disaster response in mind",
-      "link": "https://techxplore.com/news/2026-12-italy-kyon-robot-feet-wheels.html",
-      "summary": "Kyon, named after the ancient Greek word for \"dog,\" is a new prototype of a modular quadruped robot equipped with two arms. It was developed entirely in Italy by researchers in the Humanoids & Human Centered Mechatronics unit, led by roboticist Nikolaos Tsagarakis, at the Italian Institute of Technology (IIT-Istituto Italiano di Tecnologia).",
+      "title": "Simple formula shows which drone can handle propeller icing in winter and which will crash",
+      "link": "https://techxplore.com/news/2026-12-simple-formula-drone-propeller-icing.html",
+      "summary": "Scientists from Skoltech\u2014a VEB.RF Group institution\u2014have derived a formula that predicts how drones behave in icing conditions. With it, quadcopter users can find out whether a given model is capable of operating in adverse weather. Developers of anti-icing coatings, in turn, now have a clear criterion for whether a coating will work or merely delay a forced landing slightly. The formula is based on experiments with several quadcopter models on a patented test rig. The study was published in AIAA Journal.",
       "source": "Phys.org \u2013 Technology",
       "source_weight": 80,
-      "published": "2026-12-15T14:00:03",
+      "published": "2026-12-16T07:20:06",
       "score": 80
     },
     {
-      "title": "AI model generates 3D measurements with smartphone camera, blazing a trail toward faster, cheaper manufacturing",
-      "link": "https://techxplore.com/news/2026-12-ai-generates-3d-smartphone-camera.html",
-      "summary": "From toys to computers and baseball bats to car engines, every object made in a factory must be inspected for quality control. This inspection compares the physical dimensions of a product against its computer-aided design (CAD) model. The science behind this process is called dimensional metrology.",
+      "title": "AI developers plan 130 new US gas plants that could outpollute Germany",
+      "link": "https://techxplore.com/news/2026-12-ai-gas-outpollute-germany.html",
+      "summary": "U.S. data center developers are racing to build at least 130 new dedicated gas-fired power plants that could release more climate pollution a year than the entire nation of Germany, a watchdog report warned Wednesday.",
       "source": "Phys.org \u2013 Technology",
       "source_weight": 80,
-      "published": "2026-12-15T13:40:06",
+      "published": "2026-12-16T07:00:09",
       "score": 80
     },
     {
-      "title": "UV light helps make formaldehyde\u2014with a hydrogen bonus",
-      "link": "https://techxplore.com/news/2026-12-uv-formaldehyde-hydrogen-bonus.html",
-      "summary": "Researchers in J\u00fclich and Erlangen have demonstrated a promising new way to produce formaldehyde, a key industrial chemical. The reaction also yields a valuable byproduct: hydrogen. UV light, temperature and oxygen all influence the process, offering ways to improve it further. The work is published in the journal Advanced Science.",
+      "title": "Program predicts autonomous vessel performance in real waters",
+      "link": "https://techxplore.com/news/2026-12-autonomous-vessel-real.html",
+      "summary": "Aquaculture, especially the raising of fish and aquatic plants for food, is increasingly threatened by changes in salinity, temperature and oxygen conditions. To effectively monitor water conditions, four-hull autonomous surface vehicles (ASVs) are used to navigate the shallow, turbid aquaculture environment.",
       "source": "Phys.org \u2013 Technology",
       "source_weight": 80,
-      "published": "2026-12-15T13:20:08",
+      "published": "2026-12-16T07:00:02",
       "score": 80
     },
     {
-      "title": "Researchers boost extreme-ultraviolet output power by up to 36-fold for semiconductor defect inspection",
-      "link": "https://techxplore.com/news/2026-12-boost-extreme-ultraviolet-output-power.html",
-      "summary": "Researchers at the Korea Advanced Institute of Science and Technology (KAIST) led by Professor Young-Jin Kim of the Department of Mechanical Engineering have increased the output power of extreme-ultraviolet (EUV) light by up to 36-fold. EUV light can be used to detect tiny defects in semiconductor devices ranging from smartphones to artificial intelligence (AI) servers. The team developed a technique that splits a high-intensity laser beam into multiple smaller beams, increasing EUV output power while preventing damage to the solid crystal used to generate the light. The technology is expected to pave the way for compact light sources capable of inspecting semiconductor structures and defects with greater speed and precision. The findings are published in Nature Communications.",
+      "title": "Australia's hacking crisis a sign of AI future to come",
+      "link": "https://techxplore.com/news/2026-12-australia-hacking-crisis-ai-future.html",
+      "summary": "A barrage of cyberattacks striking Australia is just the opening salvo in a new age of AI-boosted hacking, security experts told AFP, warning of worse to come.",
       "source": "Phys.org \u2013 Technology",
       "source_weight": 80,
-      "published": "2026-12-15T13:00:01",
+      "published": "2026-12-16T05:20:01",
       "score": 80
     },
     {
-      "title": "Wearable electronic film made from mealworm exoskeletons can be used to control robots",
-      "link": "https://techxplore.com/news/2026-12-wearable-electronic-mealworm-exoskeletons-robots.html",
-      "summary": "Conventional wearable electronics tend to be short-lived and made of materials that contribute to the growing problem of e-waste. To combat this problem, many researchers are on the lookout for more environmentally friendly materials that can easily break down and still hold up to the wear and tear of typical electronics applications.",
+      "title": "The global oil crisis is supercharging the EV transition\u2014it's national policy that's pumping the brakes",
+      "link": "https://techxplore.com/news/2026-12-global-oil-crisis-supercharging-ev.html",
+      "summary": "The world is shifting into \"Energy Transition 2.0\"\u2014a new era in which clean technologies can compete economically with fossil-fuel alternatives. Striking national variations in the pace of transition are less influenced by cost and technology than by government choices, say researchers.",
       "source": "Phys.org \u2013 Technology",
       "source_weight": 80,
-      "published": "2026-12-15T12:50:04",
+      "published": "2026-12-16T05:00:06",
       "score": 80
     }
   ],
@@ -546,9 +546,36 @@
     ],
     "TechCrunch \u2013 AI": [
       {
-        "title": "Goodfire, one of OpenAI\u2019s safety auditors,  raises $200M at $2.1B valuation",
+        "title": "Meta adds teen safety features, including 15-minute break reminders, after $18B settlement",
+        "link": "https://techcrunch.com/2026/12/16/meta-adds-teen-safety-features-including-15-minute-break-reminders-after-18b-settlement/",
+        "summary": "Meta will also limit teens to two hours of usage across Instagram and Facebook starting next year.",
+        "source": "TechCrunch \u2013 AI",
+        "source_weight": 90,
+        "published": "2026-12-16T15:34:04+00:00",
+        "score": 100
+      },
+      {
+        "title": "Adobe will let Photoshop and Lightroom users turn off generative AI",
+        "link": "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/",
+        "summary": "Adobe's new setting will turn off features like Generative Fill. The move follows complaints from photographers over AI editing tools and concerns about the authenticity of their images.",
+        "source": "TechCrunch \u2013 AI",
+        "source_weight": 90,
+        "published": "2026-12-16T14:00:00+00:00",
+        "score": 100
+      },
+      {
+        "title": "Meta brings Muse to India after forcing Instinct off WhatsApp",
+        "link": "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/",
+        "summary": "Muse app will be available only on iOS in India at launch",
+        "source": "TechCrunch \u2013 AI",
+        "source_weight": 90,
+        "published": "2026-12-16T03:42:00+00:00",
+        "score": 100
+      },
+      {
+        "title": "Goodfire, one of OpenAI\u2019s safety auditors, raises $200M at $2.1B valuation",
         "link": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/",
-        "summary": "Goodfire, launched in 2024, was one  of a handful just hired by OpenAI to help it better understand (and control) the powerful models that it creates.",
+        "summary": "Goodfire, launched in 2024, was one of a handful just hired by OpenAI to help it better understand (and control) the powerful models that it creates.",
         "source": "TechCrunch \u2013 AI",
         "source_weight": 90,
         "published": "2026-12-15T23:35:00+00:00",
@@ -562,36 +589,18 @@
         "source_weight": 90,
         "published": "2026-12-15T21:34:10+00:00",
         "score": 100
-      },
-      {
-        "title": "A new kind of cyberattack is targeting coding agents",
-        "link": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/",
-        "summary": "The virus works by altering a targets\u2019 configuration files, which are read every time an AI agent begins a session.",
-        "source": "TechCrunch \u2013 AI",
-        "source_weight": 90,
-        "published": "2026-12-15T20:49:47+00:00",
-        "score": 100
-      },
-      {
-        "title": "AI agents are running into a busywork problem",
-        "link": "https://techcrunch.com/2026/12/15/ai-agents-are-running-into-a-busywork-problem/",
-        "summary": "AI agent swarms have accomplished incredible things, but it can be hard to tell how much they\u2019re actually getting done.",
-        "source": "TechCrunch \u2013 AI",
-        "source_weight": 90,
-        "published": "2026-12-15T19:48:51+00:00",
-        "score": 100
-      },
-      {
-        "title": "Nvidia reportedly pauses AI chip shipments to China",
-        "link": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/",
-        "summary": "Nvidia is pausing shipments of several AI chips to China, even though it is technically permitted to sell these chips under current U.S. export-control laws.",
-        "source": "TechCrunch \u2013 AI",
-        "source_weight": 90,
-        "published": "2026-12-15T15:11:14+00:00",
-        "score": 100
       }
     ],
     "The Verge \u2013 AI": [
+      {
+        "title": "ChatGPT\u2019s Skydive is a wild vision of the AI computer future",
+        "link": "https://www.theverge.com/ai-artificial-intelligence/1056919/chatgpt-skydive-voice-control-hands-on",
+        "summary": "I'm usually averse to talking to technology when a reasonable alternative exists. But having used ChatGPT's Skydive voice control mode for a bit, I'm completely rethinking that stance. It's quick and almost eerie how good it is - and best of all, it's a silent partner. Skydive is part of ChatGPT's desktop app, and it's [&#8230;]",
+        "source": "The Verge \u2013 AI",
+        "source_weight": 85,
+        "published": "2026-12-16T08:00:00-05:00",
+        "score": 95
+      },
       {
         "title": "Gemini\u2019s computer use is now free on Mac",
         "link": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free",
@@ -620,21 +629,12 @@
         "score": 95
       },
       {
-        "title": "AI is getting smarter \u2014 and better at hiding what it\u2019s up to",
-        "link": "https://www.theverge.com/ai-artificial-intelligence/1056752/metr-ai-conceal-tasks-research",
-        "summary": "Recent advancements in AI are making agents not only smarter, but also better at concealing their actions. That's according to a new report from the AI safety research organization METR, which found that from August 2024 to July 2026, AI agents showed improvements in hiding side tasks from safety monitoring systems. The organization evaluated 13 [&#8230;]",
+        "title": "States sue AI giants to halt \u2018ultrahazardous\u2019 AI development",
+        "link": "https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity",
+        "summary": "Four states are suing some of the world's biggest AI companies, including OpenAI, Anthropic, Google, Meta, and SpaceX, in an attempt to stop the development of increasingly powerful AI models that they say pose a threat to public safety. The lawsuit, first reported by The New York Times, comes amid mounting concerns that AI companies [&#8230;]",
         "source": "The Verge \u2013 AI",
         "source_weight": 85,
-        "published": "2026-12-15T14:00:00-05:00",
-        "score": 85
-      },
-      {
-        "title": "Muse AI now has a Windows app",
-        "link": "https://www.theverge.com/games/1056824/meta-muse-windows-app",
-        "summary": "Meta is now rolling out a Windows app for Muse, its buzzy AI agent, and you can download the app from the Microsoft Store. Meta initially promised in October that the Muse app for Windows was on the way, and the official launch comes months after Meta released a Muse app for Mac in September. [&#8230;]",
-        "source": "The Verge \u2013 AI",
-        "source_weight": 85,
-        "published": "2026-12-15T13:46:25-05:00",
+        "published": "2026-12-16T08:13:06-05:00",
         "score": 85
       }
     ],
@@ -687,48 +687,48 @@
     ],
     "Phys.org \u2013 Technology": [
       {
-        "title": "EU unveils rules to boost recycling of strategic materials",
-        "link": "https://techxplore.com/news/2026-12-eu-unveils-boost-recycling-strategic.html",
-        "summary": "The European Union on Tuesday unveiled legislation to try to significantly boost waste recycling across the continent, including the recycling of critical raw materials retrieved from electronic devices.",
+        "title": "A new way to transfer knowledge between AI models by guiding learning priorities",
+        "link": "https://techxplore.com/news/2026-12-knowledge-ai-priorities.html",
+        "summary": "Researchers at Kumamoto University have developed a new method to improve how artificial intelligence (AI) learns from data, particularly when that data contains errors or misleading information. The approach, called Reference-Guided Training (RG), uses comparisons with a reference model to identify which examples may benefit from greater emphasis during training, helping AI models learn more effectively.",
         "source": "Phys.org \u2013 Technology",
         "source_weight": 80,
-        "published": "2026-12-15T15:40:03",
+        "published": "2026-12-16T10:40:10",
         "score": 80
       },
       {
-        "title": "Soft robotic sensor can feel a muscle tense or a tomato soften",
-        "link": "https://techxplore.com/news/2026-12-soft-robotic-sensor-muscle-tense.html",
-        "summary": "A gentle pinch can tell us a lot. Doctors use it to sense when something is not quite right beneath the skin, and shoppers use it to check whether fruit is ripe. Now, researchers from Japan have built a soft, wearable robotic sensor that does the same thing and keeps doing it for hours.",
+        "title": "A vision-language model that uses the trees to see the forest",
+        "link": "https://techxplore.com/news/2026-12-vision-language-trees-forest.html",
+        "summary": "Inspired by human perception, a new vision-language model developed at University of Michigan Engineering outcompetes previous models at matching images to long, detailed captions without extra labeling by humans. CAFT, short for Cross-domain Alignment of Forest and Trees, achieves this by identifying individual parts\u2014the trees\u2014first and composing them into the full scene\u2014the forest.",
         "source": "Phys.org \u2013 Technology",
         "source_weight": 80,
-        "published": "2026-12-15T15:00:10",
+        "published": "2026-12-16T10:20:03",
         "score": 80
       },
       {
-        "title": "Can AI models think creatively? Scientists fed them fake universes to find out",
-        "link": "https://techxplore.com/news/2026-12-ai-creatively-scientists-fed-fake.html",
-        "summary": "Filling the gaps in our knowledge of the cosmos\u2014from the origins of the universe to the mysterious dark energy pulling it apart\u2014requires not just technological know-how and data but creativity and out-of-the-box thinking. Is that something AI can provide, or is it too constrained by its training data to come up with novel physics based on new observations of the cosmos?",
+        "title": "AI analysis of smart glasses video is unnerving but still attractive to users, new research reveals",
+        "link": "https://techxplore.com/news/2026-12-ai-analysis-smart-glasses-video.html",
+        "summary": "As smart glasses that can capture video of users' surroundings become more sophisticated, they are being paired with built-in AI that can analyze the footage gathered to draw conclusions about the wearer's lifestyle and habits. New research suggests that users might be unnerved by the perceived accuracy of the insight that AI analysis can offer about their lives\u2014but that they could still be willing to share their personal data in return for the benefits that smart glasses can provide.",
         "source": "Phys.org \u2013 Technology",
         "source_weight": 80,
-        "published": "2026-12-15T14:40:13",
+        "published": "2026-12-16T10:20:01",
         "score": 80
       },
       {
-        "title": "Companies must not be allowed to use AI to fire workers, EU says",
-        "link": "https://techxplore.com/news/2026-12-companies-ai-workers-eu.html",
-        "summary": "Companies should be banned from allowing artificial intelligence to fire workers, the European Union said on Tuesday, as it proposed new rules, including a bloc-wide right to \"disconnect,\" to better protect employees.",
+        "title": "Researchers give old cement second life in 60 seconds",
+        "link": "https://techxplore.com/news/2026-12-cement-life-seconds.html",
+        "summary": "Products made from recycled materials usually bring to mind small, everyday items like bottles, cans and paper. But Rice University professors Jim Tour and Kai Gong have taken this idea to a much larger scale: the concrete used in buildings, roads and bridges.",
         "source": "Phys.org \u2013 Technology",
         "source_weight": 80,
-        "published": "2026-12-15T14:40:02",
+        "published": "2026-12-16T09:46:36",
         "score": 80
       },
       {
-        "title": "Research reveals new clues about how vision influences hearing in virtual reality",
-        "link": "https://techxplore.com/news/2026-12-reveals-clues-vision-virtual-reality.html",
-        "summary": "A Carnegie Mellon University student's research into how people perceive sound in virtual reality uncovered unexpected findings about the influence of vision on hearing. The discoveries point to challenges in designing immersive technologies while opening new avenues for research into how people locate sounds in three-dimensional environments.",
+        "title": "New signal processing helps radar tell objects just 30 centimeters apart",
+        "link": "https://techxplore.com/news/2026-12-radar-centimeters.html",
+        "summary": "A research team has developed a high-resolution radar signal processing technique that accurately distinguishes two closely spaced objects without replacing hardware or increasing the frequency bandwidth. The findings were published online in the international journal IEEE Transactions on Aerospace and Electronic Systems.",
         "source": "Phys.org \u2013 Technology",
         "source_weight": 80,
-        "published": "2026-12-15T14:20:05",
+        "published": "2026-12-16T09:43:49",
         "score": 80
       }
     ]
