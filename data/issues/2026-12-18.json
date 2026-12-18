@@ -1,30 +1,30 @@
 {
-  "generated_at": "2026-12-18T10:53:17.522788",
+  "generated_at": "2026-12-18T14:41:50.174867",
   "issue_date": "2026-12-18",
-  "topic_of_week": "Meta",
+  "topic_of_week": "AGI",
   "top_terms": [
+    [
+      "AGI",
+      8
+    ],
+    [
+      "Claude",
+      8
+    ],
+    [
+      "agent",
+      8
+    ],
     [
       "Meta",
       7
-    ],
-    [
-      "AGI",
-      5
     ],
     [
       "Google",
       5
     ],
     [
-      "agent",
-      5
-    ],
-    [
-      "Generative AI",
-      4
-    ],
-    [
-      "Claude",
+      "Anthropic",
       4
     ],
     [
@@ -36,24 +36,15 @@
       3
     ],
     [
-      "Mistral",
-      2
+      "LLM",
+      3
     ],
     [
       "large language model",
-      1
+      2
     ]
   ],
   "articles": [
-    {
-      "title": "Generative AI to quantify uncertainty in weather forecasting",
-      "link": "http://blog.research.google/2024/03/generative-ai-to-quantify-uncertainty.html",
-      "summary": "",
-      "source": "Google AI Blog",
-      "source_weight": 100,
-      "published": "2024-03-29T11:03:00-07:00",
-      "score": 110
-    },
     {
       "title": "Talk like a graph: Encoding graphs for large language models",
       "link": "http://blog.research.google/2024/03/talk-like-graph-encoding-graphs-for.html",
@@ -64,6 +55,15 @@
       "score": 110
     },
     {
+      "title": "Anthropic wants scientists to test Claude\u2019s thousands of biology \u2018discoveries\u2019",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses",
+      "summary": "Anthropic says its Claude AI agents have generated \"tens of thousands\" of potential discoveries in biology. Now, the company needs human scientists to help test Claude's \"conjectures\" out in the real world, and is offering up to $100 million in grants to encourage them to do so. In a blog post published Thursday, the AI [&#8230;]",
+      "source": "The Verge \u2013 AI",
+      "source_weight": 85,
+      "published": "2026-12-18T08:00:03-05:00",
+      "score": 105
+    },
+    {
       "title": "OpenAI thinks AI agents need to get simpler",
       "link": "https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview",
       "summary": "Since the hype around AI agents picked up speed, the industry has declared a loose annual theme for the tech's development: There was the year of ideation, the year of experimentation, the year of deployment, and - most recently - the year of actually becoming able to handle real-world tasks. Thibault Sottiaux, OpenAI's head of [&#8230;]",
@@ -71,6 +71,15 @@
       "source_weight": 85,
       "published": "2026-12-16T11:33:19-05:00",
       "score": 105
+    },
+    {
+      "title": "Generative AI to quantify uncertainty in weather forecasting",
+      "link": "http://blog.research.google/2024/03/generative-ai-to-quantify-uncertainty.html",
+      "summary": "",
+      "source": "Google AI Blog",
+      "source_weight": 100,
+      "published": "2024-03-29T11:03:00-07:00",
+      "score": 100
     },
     {
       "title": "AutoBNN: Probabilistic time series forecasting with compositional bayesian neural networks",
@@ -154,15 +163,6 @@
       "score": 100
     },
     {
-      "title": "Mistral takes aim at China\u2019s open AI dominance with two new models",
-      "link": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
-      "summary": "French AI startup Mistral has released two smaller, highly capable open-weight models that rival Chinese competitors on performance and efficiency, as it sets its sights on leading the AI frontier.",
-      "source": "TechCrunch \u2013 AI",
-      "source_weight": 90,
-      "published": "2026-12-17T18:29:37+00:00",
-      "score": 100
-    },
-    {
       "title": "Meta\u2019s Muse wants to be the voice of your app",
       "link": "https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app/",
       "summary": "The same model powering Muse's voice interactions is now available to developers.",
@@ -226,16 +226,16 @@
       "score": 95
     },
     {
-      "title": "Photoshop and Lightroom will let you disable generative AI",
-      "link": "https://www.theverge.com/tech/1057449/adobe-photoshop-lightroom-disable-generative-ai",
-      "summary": "After increasingly cramming generative AI into its Creative Cloud apps, Adobe is now giving users the ability to block them entirely. The company is introducing a new setting that turns off \"all generative AI features in Creative Cloud\" starting with Photoshop and Lightroom, in response to requests from creatives who want more control and transparency [&#8230;]",
-      "source": "The Verge \u2013 AI",
+      "title": "Your voice may reveal how fast your brain and body are aging",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261213035442.htm",
+      "summary": "Scientists have developed an AI-powered \u201cspeech clock\u201d that reveals surprising clues about biological aging, brain health, and dementia. Analyzing speech from nearly 3,000 people, researchers found that individuals whose voices and speech patterns appeared older than their actual age also showed signs of accelerated aging and poorer cognitive function. Speech even reflected the cumulative effects of lifelong social hardships.",
+      "source": "ScienceDaily \u2013 AI",
       "source_weight": 85,
-      "published": "2026-12-16T10:45:27-05:00",
+      "published": "2026-12-18T05:47:39",
       "score": 95
     },
     {
-      "title": "Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it",
+      "title": "Thinking Machines launches its real-time AI model in limited preview",
       "link": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
       "summary": "After a bumpy year, Murati's Thinking Machines delivered a small but real win --  the real-time AI model it said was coming.",
       "source": "TechCrunch \u2013 AI",
@@ -289,12 +289,39 @@
       "score": 90
     },
     {
+      "title": "Mistral takes aim at China\u2019s open AI dominance with two new models",
+      "link": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
+      "summary": "French AI startup Mistral has released two smaller, highly capable open-weight models that rival Chinese competitors on performance and efficiency, as it sets its sights on leading the AI frontier.",
+      "source": "TechCrunch \u2013 AI",
+      "source_weight": 90,
+      "published": "2026-12-17T18:29:37+00:00",
+      "score": 90
+    },
+    {
       "title": "Lovable now lets you vibe-code native iOS and Android apps",
       "link": "https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/",
       "summary": "The AI app builder is expanding beyond web apps, helping users create, test, and submit native mobile apps to Apple's and Google's app stores.",
       "source": "TechCrunch \u2013 AI",
       "source_weight": 90,
       "published": "2026-12-17T18:09:35+00:00",
+      "score": 90
+    },
+    {
+      "title": "AI agents struggle to adapt to their communication partner in a conversation",
+      "link": "https://techxplore.com/news/2026-12-ai-agents-struggle-communication-partner.html",
+      "summary": "AI agents are increasingly relied on as communication partners and sounding boards for ideas. New research by the Max Planck Institute for Psycholinguistics in Nijmegen, the Netherlands, shows that, unlike humans, AI struggles to develop an efficient and shared way of communicating with its conversation partner.",
+      "source": "Phys.org \u2013 Technology",
+      "source_weight": 80,
+      "published": "2026-12-18T06:20:01",
+      "score": 90
+    },
+    {
+      "title": "Anthropic offers up to $100 million in grants to help test hundreds of biology 'conjectures'",
+      "link": "https://techxplore.com/news/2026-12-anthropic-million-grants-hundreds-biology.html",
+      "summary": "Anthropic on Thursday published hundreds of biological hypotheses it generated with the help of its AI model Claude and put out a call to scientists to help test them, offering up to $100 million in grant funding.",
+      "source": "Phys.org \u2013 Technology",
+      "source_weight": 80,
+      "published": "2026-12-18T05:20:03",
       "score": 90
     },
     {
@@ -313,6 +340,15 @@
       "source": "The Verge \u2013 AI",
       "source_weight": 85,
       "published": "2026-12-17T13:53:08-05:00",
+      "score": 85
+    },
+    {
+      "title": "AI could spot early signs of Alzheimer\u2019s in under a minute",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261215225746.htm",
+      "summary": "Scientists are developing an AI-powered screening tool that could uncover hidden signs of dementia and Alzheimer\u2019s disease simply by analyzing how people speak. The technology could detect subtle cognitive changes in under a minute, potentially years before conventional screening methods.",
+      "source": "ScienceDaily \u2013 AI",
+      "source_weight": 85,
+      "published": "2026-12-18T07:53:19",
       "score": 85
     },
     {
@@ -388,35 +424,80 @@
       "score": 85
     },
     {
-      "title": "Princeton scientists build a computer with living brain cells that could transform AI",
-      "link": "https://www.sciencedaily.com/releases/2026/11/261128193125.htm",
-      "summary": "Princeton scientists have fused tens of thousands of living brain cells with microscopic electronics to create a new kind of biological computing device. The innovative 3D system successfully learned to distinguish different patterns of electrical signals, demonstrating the computing potential of living neurons. The technology could help researchers harness the brain\u2019s remarkable energy efficiency to develop more sustainable AI systems.",
-      "source": "ScienceDaily \u2013 AI",
-      "source_weight": 85,
-      "published": "2026-11-30T19:06:49",
-      "score": 85
+      "title": "How AI can help educators generate lesson videos with less production effort",
+      "link": "https://techxplore.com/news/2026-12-ai-generate-lesson-videos-production.html",
+      "summary": "Producing supplementary, pre-class and lecture videos requires considerable time and specialized skills, particularly for narration and recording. Artificial intelligence (AI) can help reduce this burden. However, fully automated content-generation solutions may lack the pedagogical nuance and factual accuracy needed for effective instruction. Although previous studies have explored large language model (LLM)-based slide generation and text-to-speech (TTS) technologies, most focus on academic papers and technical evaluation, often overlooking narration optimization for TTS.",
+      "source": "Phys.org \u2013 Technology",
+      "source_weight": 80,
+      "published": "2026-12-18T09:40:02",
+      "score": 80
     },
     {
-      "title": "What is a thought made of? Why human consciousness may be beyond AI\u2019s reach",
-      "link": "https://www.sciencedaily.com/releases/2026/11/261124055712.htm",
-      "summary": "A new theory suggests that the brain may chemically encode and retrieve memories rather than relying solely on electrical signals. Researchers propose that interactions between brain cells and their molecular surroundings could help explain the intimate connection between memory, emotion, and thought. Their findings challenge the assumption that increasingly powerful computers could eventually develop human-like consciousness.",
-      "source": "ScienceDaily \u2013 AI",
-      "source_weight": 85,
-      "published": "2026-11-25T04:30:54",
-      "score": 85
+      "title": "AI recreates 500 million years of color vision evolution to inspire new cameras",
+      "link": "https://techxplore.com/news/2026-12-ai-recreates-million-years-vision.html",
+      "summary": "What if the best camera for artificial intelligence does not see the world as humans do? By revisiting more than 500 million years of color vision evolution, an international research team has developed a new way to investigate how animals adapted their vision\u2014and to design a new generation of cameras for specific AI tasks.",
+      "source": "Phys.org \u2013 Technology",
+      "source_weight": 80,
+      "published": "2026-12-18T09:20:05",
+      "score": 80
+    },
+    {
+      "title": "Typeface choice affects how quickly, accurately drivers read in-car screens",
+      "link": "https://techxplore.com/news/2026-12-typeface-choice-affects-quickly-accurately.html",
+      "summary": "A brief glance at a vehicle's dashboard display can take a driver's attention away from the road. Researchers at the University of Central Florida have found that the typeface on a car's display can affect how quickly and accurately drivers process information.",
+      "source": "Phys.org \u2013 Technology",
+      "source_weight": 80,
+      "published": "2026-12-18T07:50:01",
+      "score": 80
+    },
+    {
+      "title": "Self-driving cars could prompt other drivers to take greater risks on the road",
+      "link": "https://techxplore.com/news/2026-12-cars-prompt-drivers-greater-road.html",
+      "summary": "Following too closely, passing dangerously and cutting in front of other vehicles. Self-driving cars are designed to make our roads safer, but they could also prompt other drivers to take greater risks. Researchers at \u00d6rebro University in Sweden have now developed a model to understand how people's driving behavior changes when they encounter self-driving cars.",
+      "source": "Phys.org \u2013 Technology",
+      "source_weight": 80,
+      "published": "2026-12-18T07:20:06",
+      "score": 80
+    },
+    {
+      "title": "Looking to sheepdogs for lessons in controlling autonomous robot swarms",
+      "link": "https://techxplore.com/news/2026-12-sheepdogs-lessons-autonomous-robot-swarms.html",
+      "summary": "When it comes to discovering new and efficient ways to control swarms of robotic drones in unpredictable environments, University of Florida researcher Eakta Jain looked to an unlikely source for inspiration\u2014sheepdogs.",
+      "source": "Phys.org \u2013 Technology",
+      "source_weight": 80,
+      "published": "2026-12-18T07:10:39",
+      "score": 80
+    },
+    {
+      "title": "Which technology could turn Oman's waves into electricity at the lowest cost?",
+      "link": "https://techxplore.com/news/2026-12-technology-oman-electricity-lowest.html",
+      "summary": "How should a coastal community choose a technology to turn waves into electricity? The answer depends on how much electricity a device can generate, how steadily it can produce it, how much it costs and how much electricity ultimately reaches the grid. Using the waters off Sur, Oman, as a case study, researchers at Sultan Qaboos University compared seven wave energy technologies and found that the device with the highest potential output differed from the one with the lowest estimated cost.",
+      "source": "Phys.org \u2013 Technology",
+      "source_weight": 80,
+      "published": "2026-12-18T07:00:04",
+      "score": 80
+    },
+    {
+      "title": "Japan favored by AI models when tested on thousands of open-ended cultural questions, study finds",
+      "link": "https://techxplore.com/news/2026-12-japan-favored-ai-thousands-cultural.html",
+      "summary": "AI models do not select cultural references evenly from around the world, favoring instead a small number of countries including Japan and the United States, a new study shows. The paper, \"Why are all LLMs Obsessed with Japanese Culture? On the Hidden Cultural and Regional Biases of LLMs,\" is published in Findings of the Association for Computational Linguistics: EMNLP 2026.",
+      "source": "Phys.org \u2013 Technology",
+      "source_weight": 80,
+      "published": "2026-12-18T07:00:01",
+      "score": 80
+    },
+    {
+      "title": "AI infrastructure scaling without scientific guardrails risks undermining the energy transition",
+      "link": "https://techxplore.com/news/2026-12-ai-infrastructure-scaling-scientific-guardrails.html",
+      "summary": "As AI infrastructure expands, competition for critical minerals risks undermining the energy transition and locking in new mineral and energy dependencies. In a new comment in Nature Climate Change, researchers call for demand-oriented management of AI infrastructure, enabling policymakers to align its growth with planetary boundaries and companies to implement industry-specific sustainability blueprints.",
+      "source": "Phys.org \u2013 Technology",
+      "source_weight": 80,
+      "published": "2026-12-18T05:00:06",
+      "score": 80
     }
   ],
   "by_source": {
     "Google AI Blog": [
-      {
-        "title": "Generative AI to quantify uncertainty in weather forecasting",
-        "link": "http://blog.research.google/2024/03/generative-ai-to-quantify-uncertainty.html",
-        "summary": "",
-        "source": "Google AI Blog",
-        "source_weight": 100,
-        "published": "2024-03-29T11:03:00-07:00",
-        "score": 110
-      },
       {
         "title": "Talk like a graph: Encoding graphs for large language models",
         "link": "http://blog.research.google/2024/03/talk-like-graph-encoding-graphs-for.html",
@@ -425,6 +506,15 @@
         "source_weight": 100,
         "published": "2024-03-12T14:15:00-07:00",
         "score": 110
+      },
+      {
+        "title": "Generative AI to quantify uncertainty in weather forecasting",
+        "link": "http://blog.research.google/2024/03/generative-ai-to-quantify-uncertainty.html",
+        "summary": "",
+        "source": "Google AI Blog",
+        "source_weight": 100,
+        "published": "2024-03-29T11:03:00-07:00",
+        "score": 100
       },
       {
         "title": "AutoBNN: Probabilistic time series forecasting with compositional bayesian neural networks",
@@ -455,6 +545,15 @@
       }
     ],
     "The Verge \u2013 AI": [
+      {
+        "title": "Anthropic wants scientists to test Claude\u2019s thousands of biology \u2018discoveries\u2019",
+        "link": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses",
+        "summary": "Anthropic says its Claude AI agents have generated \"tens of thousands\" of potential discoveries in biology. Now, the company needs human scientists to help test Claude's \"conjectures\" out in the real world, and is offering up to $100 million in grants to encourage them to do so. In a blog post published Thursday, the AI [&#8230;]",
+        "source": "The Verge \u2013 AI",
+        "source_weight": 85,
+        "published": "2026-12-18T08:00:03-05:00",
+        "score": 105
+      },
       {
         "title": "OpenAI thinks AI agents need to get simpler",
         "link": "https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview",
@@ -490,15 +589,6 @@
         "source_weight": 85,
         "published": "2026-12-17T10:00:00-05:00",
         "score": 95
-      },
-      {
-        "title": "Who\u2019s responsible for what an AI agent does with your money? No one\u2019s sure",
-        "link": "https://www.theverge.com/report/1057810/ai-agents-liability-banking-shopping-law",
-        "summary": "Over the past few months, financial institutions including Citibank, Bank of America, and JPMorgan Chase have all warned their customers: If you give an AI agent access to your account, don't come crying to us. As users begin giving agents access to just about everything in their lives, institutions are adding sections to policies specifically [&#8230;]",
-        "source": "The Verge \u2013 AI",
-        "source_weight": 85,
-        "published": "2026-12-17T08:30:00-05:00",
-        "score": 95
       }
     ],
     "TechCrunch \u2013 AI": [
@@ -512,15 +602,6 @@
         "score": 100
       },
       {
-        "title": "Mistral takes aim at China\u2019s open AI dominance with two new models",
-        "link": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
-        "summary": "French AI startup Mistral has released two smaller, highly capable open-weight models that rival Chinese competitors on performance and efficiency, as it sets its sights on leading the AI frontier.",
-        "source": "TechCrunch \u2013 AI",
-        "source_weight": 90,
-        "published": "2026-12-17T18:29:37+00:00",
-        "score": 100
-      },
-      {
         "title": "Meta\u2019s Muse wants to be the voice of your app",
         "link": "https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app/",
         "summary": "The same model powering Muse's voice interactions is now available to developers.",
@@ -530,7 +611,7 @@
         "score": 100
       },
       {
-        "title": "Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it",
+        "title": "Thinking Machines launches its real-time AI model in limited preview",
         "link": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
         "summary": "After a bumpy year, Murati's Thinking Machines delivered a small but real win --  the real-time AI model it said was coming.",
         "source": "TechCrunch \u2013 AI",
@@ -546,9 +627,36 @@
         "source_weight": 90,
         "published": "2026-12-18T01:02:00+00:00",
         "score": 90
+      },
+      {
+        "title": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
+        "link": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/",
+        "summary": "The chatbot allegedly encouraged a twenty-seven-year-old father of two to gamble every day and then let him easily bypass suicide discussion guardrails, claims a wrongful deal lawsuit.",
+        "source": "TechCrunch \u2013 AI",
+        "source_weight": 90,
+        "published": "2026-12-17T22:16:36+00:00",
+        "score": 90
       }
     ],
     "ScienceDaily \u2013 AI": [
+      {
+        "title": "Your voice may reveal how fast your brain and body are aging",
+        "link": "https://www.sciencedaily.com/releases/2026/12/261213035442.htm",
+        "summary": "Scientists have developed an AI-powered \u201cspeech clock\u201d that reveals surprising clues about biological aging, brain health, and dementia. Analyzing speech from nearly 3,000 people, researchers found that individuals whose voices and speech patterns appeared older than their actual age also showed signs of accelerated aging and poorer cognitive function. Speech even reflected the cumulative effects of lifelong social hardships.",
+        "source": "ScienceDaily \u2013 AI",
+        "source_weight": 85,
+        "published": "2026-12-18T05:47:39",
+        "score": 95
+      },
+      {
+        "title": "AI could spot early signs of Alzheimer\u2019s in under a minute",
+        "link": "https://www.sciencedaily.com/releases/2026/12/261215225746.htm",
+        "summary": "Scientists are developing an AI-powered screening tool that could uncover hidden signs of dementia and Alzheimer\u2019s disease simply by analyzing how people speak. The technology could detect subtle cognitive changes in under a minute, potentially years before conventional screening methods.",
+        "source": "ScienceDaily \u2013 AI",
+        "source_weight": 85,
+        "published": "2026-12-18T07:53:19",
+        "score": 85
+      },
       {
         "title": "Tiny wires that outperform copper could revolutionize computer chips",
         "link": "https://www.sciencedaily.com/releases/2026/12/261213004654.htm",
@@ -575,24 +683,53 @@
         "source_weight": 85,
         "published": "2026-12-15T07:17:26",
         "score": 85
+      }
+    ],
+    "Phys.org \u2013 Technology": [
+      {
+        "title": "AI agents struggle to adapt to their communication partner in a conversation",
+        "link": "https://techxplore.com/news/2026-12-ai-agents-struggle-communication-partner.html",
+        "summary": "AI agents are increasingly relied on as communication partners and sounding boards for ideas. New research by the Max Planck Institute for Psycholinguistics in Nijmegen, the Netherlands, shows that, unlike humans, AI struggles to develop an efficient and shared way of communicating with its conversation partner.",
+        "source": "Phys.org \u2013 Technology",
+        "source_weight": 80,
+        "published": "2026-12-18T06:20:01",
+        "score": 90
       },
       {
-        "title": "AI beats humans at creative writing but has one surprising weakness",
-        "link": "https://www.sciencedaily.com/releases/2026/12/261209235637.htm",
-        "summary": "Scientists have discovered that humans and AI bring surprisingly complementary strengths to creative tasks, with AI boosting imagination and humans preserving diversity. Working together, they achieved a balance of creativity and originality that neither could match independently.",
-        "source": "ScienceDaily \u2013 AI",
-        "source_weight": 85,
-        "published": "2026-12-11T07:54:29",
-        "score": 85
+        "title": "Anthropic offers up to $100 million in grants to help test hundreds of biology 'conjectures'",
+        "link": "https://techxplore.com/news/2026-12-anthropic-million-grants-hundreds-biology.html",
+        "summary": "Anthropic on Thursday published hundreds of biological hypotheses it generated with the help of its AI model Claude and put out a call to scientists to help test them, offering up to $100 million in grant funding.",
+        "source": "Phys.org \u2013 Technology",
+        "source_weight": 80,
+        "published": "2026-12-18T05:20:03",
+        "score": 90
       },
       {
-        "title": "AI reveals a hidden weakness in the deadliest form of brain cancer",
-        "link": "https://www.sciencedaily.com/releases/2026/12/261202080923.htm",
-        "summary": "Scientists have cracked some of the hidden rules that allow glioblastoma cells to change their identities and evade treatment. By manipulating key molecular switches, researchers were able to make these aggressive cancer cells less dangerous, revealing a promising new direction for brain cancer therapy.",
-        "source": "ScienceDaily \u2013 AI",
-        "source_weight": 85,
-        "published": "2026-12-08T07:30:59",
-        "score": 85
+        "title": "How AI can help educators generate lesson videos with less production effort",
+        "link": "https://techxplore.com/news/2026-12-ai-generate-lesson-videos-production.html",
+        "summary": "Producing supplementary, pre-class and lecture videos requires considerable time and specialized skills, particularly for narration and recording. Artificial intelligence (AI) can help reduce this burden. However, fully automated content-generation solutions may lack the pedagogical nuance and factual accuracy needed for effective instruction. Although previous studies have explored large language model (LLM)-based slide generation and text-to-speech (TTS) technologies, most focus on academic papers and technical evaluation, often overlooking narration optimization for TTS.",
+        "source": "Phys.org \u2013 Technology",
+        "source_weight": 80,
+        "published": "2026-12-18T09:40:02",
+        "score": 80
+      },
+      {
+        "title": "AI recreates 500 million years of color vision evolution to inspire new cameras",
+        "link": "https://techxplore.com/news/2026-12-ai-recreates-million-years-vision.html",
+        "summary": "What if the best camera for artificial intelligence does not see the world as humans do? By revisiting more than 500 million years of color vision evolution, an international research team has developed a new way to investigate how animals adapted their vision\u2014and to design a new generation of cameras for specific AI tasks.",
+        "source": "Phys.org \u2013 Technology",
+        "source_weight": 80,
+        "published": "2026-12-18T09:20:05",
+        "score": 80
+      },
+      {
+        "title": "Typeface choice affects how quickly, accurately drivers read in-car screens",
+        "link": "https://techxplore.com/news/2026-12-typeface-choice-affects-quickly-accurately.html",
+        "summary": "A brief glance at a vehicle's dashboard display can take a driver's attention away from the road. Researchers at the University of Central Florida have found that the typeface on a car's display can affect how quickly and accurately drivers process information.",
+        "source": "Phys.org \u2013 Technology",
+        "source_weight": 80,
+        "published": "2026-12-18T07:50:01",
+        "score": 80
       }
     ]
   }
