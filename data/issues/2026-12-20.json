@@ -1,0 +1,736 @@
+{
+  "generated_at": "2026-12-20T10:31:17.422236",
+  "issue_date": "2026-12-20",
+  "topic_of_week": "RAG",
+  "top_terms": [
+    [
+      "RAG",
+      7
+    ],
+    [
+      "Claude",
+      7
+    ],
+    [
+      "Anthropic",
+      6
+    ],
+    [
+      "ChatGPT",
+      5
+    ],
+    [
+      "OpenAI",
+      4
+    ],
+    [
+      "AGI",
+      4
+    ],
+    [
+      "large language model",
+      2
+    ],
+    [
+      "Google",
+      2
+    ],
+    [
+      "agent",
+      2
+    ],
+    [
+      "Meta",
+      2
+    ]
+  ],
+  "articles": [
+    {
+      "title": "Talk like a graph: Encoding graphs for large language models",
+      "link": "http://blog.research.google/2024/03/talk-like-graph-encoding-graphs-for.html",
+      "summary": "",
+      "source": "Google AI Blog",
+      "source_weight": 100,
+      "published": "2024-03-12T14:15:00-07:00",
+      "score": 110
+    },
+    {
+      "title": "OpenAI adds live video chat to ChatGPT",
+      "link": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
+      "summary": "This means users can show ChatGPT what's around them through their phone camera to get answers based on what they're seeing.",
+      "source": "TechCrunch \u2013 AI",
+      "source_weight": 90,
+      "published": "2026-12-18T16:00:00+00:00",
+      "score": 110
+    },
+    {
+      "title": "Anthropic wants scientists to test Claude\u2019s thousands of biology \u2018discoveries\u2019",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses",
+      "summary": "Anthropic says its Claude AI agents have generated \"tens of thousands\" of potential discoveries in biology. Now, the company needs human scientists to help test Claude's \"conjectures\" out in the real world, and is offering up to $100 million in grants to encourage them to do so. In a blog post published Thursday, the AI [&#8230;]",
+      "source": "The Verge \u2013 AI",
+      "source_weight": 85,
+      "published": "2026-12-18T08:00:03-05:00",
+      "score": 105
+    },
+    {
+      "title": "Generative AI to quantify uncertainty in weather forecasting",
+      "link": "http://blog.research.google/2024/03/generative-ai-to-quantify-uncertainty.html",
+      "summary": "",
+      "source": "Google AI Blog",
+      "source_weight": 100,
+      "published": "2024-03-29T11:03:00-07:00",
+      "score": 100
+    },
+    {
+      "title": "AutoBNN: Probabilistic time series forecasting with compositional bayesian neural networks",
+      "link": "http://blog.research.google/2024/03/autobnn-probabilistic-time-series.html",
+      "summary": "",
+      "source": "Google AI Blog",
+      "source_weight": 100,
+      "published": "2024-03-28T13:53:00-07:00",
+      "score": 100
+    },
+    {
+      "title": "Computer-aided diagnosis for lung cancer screening",
+      "link": "http://blog.research.google/2024/03/computer-aided-diagnosis-for-lung.html",
+      "summary": "",
+      "source": "Google AI Blog",
+      "source_weight": 100,
+      "published": "2024-03-20T13:54:00-07:00",
+      "score": 100
+    },
+    {
+      "title": "Using AI to expand global access to reliable flood forecasts",
+      "link": "http://blog.research.google/2024/03/using-ai-to-expand-global-access-to.html",
+      "summary": "",
+      "source": "Google AI Blog",
+      "source_weight": 100,
+      "published": "2024-03-20T09:06:00-07:00",
+      "score": 100
+    },
+    {
+      "title": "ScreenAI: A visual language model for UI and visually-situated language understanding",
+      "link": "http://blog.research.google/2024/03/screenai-visual-language-model-for-ui.html",
+      "summary": "",
+      "source": "Google AI Blog",
+      "source_weight": 100,
+      "published": "2024-03-19T13:15:00-07:00",
+      "score": 100
+    },
+    {
+      "title": "SCIN: A new resource for representative dermatology images",
+      "link": "http://blog.research.google/2024/03/scin-new-resource-for-representative.html",
+      "summary": "",
+      "source": "Google AI Blog",
+      "source_weight": 100,
+      "published": "2024-03-19T08:00:00-07:00",
+      "score": 100
+    },
+    {
+      "title": "MELON: Reconstructing 3D objects from images with unknown poses",
+      "link": "http://blog.research.google/2024/03/melon-reconstructing-3d-objects-from.html",
+      "summary": "",
+      "source": "Google AI Blog",
+      "source_weight": 100,
+      "published": "2024-03-18T11:41:00-07:00",
+      "score": 100
+    },
+    {
+      "title": "HEAL: A framework for health equity assessment of machine learning performance",
+      "link": "http://blog.research.google/2024/03/heal-framework-for-health-equity.html",
+      "summary": "",
+      "source": "Google AI Blog",
+      "source_weight": 100,
+      "published": "2024-03-15T11:22:00-07:00",
+      "score": 100
+    },
+    {
+      "title": "Cappy: Outperforming and boosting large multi-task language models with a small scorer",
+      "link": "http://blog.research.google/2024/03/cappy-outperforming-and-boosting-large.html",
+      "summary": "",
+      "source": "Google AI Blog",
+      "source_weight": 100,
+      "published": "2024-03-14T12:38:00-07:00",
+      "score": 100
+    },
+    {
+      "title": "Is Anthropic restricting AI research for safety \u2014 or to \u2018kneecap\u2019 its competitors?",
+      "link": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
+      "summary": "Anthropic said, \"We expect this approach to be unpopular.\"",
+      "source": "TechCrunch \u2013 AI",
+      "source_weight": 90,
+      "published": "2026-12-19T20:05:57+00:00",
+      "score": 100
+    },
+    {
+      "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
+      "link": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
+      "summary": "The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bing.",
+      "source": "TechCrunch \u2013 AI",
+      "source_weight": 90,
+      "published": "2026-12-18T22:19:44+00:00",
+      "score": 100
+    },
+    {
+      "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
+      "link": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
+      "summary": "Wall Street projects trillion-dollar revenues for Anthropic, even as the AI company, safety researchers, and lawmakers push for restrictions on the pace of development of increasingly powerful AI models.",
+      "source": "TechCrunch \u2013 AI",
+      "source_weight": 90,
+      "published": "2026-12-18T20:48:26+00:00",
+      "score": 100
+    },
+    {
+      "title": "ChatGPT\u2019s Skydive voice control is now on Windows",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
+      "summary": "OpenAI just launched its Skydive voice control mode for computers on macOS earlier this week, but it's now available on the ChatGPT desktop app for Windows, OpenAI announced today. The company is also opening up Skydive access to more affordable ChatGPT plans, at least temporarily; the feature initially launched for Pro plans (which start at [&#8230;]",
+      "source": "The Verge \u2013 AI",
+      "source_weight": 85,
+      "published": "2026-12-18T18:04:08-05:00",
+      "score": 95
+    },
+    {
+      "title": "Meta\u2019s massive AI data center is putting Congress\u2019 new permitting law to the test",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law",
+      "summary": "To power Meta's planned data center in rural Louisiana, local utility Entergy wants to build seven new gas-fired power plants. It's an egregious example of how energy-hungry AI could saddle nearby residents with higher electricity bills when utilities try to recoup the costs of building new infrastructure. The Louisiana Public Service Commission (LPSC) approved Entergy's [&#8230;]",
+      "source": "The Verge \u2013 AI",
+      "source_weight": 85,
+      "published": "2026-12-17T21:01:55-05:00",
+      "score": 95
+    },
+    {
+      "title": "You can use Claude to dictate text in other apps and websites now",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation",
+      "summary": "A new quick write beta feature in the Claude desktop app lets you have the AI type in text as you speak directly in other apps on Windows, Mac, and Linux, rather than copying over dictations from the Claude app. After turning on quick write in Claude's settings, you can click a text field in [&#8230;]",
+      "source": "The Verge \u2013 AI",
+      "source_weight": 85,
+      "published": "2026-12-17T13:12:25-05:00",
+      "score": 95
+    },
+    {
+      "title": "Your voice may reveal how fast your brain and body are aging",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261213035442.htm",
+      "summary": "Scientists have developed an AI-powered \u201cspeech clock\u201d that reveals surprising clues about biological aging, brain health, and dementia. Analyzing speech from nearly 3,000 people, researchers found that individuals whose voices and speech patterns appeared older than their actual age also showed signs of accelerated aging and poorer cognitive function. Speech even reflected the cumulative effects of lifelong social hardships.",
+      "source": "ScienceDaily \u2013 AI",
+      "source_weight": 85,
+      "published": "2026-12-18T05:47:39",
+      "score": 95
+    },
+    {
+      "title": "FAA whistleblower says AI rollout is leaving air traffic controllers \u2018confused and frustrated\u2019",
+      "link": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
+      "summary": "An air traffic controller with the Federal Aviation Administration said the \u201chasty integration\u201d of an AI tool called the SMART system has left his colleagues \u201cconfused and frustrated.\u201d",
+      "source": "TechCrunch \u2013 AI",
+      "source_weight": 90,
+      "published": "2026-12-19T20:43:28+00:00",
+      "score": 90
+    },
+    {
+      "title": "a16z star Martin Casado on why we shouldn\u2019t fear an AI security apocalypse",
+      "link": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
+      "summary": "Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI (and he has his list), cybersecurity doesn't scare him.",
+      "source": "TechCrunch \u2013 AI",
+      "source_weight": 90,
+      "published": "2026-12-18T23:43:27+00:00",
+      "score": 90
+    },
+    {
+      "title": "Thinking Machines launches its real-time AI model in limited preview",
+      "link": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
+      "summary": "After a bumpy year, Murati's Thinking Machines delivered a small but real win \u2014 the real-time AI model it said was coming.",
+      "source": "TechCrunch \u2013 AI",
+      "source_weight": 90,
+      "published": "2026-12-18T01:32:25+00:00",
+      "score": 90
+    },
+    {
+      "title": "India\u2019s deep tech ambitions collide with its VCs\u2019 risk appetite",
+      "link": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/",
+      "summary": "Copperhead's fundraising struggles come as the number of Indian deep tech startups securing their first investment fell 53% in 2026.",
+      "source": "TechCrunch \u2013 AI",
+      "source_weight": 90,
+      "published": "2026-12-18T01:02:00+00:00",
+      "score": 90
+    },
+    {
+      "title": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
+      "link": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/",
+      "summary": "The chatbot allegedly encouraged a 27-year-old father of two to gamble every day and then let him easily bypass suicide discussion guardrails, claims a wrongful deal lawsuit.",
+      "source": "TechCrunch \u2013 AI",
+      "source_weight": 90,
+      "published": "2026-12-17T22:16:36+00:00",
+      "score": 90
+    },
+    {
+      "title": "Mercor acknowledges customers paused projects after security incident",
+      "link": "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/",
+      "summary": "The Mercor CEO addressed allegations over the startup's China business after an anonymous account claiming to work for a competitor retracted its claims.",
+      "source": "TechCrunch \u2013 AI",
+      "source_weight": 90,
+      "published": "2026-12-17T20:58:38+00:00",
+      "score": 90
+    },
+    {
+      "title": "New salt battery design cuts reliance on critical materials for grid storage",
+      "link": "https://techxplore.com/news/2026-12-salt-battery-reliance-critical-materials.html",
+      "summary": "High-performance power storage systems that use as few critical raw materials as possible are a prerequisite for the energy transition. Together with the Swiss Federal Laboratories for Materials Science and Technology (Empa) and the battery manufacturer HORIEN, a research team at the Helmholtz-Zentrum Dresden-Rossendorf (HZDR) has driven the development of a storage technology that is already on the market. Instead of nickel, the new variant uses iron and zinc. Several test series demonstrated that the batteries can also function as modules and be operated under real-world conditions. Two scientific publications document the results and reveal where there is still need for development.",
+      "source": "Phys.org \u2013 Technology",
+      "source_weight": 80,
+      "published": "2026-12-19T08:40:01",
+      "score": 90
+    },
+    {
+      "title": "The year AI got better, and the backlash got worse",
+      "link": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
+      "summary": "Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it. And we had a lot to cover. This was the year AI went from chatbots to agents, when the models got shockingly more capable, and the public got [&#8230;]",
+      "source": "The Verge \u2013 AI",
+      "source_weight": 85,
+      "published": "2026-12-19T10:00:00-05:00",
+      "score": 85
+    },
+    {
+      "title": "Of course AI can\u2019t make GTA VI",
+      "link": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games",
+      "summary": "The biggest and most influential piece of culture from this year is notable in large part because it was made by people. Grand Theft Auto VI, which had the biggest launch of any video game ever in the US, is a huge technical achievement, but also one filled with carefully crafted details that make it [&#8230;]",
+      "source": "The Verge \u2013 AI",
+      "source_weight": 85,
+      "published": "2026-12-19T09:00:00-05:00",
+      "score": 85
+    },
+    {
+      "title": "Our favorite Installer things of 2026",
+      "link": "https://www.theverge.com/tech/1059462/best-things-installer-2026",
+      "summary": "Hi, friends! Welcome to Installer No. 156, your guide to the best and Verge-iest stuff in the world. (If you're new here, welcome, stay warm, and also you can read all the old editions at the Installer homepage.) This week, I've been reading about Mira Murati and AI computers and professional stone skimmers, watching Gary [&#8230;]",
+      "source": "The Verge \u2013 AI",
+      "source_weight": 85,
+      "published": "2026-12-19T08:00:00-05:00",
+      "score": 85
+    },
+    {
+      "title": "FTC and DOJ say that reverse acquihires need to go through antitrust review",
+      "link": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust",
+      "summary": "Deals where one company acquires both talent and technology from another have become common for tech giants swallowing up startups, particularly in the age of AI. Now the Federal Trade Commission (FTC) and the Department of Justice (DOJ) issued a policy statement about these \"reverse acquihires\" saying that the deals still need to be reported [&#8230;]",
+      "source": "The Verge \u2013 AI",
+      "source_weight": 85,
+      "published": "2026-12-18T17:37:33-05:00",
+      "score": 85
+    },
+    {
+      "title": "Congress found a guy they\u2019re madder at than Jensen Huang",
+      "link": "https://www.theverge.com/policy/1058656/commerce-secretary-howard-lutnick-senate-hearing",
+      "summary": "Commerce Secretary Howard Lutnick confronted a skeptical - and often openly contemptuous - bipartisan panel of senators with \"LFG\" energy. But over three hours, his attempt to redirect blame for the suspected smuggling of advanced Nvidia chips into China mostly fell flat. Senators on both sides of the aisle questioned his fitness for the job, [&#8230;]",
+      "source": "The Verge \u2013 AI",
+      "source_weight": 85,
+      "published": "2026-12-17T16:56:23-05:00",
+      "score": 85
+    },
+    {
+      "title": "People are going viral turning GPT-6.3 Astra into a surveillance machine",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine",
+      "summary": "From guessing PINs and reading lips to reconstructing shredded documents and deciphering handwriting from the movement of a pen, OpenAI's latest flagship model appears to have an uncanny ability to uncover information many people would probably rather stay private. Or so an explosion of viral clips would have you believe. Just days after the release [&#8230;]",
+      "source": "The Verge \u2013 AI",
+      "source_weight": 85,
+      "published": "2026-12-17T13:53:08-05:00",
+      "score": 85
+    },
+    {
+      "title": "AI could spot early signs of Alzheimer\u2019s in under a minute",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261215225746.htm",
+      "summary": "Scientists are developing an AI-powered screening tool that could uncover hidden signs of dementia and Alzheimer\u2019s disease simply by analyzing how people speak. The technology could detect subtle cognitive changes in under a minute, potentially years before conventional screening methods.",
+      "source": "ScienceDaily \u2013 AI",
+      "source_weight": 85,
+      "published": "2026-12-18T07:53:19",
+      "score": 85
+    },
+    {
+      "title": "Tiny wires that outperform copper could revolutionize computer chips",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261213004654.htm",
+      "summary": "Stanford researchers have discovered that niobium phosphide becomes better at conducting electricity as it shrinks, defying the limitations of conventional copper wiring. The breakthrough could unlock a new generation of smaller, more powerful, and energy-efficient computer chips.",
+      "source": "ScienceDaily \u2013 AI",
+      "source_weight": 85,
+      "published": "2026-12-14T06:31:17",
+      "score": 85
+    },
+    {
+      "title": "AI could help prevent rheumatoid arthritis before the pain begins",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261213004652.htm",
+      "summary": "Rheumatoid arthritis begins developing years before painful joint symptoms emerge, leaving behind hidden biological clues that scientists are learning to recognize. Researchers hope artificial intelligence can connect these signals to predict who is most likely to develop the disease. Their ultimate goal is to intervene early enough to delay or even prevent rheumatoid arthritis, potentially transforming the way autoimmune diseases are treated.",
+      "source": "ScienceDaily \u2013 AI",
+      "source_weight": 85,
+      "published": "2026-12-15T08:24:02",
+      "score": 85
+    },
+    {
+      "title": "Scientists give robots glowing skin that lights up with every move",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261211205618.htm",
+      "summary": "Scientists have developed flexible fibers that make soft robots glow as they move, allowing their movements to be tracked without batteries or complex electronics. The breakthrough could transform everything from wearable technology and artificial skin to medical and rescue robots.",
+      "source": "ScienceDaily \u2013 AI",
+      "source_weight": 85,
+      "published": "2026-12-15T07:17:26",
+      "score": 85
+    },
+    {
+      "title": "AI beats humans at creative writing but has one surprising weakness",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261209235637.htm",
+      "summary": "Scientists have discovered that humans and AI bring surprisingly complementary strengths to creative tasks, with AI boosting imagination and humans preserving diversity. Working together, they achieved a balance of creativity and originality that neither could match independently.",
+      "source": "ScienceDaily \u2013 AI",
+      "source_weight": 85,
+      "published": "2026-12-11T07:54:29",
+      "score": 85
+    },
+    {
+      "title": "AI reveals a hidden weakness in the deadliest form of brain cancer",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261202080923.htm",
+      "summary": "Scientists have cracked some of the hidden rules that allow glioblastoma cells to change their identities and evade treatment. By manipulating key molecular switches, researchers were able to make these aggressive cancer cells less dangerous, revealing a promising new direction for brain cancer therapy.",
+      "source": "ScienceDaily \u2013 AI",
+      "source_weight": 85,
+      "published": "2026-12-08T07:30:59",
+      "score": 85
+    },
+    {
+      "title": "A tiny electronic device that learns like the brain could transform AI",
+      "link": "https://www.sciencedaily.com/releases/2026/11/261129014725.htm",
+      "summary": "Researchers have developed brain-inspired electronic components that can process information, store memories, and adapt based on previous activity. The technology uses special oxide materials to mimic fundamental behaviors of neurons and synapses. A single nanoscale component can even perform three different electronic functions.",
+      "source": "ScienceDaily \u2013 AI",
+      "source_weight": 85,
+      "published": "2026-12-01T07:25:47",
+      "score": 85
+    },
+    {
+      "title": "AI reveals why deadly brain cancer may be so difficult to stop",
+      "link": "https://www.sciencedaily.com/releases/2026/11/261129014723.htm",
+      "summary": "A new AI-powered technology reveals how aggressive brain cancer cells change their shape and movement as they invade healthy tissue and respond to treatment. The findings could help scientists develop more effective ways to stop glioblastoma from spreading and returning.",
+      "source": "ScienceDaily \u2013 AI",
+      "source_weight": 85,
+      "published": "2026-12-02T07:25:20",
+      "score": 85
+    },
+    {
+      "title": "Yale scientists develop brain-computer interface that lets you play video games with your mind",
+      "link": "https://www.sciencedaily.com/releases/2026/11/261128193140.htm",
+      "summary": "Yale researchers have developed a technology that lets people control video games with their minds in less than an hour of training. The breakthrough works by tapping into the brain\u2019s natural activity patterns, dramatically accelerating learning compared with approaches that work against them. Scientists also discovered that the brain reorganizes itself as users master the technology.",
+      "source": "ScienceDaily \u2013 AI",
+      "source_weight": 85,
+      "published": "2026-12-02T06:57:59",
+      "score": 85
+    },
+    {
+      "title": "Liquid electrodes in silicone tubes offer new opportunities for soft, self-sensing artificial muscles",
+      "link": "https://techxplore.com/news/2026-12-liquid-electrodes-silicone-tubes-opportunities.html",
+      "summary": "Transparent, fluid-filled tubes shaped like spaghetti form the structure of newly designed artificial muscles, or actuators, developed by Northwestern University researchers. Using a simplified manufacturing method, engineers rapidly design and 3D print customizable artificial muscles in a multitude of shapes and sizes, allowing robots, such as underwater robots with fish fins, to be designed to better fit their environments.",
+      "source": "Phys.org \u2013 Technology",
+      "source_weight": 80,
+      "published": "2026-12-19T11:10:01",
+      "score": 80
+    },
+    {
+      "title": "A new machine\u2011resistant font confounds AI crawlers to help protect creative work",
+      "link": "https://techxplore.com/news/2026-12-machineresistant-font-confounds-ai-crawlers.html",
+      "summary": "Creatives throughout the world are calling on artificial intelligence (AI) companies to ask permission to use their work and lobbying governments to introduce protections.",
+      "source": "Phys.org \u2013 Technology",
+      "source_weight": 80,
+      "published": "2026-12-19T08:00:08",
+      "score": 80
+    },
+    {
+      "title": "AI makes it cheaper to go global. Politics makes it harder",
+      "link": "https://techxplore.com/news/2026-12-ai-cheaper-global-politics-harder.html",
+      "summary": "In December 2025, Washington cleared Nvidia to sell its H200 artificial intelligence chips to customers in China. Chinese buyers reportedly ordered more than 2 million of them. Eleven months later, the deal was over.",
+      "source": "Phys.org \u2013 Technology",
+      "source_weight": 80,
+      "published": "2026-12-18T14:20:13",
+      "score": 80
+    },
+    {
+      "title": "Thermoelectric material 'ZnSb' achieves low cost and high power generation performance in a device",
+      "link": "https://techxplore.com/news/2026-12-thermoelectric-material-znsb-high-power.html",
+      "summary": "NIMS evaluated thermoelectric materials, which convert heat into electricity, to see how well they could generate power at a low material cost and found that relatively low-cost ZnSb (zinc antimonide) is a promising material. Moreover, the research team fabricated a power generation module using ZnSb and obtained a maximum conversion efficiency of approximately 8% at a temperature difference of 400 K.",
+      "source": "Phys.org \u2013 Technology",
+      "source_weight": 80,
+      "published": "2026-12-18T14:20:06",
+      "score": 80
+    },
+    {
+      "title": "Floating data center will operate off Norway to show how offshore wind could power AI",
+      "link": "https://techxplore.com/news/2026-12-center-norway-offshore-power-ai.html",
+      "summary": "A floating data center powered by a wind turbine will operate off Norway's coast in an effort to show how offshore wind can help meet surging demand for electricity from artificial intelligence.",
+      "source": "Phys.org \u2013 Technology",
+      "source_weight": 80,
+      "published": "2026-12-18T14:00:04",
+      "score": 80
+    },
+    {
+      "title": "World's most energy-efficient billion-parameter LLM uses brain-inspired chips",
+      "link": "https://techxplore.com/news/2026-12-world-energy-efficient-billion-parameter.html",
+      "summary": "As AI use becomes more widespread, engineers at the University of California, Santa Cruz, are searching for ways to reduce the energy consumption of these tools. Assistant Professor of Electrical and Computer Engineering Jason Eshraghian led a team of researchers that created what is, to their knowledge, the most energy-efficient large language model of its size in existence.",
+      "source": "Phys.org \u2013 Technology",
+      "source_weight": 80,
+      "published": "2026-12-18T13:40:09",
+      "score": 80
+    },
+    {
+      "title": "After Iran war began, Americans sought transportation options less dependent on costly gas",
+      "link": "https://techxplore.com/news/2026-12-iran-war-began-americans-sought.html",
+      "summary": "When the U.S. and Israel attacked Iran in February 2026, gas prices climbed, and many Americans looked for alternatives to driving gasoline-powered vehicles.",
+      "source": "Phys.org \u2013 Technology",
+      "source_weight": 80,
+      "published": "2026-12-18T13:20:01",
+      "score": 80
+    },
+    {
+      "title": "Same steel, different results: What makes hydrogen tests reliable",
+      "link": "https://techxplore.com/news/2026-12-steel-results-hydrogen-reliable.html",
+      "summary": "Hydrogen can damage steels and cause cracks, which poses a risk to pipelines and storage vessels. However, how severe this damage turns out to be in laboratory tests also depends on how the test specimen is produced. Researchers at Germany's Federal Institute for Materials Research and Testing have demonstrated this with one type of stainless steel. Their findings, published in MRS Bulletin, lay the groundwork for uniform test conditions so that the suitability of materials for hydrogen infrastructure can be evaluated on a comparable basis.",
+      "source": "Phys.org \u2013 Technology",
+      "source_weight": 80,
+      "published": "2026-12-18T13:00:08",
+      "score": 80
+    },
+    {
+      "title": "Modeling the future of hydropower on the Western grid",
+      "link": "https://techxplore.com/news/2026-12-future-hydropower-western-grid.html",
+      "summary": "Summers in the American West have been scorching hot, and the demand for cooling homes, businesses and communities is at an all-time high. Meanwhile, the amount of water available to generate that electricity from hydropower is shrinking.",
+      "source": "Phys.org \u2013 Technology",
+      "source_weight": 80,
+      "published": "2026-12-18T12:40:10",
+      "score": 80
+    }
+  ],
+  "by_source": {
+    "Google AI Blog": [
+      {
+        "title": "Talk like a graph: Encoding graphs for large language models",
+        "link": "http://blog.research.google/2024/03/talk-like-graph-encoding-graphs-for.html",
+        "summary": "",
+        "source": "Google AI Blog",
+        "source_weight": 100,
+        "published": "2024-03-12T14:15:00-07:00",
+        "score": 110
+      },
+      {
+        "title": "Generative AI to quantify uncertainty in weather forecasting",
+        "link": "http://blog.research.google/2024/03/generative-ai-to-quantify-uncertainty.html",
+        "summary": "",
+        "source": "Google AI Blog",
+        "source_weight": 100,
+        "published": "2024-03-29T11:03:00-07:00",
+        "score": 100
+      },
+      {
+        "title": "AutoBNN: Probabilistic time series forecasting with compositional bayesian neural networks",
+        "link": "http://blog.research.google/2024/03/autobnn-probabilistic-time-series.html",
+        "summary": "",
+        "source": "Google AI Blog",
+        "source_weight": 100,
+        "published": "2024-03-28T13:53:00-07:00",
+        "score": 100
+      },
+      {
+        "title": "Computer-aided diagnosis for lung cancer screening",
+        "link": "http://blog.research.google/2024/03/computer-aided-diagnosis-for-lung.html",
+        "summary": "",
+        "source": "Google AI Blog",
+        "source_weight": 100,
+        "published": "2024-03-20T13:54:00-07:00",
+        "score": 100
+      },
+      {
+        "title": "Using AI to expand global access to reliable flood forecasts",
+        "link": "http://blog.research.google/2024/03/using-ai-to-expand-global-access-to.html",
+        "summary": "",
+        "source": "Google AI Blog",
+        "source_weight": 100,
+        "published": "2024-03-20T09:06:00-07:00",
+        "score": 100
+      }
+    ],
+    "TechCrunch \u2013 AI": [
+      {
+        "title": "OpenAI adds live video chat to ChatGPT",
+        "link": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
+        "summary": "This means users can show ChatGPT what's around them through their phone camera to get answers based on what they're seeing.",
+        "source": "TechCrunch \u2013 AI",
+        "source_weight": 90,
+        "published": "2026-12-18T16:00:00+00:00",
+        "score": 110
+      },
+      {
+        "title": "Is Anthropic restricting AI research for safety \u2014 or to \u2018kneecap\u2019 its competitors?",
+        "link": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
+        "summary": "Anthropic said, \"We expect this approach to be unpopular.\"",
+        "source": "TechCrunch \u2013 AI",
+        "source_weight": 90,
+        "published": "2026-12-19T20:05:57+00:00",
+        "score": 100
+      },
+      {
+        "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
+        "link": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
+        "summary": "The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bing.",
+        "source": "TechCrunch \u2013 AI",
+        "source_weight": 90,
+        "published": "2026-12-18T22:19:44+00:00",
+        "score": 100
+      },
+      {
+        "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
+        "link": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
+        "summary": "Wall Street projects trillion-dollar revenues for Anthropic, even as the AI company, safety researchers, and lawmakers push for restrictions on the pace of development of increasingly powerful AI models.",
+        "source": "TechCrunch \u2013 AI",
+        "source_weight": 90,
+        "published": "2026-12-18T20:48:26+00:00",
+        "score": 100
+      },
+      {
+        "title": "FAA whistleblower says AI rollout is leaving air traffic controllers \u2018confused and frustrated\u2019",
+        "link": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
+        "summary": "An air traffic controller with the Federal Aviation Administration said the \u201chasty integration\u201d of an AI tool called the SMART system has left his colleagues \u201cconfused and frustrated.\u201d",
+        "source": "TechCrunch \u2013 AI",
+        "source_weight": 90,
+        "published": "2026-12-19T20:43:28+00:00",
+        "score": 90
+      }
+    ],
+    "The Verge \u2013 AI": [
+      {
+        "title": "Anthropic wants scientists to test Claude\u2019s thousands of biology \u2018discoveries\u2019",
+        "link": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses",
+        "summary": "Anthropic says its Claude AI agents have generated \"tens of thousands\" of potential discoveries in biology. Now, the company needs human scientists to help test Claude's \"conjectures\" out in the real world, and is offering up to $100 million in grants to encourage them to do so. In a blog post published Thursday, the AI [&#8230;]",
+        "source": "The Verge \u2013 AI",
+        "source_weight": 85,
+        "published": "2026-12-18T08:00:03-05:00",
+        "score": 105
+      },
+      {
+        "title": "ChatGPT\u2019s Skydive voice control is now on Windows",
+        "link": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
+        "summary": "OpenAI just launched its Skydive voice control mode for computers on macOS earlier this week, but it's now available on the ChatGPT desktop app for Windows, OpenAI announced today. The company is also opening up Skydive access to more affordable ChatGPT plans, at least temporarily; the feature initially launched for Pro plans (which start at [&#8230;]",
+        "source": "The Verge \u2013 AI",
+        "source_weight": 85,
+        "published": "2026-12-18T18:04:08-05:00",
+        "score": 95
+      },
+      {
+        "title": "Meta\u2019s massive AI data center is putting Congress\u2019 new permitting law to the test",
+        "link": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law",
+        "summary": "To power Meta's planned data center in rural Louisiana, local utility Entergy wants to build seven new gas-fired power plants. It's an egregious example of how energy-hungry AI could saddle nearby residents with higher electricity bills when utilities try to recoup the costs of building new infrastructure. The Louisiana Public Service Commission (LPSC) approved Entergy's [&#8230;]",
+        "source": "The Verge \u2013 AI",
+        "source_weight": 85,
+        "published": "2026-12-17T21:01:55-05:00",
+        "score": 95
+      },
+      {
+        "title": "You can use Claude to dictate text in other apps and websites now",
+        "link": "https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation",
+        "summary": "A new quick write beta feature in the Claude desktop app lets you have the AI type in text as you speak directly in other apps on Windows, Mac, and Linux, rather than copying over dictations from the Claude app. After turning on quick write in Claude's settings, you can click a text field in [&#8230;]",
+        "source": "The Verge \u2013 AI",
+        "source_weight": 85,
+        "published": "2026-12-17T13:12:25-05:00",
+        "score": 95
+      },
+      {
+        "title": "The year AI got better, and the backlash got worse",
+        "link": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
+        "summary": "Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it. And we had a lot to cover. This was the year AI went from chatbots to agents, when the models got shockingly more capable, and the public got [&#8230;]",
+        "source": "The Verge \u2013 AI",
+        "source_weight": 85,
+        "published": "2026-12-19T10:00:00-05:00",
+        "score": 85
+      }
+    ],
+    "ScienceDaily \u2013 AI": [
+      {
+        "title": "Your voice may reveal how fast your brain and body are aging",
+        "link": "https://www.sciencedaily.com/releases/2026/12/261213035442.htm",
+        "summary": "Scientists have developed an AI-powered \u201cspeech clock\u201d that reveals surprising clues about biological aging, brain health, and dementia. Analyzing speech from nearly 3,000 people, researchers found that individuals whose voices and speech patterns appeared older than their actual age also showed signs of accelerated aging and poorer cognitive function. Speech even reflected the cumulative effects of lifelong social hardships.",
+        "source": "ScienceDaily \u2013 AI",
+        "source_weight": 85,
+        "published": "2026-12-18T05:47:39",
+        "score": 95
+      },
+      {
+        "title": "AI could spot early signs of Alzheimer\u2019s in under a minute",
+        "link": "https://www.sciencedaily.com/releases/2026/12/261215225746.htm",
+        "summary": "Scientists are developing an AI-powered screening tool that could uncover hidden signs of dementia and Alzheimer\u2019s disease simply by analyzing how people speak. The technology could detect subtle cognitive changes in under a minute, potentially years before conventional screening methods.",
+        "source": "ScienceDaily \u2013 AI",
+        "source_weight": 85,
+        "published": "2026-12-18T07:53:19",
+        "score": 85
+      },
+      {
+        "title": "Tiny wires that outperform copper could revolutionize computer chips",
+        "link": "https://www.sciencedaily.com/releases/2026/12/261213004654.htm",
+        "summary": "Stanford researchers have discovered that niobium phosphide becomes better at conducting electricity as it shrinks, defying the limitations of conventional copper wiring. The breakthrough could unlock a new generation of smaller, more powerful, and energy-efficient computer chips.",
+        "source": "ScienceDaily \u2013 AI",
+        "source_weight": 85,
+        "published": "2026-12-14T06:31:17",
+        "score": 85
+      },
+      {
+        "title": "AI could help prevent rheumatoid arthritis before the pain begins",
+        "link": "https://www.sciencedaily.com/releases/2026/12/261213004652.htm",
+        "summary": "Rheumatoid arthritis begins developing years before painful joint symptoms emerge, leaving behind hidden biological clues that scientists are learning to recognize. Researchers hope artificial intelligence can connect these signals to predict who is most likely to develop the disease. Their ultimate goal is to intervene early enough to delay or even prevent rheumatoid arthritis, potentially transforming the way autoimmune diseases are treated.",
+        "source": "ScienceDaily \u2013 AI",
+        "source_weight": 85,
+        "published": "2026-12-15T08:24:02",
+        "score": 85
+      },
+      {
+        "title": "Scientists give robots glowing skin that lights up with every move",
+        "link": "https://www.sciencedaily.com/releases/2026/12/261211205618.htm",
+        "summary": "Scientists have developed flexible fibers that make soft robots glow as they move, allowing their movements to be tracked without batteries or complex electronics. The breakthrough could transform everything from wearable technology and artificial skin to medical and rescue robots.",
+        "source": "ScienceDaily \u2013 AI",
+        "source_weight": 85,
+        "published": "2026-12-15T07:17:26",
+        "score": 85
+      }
+    ],
+    "Phys.org \u2013 Technology": [
+      {
+        "title": "New salt battery design cuts reliance on critical materials for grid storage",
+        "link": "https://techxplore.com/news/2026-12-salt-battery-reliance-critical-materials.html",
+        "summary": "High-performance power storage systems that use as few critical raw materials as possible are a prerequisite for the energy transition. Together with the Swiss Federal Laboratories for Materials Science and Technology (Empa) and the battery manufacturer HORIEN, a research team at the Helmholtz-Zentrum Dresden-Rossendorf (HZDR) has driven the development of a storage technology that is already on the market. Instead of nickel, the new variant uses iron and zinc. Several test series demonstrated that the batteries can also function as modules and be operated under real-world conditions. Two scientific publications document the results and reveal where there is still need for development.",
+        "source": "Phys.org \u2013 Technology",
+        "source_weight": 80,
+        "published": "2026-12-19T08:40:01",
+        "score": 90
+      },
+      {
+        "title": "Liquid electrodes in silicone tubes offer new opportunities for soft, self-sensing artificial muscles",
+        "link": "https://techxplore.com/news/2026-12-liquid-electrodes-silicone-tubes-opportunities.html",
+        "summary": "Transparent, fluid-filled tubes shaped like spaghetti form the structure of newly designed artificial muscles, or actuators, developed by Northwestern University researchers. Using a simplified manufacturing method, engineers rapidly design and 3D print customizable artificial muscles in a multitude of shapes and sizes, allowing robots, such as underwater robots with fish fins, to be designed to better fit their environments.",
+        "source": "Phys.org \u2013 Technology",
+        "source_weight": 80,
+        "published": "2026-12-19T11:10:01",
+        "score": 80
+      },
+      {
+        "title": "A new machine\u2011resistant font confounds AI crawlers to help protect creative work",
+        "link": "https://techxplore.com/news/2026-12-machineresistant-font-confounds-ai-crawlers.html",
+        "summary": "Creatives throughout the world are calling on artificial intelligence (AI) companies to ask permission to use their work and lobbying governments to introduce protections.",
+        "source": "Phys.org \u2013 Technology",
+        "source_weight": 80,
+        "published": "2026-12-19T08:00:08",
+        "score": 80
+      },
+      {
+        "title": "AI makes it cheaper to go global. Politics makes it harder",
+        "link": "https://techxplore.com/news/2026-12-ai-cheaper-global-politics-harder.html",
+        "summary": "In December 2025, Washington cleared Nvidia to sell its H200 artificial intelligence chips to customers in China. Chinese buyers reportedly ordered more than 2 million of them. Eleven months later, the deal was over.",
+        "source": "Phys.org \u2013 Technology",
+        "source_weight": 80,
+        "published": "2026-12-18T14:20:13",
+        "score": 80
+      },
+      {
+        "title": "Thermoelectric material 'ZnSb' achieves low cost and high power generation performance in a device",
+        "link": "https://techxplore.com/news/2026-12-thermoelectric-material-znsb-high-power.html",
+        "summary": "NIMS evaluated thermoelectric materials, which convert heat into electricity, to see how well they could generate power at a low material cost and found that relatively low-cost ZnSb (zinc antimonide) is a promising material. Moreover, the research team fabricated a power generation module using ZnSb and obtained a maximum conversion efficiency of approximately 8% at a temperature difference of 400 K.",
+        "source": "Phys.org \u2013 Technology",
+        "source_weight": 80,
+        "published": "2026-12-18T14:20:06",
+        "score": 80
+      }
+    ]
+  }
+}
