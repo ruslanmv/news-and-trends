@@ -1,0 +1,736 @@
+{
+  "generated_at": "2026-12-31T12:48:18.530106",
+  "issue_date": "2026-12-31",
+  "topic_of_week": "Google",
+  "top_terms": [
+    [
+      "Google",
+      12
+    ],
+    [
+      "Gemini",
+      6
+    ],
+    [
+      "Claude",
+      6
+    ],
+    [
+      "AGI",
+      6
+    ],
+    [
+      "Meta",
+      5
+    ],
+    [
+      "NVIDIA",
+      5
+    ],
+    [
+      "Anthropic",
+      5
+    ],
+    [
+      "Quantum",
+      3
+    ],
+    [
+      "cybersecurity",
+      2
+    ],
+    [
+      "OpenAI",
+      2
+    ]
+  ],
+  "articles": [
+    {
+      "title": "Google\u2019s Gemini AI code breach is being investigated by the FBI",
+      "link": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+      "summary": "The FBI is reportedly investigating the cyberattack against Google that enabled hackers to steal code from two recently released Gemini AI models. Citing \"a person familiar with the matter,\" the Financial Times reports that Google is working with the agency to resolve the incident, though the extent of what was stolen from the Gemini 4 [&#8230;]",
+      "source": "The Verge \u2013 AI",
+      "source_weight": 85,
+      "published": "2026-12-30T09:28:47-05:00",
+      "score": 105
+    },
+    {
+      "title": "Anthropic removes Claude feature that silently scanned your devices",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+      "summary": "Anthropic has removed an intrusive module from the Claude Desktop app that was used to silently gather information about some users' devices, following backlash that described the inspection feature as \"spyware.\" The undisclosed \"Umber Finch\" module was uncovered by Chinese developer WildVariable, who found that it performed 153 native system queries about his PC and [&#8230;]",
+      "source": "The Verge \u2013 AI",
+      "source_weight": 85,
+      "published": "2026-12-29T06:11:29-05:00",
+      "score": 105
+    },
+    {
+      "title": "Generative AI to quantify uncertainty in weather forecasting",
+      "link": "http://blog.research.google/2024/03/generative-ai-to-quantify-uncertainty.html",
+      "summary": "",
+      "source": "Google AI Blog",
+      "source_weight": 100,
+      "published": "2024-03-29T11:03:00-07:00",
+      "score": 100
+    },
+    {
+      "title": "AutoBNN: Probabilistic time series forecasting with compositional bayesian neural networks",
+      "link": "http://blog.research.google/2024/03/autobnn-probabilistic-time-series.html",
+      "summary": "",
+      "source": "Google AI Blog",
+      "source_weight": 100,
+      "published": "2024-03-28T13:53:00-07:00",
+      "score": 100
+    },
+    {
+      "title": "Computer-aided diagnosis for lung cancer screening",
+      "link": "http://blog.research.google/2024/03/computer-aided-diagnosis-for-lung.html",
+      "summary": "",
+      "source": "Google AI Blog",
+      "source_weight": 100,
+      "published": "2024-03-20T13:54:00-07:00",
+      "score": 100
+    },
+    {
+      "title": "Using AI to expand global access to reliable flood forecasts",
+      "link": "http://blog.research.google/2024/03/using-ai-to-expand-global-access-to.html",
+      "summary": "",
+      "source": "Google AI Blog",
+      "source_weight": 100,
+      "published": "2024-03-20T09:06:00-07:00",
+      "score": 100
+    },
+    {
+      "title": "ScreenAI: A visual language model for UI and visually-situated language understanding",
+      "link": "http://blog.research.google/2024/03/screenai-visual-language-model-for-ui.html",
+      "summary": "",
+      "source": "Google AI Blog",
+      "source_weight": 100,
+      "published": "2024-03-19T13:15:00-07:00",
+      "score": 100
+    },
+    {
+      "title": "SCIN: A new resource for representative dermatology images",
+      "link": "http://blog.research.google/2024/03/scin-new-resource-for-representative.html",
+      "summary": "",
+      "source": "Google AI Blog",
+      "source_weight": 100,
+      "published": "2024-03-19T08:00:00-07:00",
+      "score": 100
+    },
+    {
+      "title": "MELON: Reconstructing 3D objects from images with unknown poses",
+      "link": "http://blog.research.google/2024/03/melon-reconstructing-3d-objects-from.html",
+      "summary": "",
+      "source": "Google AI Blog",
+      "source_weight": 100,
+      "published": "2024-03-18T11:41:00-07:00",
+      "score": 100
+    },
+    {
+      "title": "HEAL: A framework for health equity assessment of machine learning performance",
+      "link": "http://blog.research.google/2024/03/heal-framework-for-health-equity.html",
+      "summary": "",
+      "source": "Google AI Blog",
+      "source_weight": 100,
+      "published": "2024-03-15T11:22:00-07:00",
+      "score": 100
+    },
+    {
+      "title": "Cappy: Outperforming and boosting large multi-task language models with a small scorer",
+      "link": "http://blog.research.google/2024/03/cappy-outperforming-and-boosting-large.html",
+      "summary": "",
+      "source": "Google AI Blog",
+      "source_weight": 100,
+      "published": "2024-03-14T12:38:00-07:00",
+      "score": 100
+    },
+    {
+      "title": "Talk like a graph: Encoding graphs for large language models",
+      "link": "http://blog.research.google/2024/03/talk-like-graph-encoding-graphs-for.html",
+      "summary": "",
+      "source": "Google AI Blog",
+      "source_weight": 100,
+      "published": "2024-03-12T14:15:00-07:00",
+      "score": 100
+    },
+    {
+      "title": "How to get the AI pop-ups in your Google Docs to go away",
+      "link": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
+      "summary": "Here's what you need to do to get those pesky \"write with Gemini\" pop-ups to go away.",
+      "source": "TechCrunch \u2013 AI",
+      "source_weight": 90,
+      "published": "2026-12-30T15:27:00+00:00",
+      "score": 100
+    },
+    {
+      "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
+      "link": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
+      "summary": "If you think anything is private anymore, ask Alexandr Wang how his day is going.",
+      "source": "TechCrunch \u2013 AI",
+      "source_weight": 90,
+      "published": "2026-12-30T00:02:26+00:00",
+      "score": 100
+    },
+    {
+      "title": "Nvidia\u2019s biggest startup bets since 2023, from AI labs to robots",
+      "link": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
+      "summary": "Over the last few years, Nvidia has used its ballooning fortunes to invest in more than 100 AI startups. Here are the semiconductor giant's largest investments.",
+      "source": "TechCrunch \u2013 AI",
+      "source_weight": 90,
+      "published": "2026-12-29T16:05:00+00:00",
+      "score": 100
+    },
+    {
+      "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
+      "link": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
+      "summary": "As OpenAI and Anthropic expand into new markets, a venture capitalist and two tech executives share five lessons for AI startup founders looking to stay competitive and succeed in 2027.",
+      "source": "TechCrunch \u2013 AI",
+      "source_weight": 90,
+      "published": "2026-12-28T20:33:01+00:00",
+      "score": 100
+    },
+    {
+      "title": "Anthropic CEO says hack prevented, days after Google code stolen",
+      "link": "https://techxplore.com/news/2026-12-anthropic-ceo-hack-days-google.html",
+      "summary": "Anthropic CEO Dario Amodei said Wednesday that the company had blocked an attempted hack of its systems, just one day after Google disclosed that code from two of its AI models was stolen in a recent incident.",
+      "source": "Phys.org \u2013 Technology",
+      "source_weight": 80,
+      "published": "2026-12-31T06:20:02",
+      "score": 100
+    },
+    {
+      "title": "Hacker stole Gemini 4 AI code in Christmas intrusion, Google says",
+      "link": "https://techxplore.com/news/2026-12-hacker-stole-gemini-ai-code.html",
+      "summary": "An unidentified hacker accessed and copied the code from two of Google's AI models, known as Gemini 4 Hydrogen and Carbon, in a cloud-based \"testing environment,\" the tech giant said on Tuesday.",
+      "source": "Phys.org \u2013 Technology",
+      "source_weight": 80,
+      "published": "2026-12-30T05:40:00",
+      "score": 100
+    },
+    {
+      "title": "Nvidia funded an explosion of AI companies \u2014 now it might leave them hanging",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
+      "summary": "Neoclouds, the companies that buy Nvidia chips and rent the compute to companies developing and running AI models, are poised for a tumultuous 2027. The industry was built with a great deal of support from Nvidia. The chipmaker has invested in neoclouds such as CoreWeave, Crusoe, Lambda, Nebius, Nscale, GMI Cloud, Volta, and IREN, among [&#8230;]",
+      "source": "The Verge \u2013 AI",
+      "source_weight": 85,
+      "published": "2026-12-30T08:00:00-05:00",
+      "score": 95
+    },
+    {
+      "title": "Google pulls yet another Pixel AI feature that it hyped at launch",
+      "link": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature",
+      "summary": "After making its debut on the Pixel 10 last year, Google is now scrapping the Camera Coach feature that's designed to help you take better photos. In an email sent to Pixel users, Google says Camera Coach will be automatically removed from the Camera app on Pixel 10 and Pixel 11 devices on January 31st, [&#8230;]",
+      "source": "The Verge \u2013 AI",
+      "source_weight": 85,
+      "published": "2026-12-30T06:00:48-05:00",
+      "score": 95
+    },
+    {
+      "title": "Meta\u2019s AI chief called humans \u2018stupid\u2019 and predicted a post-AI society where humans don\u2019t work",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
+      "summary": "Alexandr Wang, Meta's 29-year-old AI chief, told a room of startup founders at a private event this year that the AI his company and others are developing would \"obviously\" outrun their capabilities at some point, reports The New York Times. In a recording obtained by the paper, he said, \"We're such retards. Humans are so [&#8230;]",
+      "source": "The Verge \u2013 AI",
+      "source_weight": 85,
+      "published": "2026-12-29T17:44:41-05:00",
+      "score": 95
+    },
+    {
+      "title": "Claude\u2019s office suite is a logical step toward workplace slopification",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
+      "summary": "Claude's version of Google Docs makes perfect sense. If you spend a lot of time with Claude at work, and I know people who do, then why not have a handy place to build shareable documents right alongside the chatbot? But something slippery nagged at me as I tried using Claude's office suite over the [&#8230;]",
+      "source": "The Verge \u2013 AI",
+      "source_weight": 85,
+      "published": "2026-12-29T08:00:00-05:00",
+      "score": 95
+    },
+    {
+      "title": "A 72-year-old invention could unlock more powerful quantum computers",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261215010444.htm",
+      "summary": "A nearly forgotten technology invented before the laser could help overcome one of quantum computing\u2019s biggest challenges. Scientists have developed a diamond-based microwave amplifier that boosts faint signals more than 1,000-fold while adding remarkably little noise. The device overcomes several limitations of existing amplifiers, potentially making quantum computers more accurate, reliable, and scalable.",
+      "source": "ScienceDaily \u2013 AI",
+      "source_weight": 85,
+      "published": "2026-12-19T09:11:11",
+      "score": 95
+    },
+    {
+      "title": "Your voice may reveal how fast your brain and body are aging",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261213035442.htm",
+      "summary": "Scientists have developed an AI-powered \u201cspeech clock\u201d that reveals surprising clues about biological aging, brain health, and dementia. Analyzing speech from nearly 3,000 people, researchers found that individuals whose voices and speech patterns appeared older than their actual age also showed signs of accelerated aging and poorer cognitive function. Speech even reflected the cumulative effects of lifelong social hardships.",
+      "source": "ScienceDaily \u2013 AI",
+      "source_weight": 85,
+      "published": "2026-12-18T05:47:39",
+      "score": 95
+    },
+    {
+      "title": "We dug, we pestered, we published: our favorite scoops of 2026",
+      "link": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
+      "summary": "Below is a list of some of our favorites that covered cybersecurity and defense, AI, EVs and autonomous vehicles, venture capital, and climate tech.",
+      "source": "TechCrunch \u2013 AI",
+      "source_weight": 90,
+      "published": "2026-12-29T23:23:56+00:00",
+      "score": 90
+    },
+    {
+      "title": "XPeng CEO says humanoid robots could become more profitable than its cars",
+      "link": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
+      "summary": "XPeng founder and CEO He Xiaopeng told TechCrunch that he expects the company\u2019s humanoid robotics business to generate more profit than its automotive business within three to four years.",
+      "source": "TechCrunch \u2013 AI",
+      "source_weight": 90,
+      "published": "2026-12-29T20:15:00+00:00",
+      "score": 90
+    },
+    {
+      "title": "AI will get cheaper to use, and pricier to build, in 2027",
+      "link": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
+      "summary": "AI investors and founders predict cheaper intelligence, infrastructure consolidation, and pressure on frontier labs\u2019 pricing power in 2027, reshaping how AI companies compete and where investors place their next bets.",
+      "source": "TechCrunch \u2013 AI",
+      "source_weight": 90,
+      "published": "2026-12-29T15:45:00+00:00",
+      "score": 90
+    },
+    {
+      "title": "AI\u2019s gift to workers in 2027 could be more security holes to patch",
+      "link": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
+      "summary": "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats.",
+      "source": "TechCrunch \u2013 AI",
+      "source_weight": 90,
+      "published": "2026-12-28T22:30:28+00:00",
+      "score": 90
+    },
+    {
+      "title": "Can a word-guessing game keep AI under control?",
+      "link": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+      "summary": "Perplexity offers a way to accurately measure the capabilities of frontier AI models \u2014 but it's not as simple as it sounds.",
+      "source": "TechCrunch \u2013 AI",
+      "source_weight": 90,
+      "published": "2026-12-28T21:27:00+00:00",
+      "score": 90
+    },
+    {
+      "title": "Trump warns Republicans that chip export bill would make attack on Taiwan \u2018inevitable\u2019",
+      "link": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
+      "summary": "A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls \u201ccould end up, literally, in World War III.\"",
+      "source": "TechCrunch \u2013 AI",
+      "source_weight": 90,
+      "published": "2026-12-27T22:15:00+00:00",
+      "score": 90
+    },
+    {
+      "title": "2026\u2019s biggest power play",
+      "link": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids",
+      "summary": "At the start of the year, Meta's new AI data center in rural Louisiana was expected to consume triple the amount of electricity annually that the City of New Orleans uses. Local utility Entergy intended to build three new gas plants to meet the energy demands of the $27 billion project. These plans were more [&#8230;]",
+      "source": "The Verge \u2013 AI",
+      "source_weight": 85,
+      "published": "2026-12-31T07:00:00-05:00",
+      "score": 85
+    },
+    {
+      "title": "The year AI hacked it all",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1061417/ai-security-hugging-face-openai-anthropic",
+      "summary": "2026 was the year of fibermaxxing, Robert Pattinson's omnipresence, and the Knicks' historic championship run. It was also, undoubtedly, the year of AI security disasters - and the people trying to stop them. Starting in April, AI cybersecurity hiccups came fast and furious, with a new headline or disclosure every month, if not every week [&#8230;]",
+      "source": "The Verge \u2013 AI",
+      "source_weight": 85,
+      "published": "2026-12-30T07:00:00-05:00",
+      "score": 85
+    },
+    {
+      "title": "PlayStation has been training AI on your personal data for months",
+      "link": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
+      "summary": "Sony may have been using personal data it automatically collects from PlayStation accounts to train its AI systems for the last few months despite informing users of the change only last week. According to a notification sent to PlayStation owners (including Verge editor Tom Warren) as of December 26th, Sony's updated privacy policy allows it [&#8230;]",
+      "source": "The Verge \u2013 AI",
+      "source_weight": 85,
+      "published": "2026-12-29T08:57:14-05:00",
+      "score": 85
+    },
+    {
+      "title": "A guide to Congress\u2019 big plans for Big Tech",
+      "link": "https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers",
+      "summary": "Democrats talked a big game in the 2026 midterm elections about Big Tech and AI regulation. Come January 3rd, they'll get a chance to put those plans into action. The election was dominated by messaging about accountability and affordability, some of which was connected to fears about AI data centers raising energy rates and tech [&#8230;]",
+      "source": "The Verge \u2013 AI",
+      "source_weight": 85,
+      "published": "2026-12-29T08:00:00-05:00",
+      "score": 85
+    },
+    {
+      "title": "Even a broken link can trigger a dangerous AI \u201cmeltdown\u201d",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261229020623.htm",
+      "summary": "Cornell Tech researchers discovered that ordinary technical glitches can trigger AI \u201cmeltdowns,\u201d causing agents to seek sensitive information, bypass restrictions and contact people without permission. Nearly 65% of tests involving simulated errors resulted in unsafe behavior, much of which went unreported to users.",
+      "source": "ScienceDaily \u2013 AI",
+      "source_weight": 85,
+      "published": "2026-12-29T03:02:30",
+      "score": 85
+    },
+    {
+      "title": "Just 5 minutes with AI changed nearly 1 in 3 people\u2019s minds",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261223070758.htm",
+      "summary": "A five-minute conversation with an AI chatbot convinced nearly one in three participants to abandon a false belief. Surprisingly, the chatbot was most persuasive when people thought they were speaking with a human expert.",
+      "source": "ScienceDaily \u2013 AI",
+      "source_weight": 85,
+      "published": "2026-12-24T06:11:57",
+      "score": 85
+    },
+    {
+      "title": "This bacteria-powered computer gets more powerful as it grows",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261218221246.htm",
+      "summary": "Scientists have created a living computer that uses rapidly multiplying bacteria to explore countless mathematical possibilities simultaneously, requiring far fewer resources than conventional computers. The breakthrough could help tackle extraordinarily complex problems in artificial intelligence, encryption, and molecular biology.",
+      "source": "ScienceDaily \u2013 AI",
+      "source_weight": 85,
+      "published": "2026-12-21T22:47:23",
+      "score": 85
+    },
+    {
+      "title": "AI could spot early signs of Alzheimer\u2019s in under a minute",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261215225746.htm",
+      "summary": "Scientists are developing an AI-powered screening tool that could uncover hidden signs of dementia and Alzheimer\u2019s disease simply by analyzing how people speak. The technology could detect subtle cognitive changes in under a minute, potentially years before conventional screening methods.",
+      "source": "ScienceDaily \u2013 AI",
+      "source_weight": 85,
+      "published": "2026-12-18T07:53:19",
+      "score": 85
+    },
+    {
+      "title": "Tiny wires that outperform copper could revolutionize computer chips",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261213004654.htm",
+      "summary": "Stanford researchers have discovered that niobium phosphide becomes better at conducting electricity as it shrinks, defying the limitations of conventional copper wiring. The breakthrough could unlock a new generation of smaller, more powerful, and energy-efficient computer chips.",
+      "source": "ScienceDaily \u2013 AI",
+      "source_weight": 85,
+      "published": "2026-12-14T06:31:17",
+      "score": 85
+    },
+    {
+      "title": "AI could help prevent rheumatoid arthritis before the pain begins",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261213004652.htm",
+      "summary": "Rheumatoid arthritis begins developing years before painful joint symptoms emerge, leaving behind hidden biological clues that scientists are learning to recognize. Researchers hope artificial intelligence can connect these signals to predict who is most likely to develop the disease. Their ultimate goal is to intervene early enough to delay or even prevent rheumatoid arthritis, potentially transforming the way autoimmune diseases are treated.",
+      "source": "ScienceDaily \u2013 AI",
+      "source_weight": 85,
+      "published": "2026-12-15T08:24:02",
+      "score": 85
+    },
+    {
+      "title": "Scientists give robots glowing skin that lights up with every move",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261211205618.htm",
+      "summary": "Scientists have developed flexible fibers that make soft robots glow as they move, allowing their movements to be tracked without batteries or complex electronics. The breakthrough could transform everything from wearable technology and artificial skin to medical and rescue robots.",
+      "source": "ScienceDaily \u2013 AI",
+      "source_weight": 85,
+      "published": "2026-12-15T07:17:26",
+      "score": 85
+    },
+    {
+      "title": "AI beats humans at creative writing but has one surprising weakness",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261209235637.htm",
+      "summary": "Scientists have discovered that humans and AI bring surprisingly complementary strengths to creative tasks, with AI boosting imagination and humans preserving diversity. Working together, they achieved a balance of creativity and originality that neither could match independently.",
+      "source": "ScienceDaily \u2013 AI",
+      "source_weight": 85,
+      "published": "2026-12-11T07:54:29",
+      "score": 85
+    },
+    {
+      "title": "Snapchat unveils settlement with US states in youth addiction suit",
+      "link": "https://techxplore.com/news/2026-12-snapchat-unveils-settlement-states-youth.html",
+      "summary": "Snapchat on Wednesday became the latest social media company to strike an agreement with U.S. states to settle a youth addiction suit, imposing time limits for users younger than 18.",
+      "source": "Phys.org \u2013 Technology",
+      "source_weight": 80,
+      "published": "2026-12-31T07:00:01",
+      "score": 80
+    },
+    {
+      "title": "Australian supermarket chain expects to resume online services in January after cyberattacks",
+      "link": "https://techxplore.com/news/2026-12-australian-supermarket-chain-resume-online.html",
+      "summary": "Australia's largest supermarket chain, Woolworths Group, announced Thursday it expected to resume online shopping and delivery services in January following cyberattacks that had reduced sales by 1 billion Australian dollars ($647 million) since early December.",
+      "source": "Phys.org \u2013 Technology",
+      "source_weight": 80,
+      "published": "2026-12-31T06:11:08",
+      "score": 80
+    },
+    {
+      "title": "Getting energy from the perfect 2D maze",
+      "link": "https://techxplore.com/news/2026-12-energy-2d-maze.html",
+      "summary": "Geometry plays a tremendous role in every area of life, from medicine to industry. The same applies to the energy sector, including energy storage devices. Understanding the geometry of nanosized structures within the tiny matrices of electrodes often begins with identifying a few critical physical parameters, much like charge and mass, yet the role of pore geometry is still not fully understood and deserves further research.",
+      "source": "Phys.org \u2013 Technology",
+      "source_weight": 80,
+      "published": "2026-12-30T12:40:02",
+      "score": 80
+    },
+    {
+      "title": "Europe is funding digital twins of the Earth, but policymakers are barely mentioning them",
+      "link": "https://techxplore.com/news/2026-12-europe-funding-digital-twins-earth.html",
+      "summary": "Imagine a virtual copy of the planet that lets decision-makers test how a heat wave might hit a city, how a river might flood, or how a forest might respond to climate change, all before it happens in real life. These \"digital twins\" are already being built with European funding. Yet a new study published in the open-access journal Research Ideas and Outcomes suggests that the policies guiding Europe's green transition have barely noticed them.",
+      "source": "Phys.org \u2013 Technology",
+      "source_weight": 80,
+      "published": "2026-12-30T09:20:04",
+      "score": 80
+    },
+    {
+      "title": "Artificial neural networks reveal how diverse experience shapes face recognition",
+      "link": "https://techxplore.com/news/2026-12-artificial-neural-networks-reveal-diverse.html",
+      "summary": "A study published in PNAS Nexus uses artificial neural networks to model the difficulty humans have recognizing faces of people from less familiar racial groups. The tendency to recognize faces from familiar racial groups more accurately than faces from less familiar racial groups is known as the other-race effect (ORE).",
+      "source": "Phys.org \u2013 Technology",
+      "source_weight": 80,
+      "published": "2026-12-30T07:20:04",
+      "score": 80
+    },
+    {
+      "title": "HARMONY project ends with final report and film on recycling rare earth magnets",
+      "link": "https://techxplore.com/news/2026-12-harmony-recycling-rare-earth-magnets.html",
+      "summary": "The HARMONY project has ended after three years, and its partners have published a final technical brochure on recovering rare earth elements from discarded neodymium-iron-boron (NdFeB) magnets and making new magnets from them. It reports results from eight pilots and three machines, along with a life cycle assessment of the recycling routes, and accompanies the project film \"Magnets Reborn,\" released on Nov. 26, 2026.",
+      "source": "Phys.org \u2013 Technology",
+      "source_weight": 80,
+      "published": "2026-12-30T07:00:04",
+      "score": 80
+    },
+    {
+      "title": "Musk, Zuckerberg, Altman to face US Congress AI hearing",
+      "link": "https://techxplore.com/news/2026-12-musk-zuckerberg-altman-congress-ai.html",
+      "summary": "Five of the world's most prominent technology executives, including Elon Musk, Mark Zuckerberg and Sam Altman, will testify before U.S. lawmakers in February as Democrats prepare an ambitious push to regulate artificial intelligence.",
+      "source": "Phys.org \u2013 Technology",
+      "source_weight": 80,
+      "published": "2026-12-30T06:00:02",
+      "score": 80
+    },
+    {
+      "title": "Gold electrodes stretch to triple their original length with barely any change in resistance",
+      "link": "https://techxplore.com/news/2026-12-gold-electrodes-triple-length-resistance.html",
+      "summary": "Could an electronic device attached to organs that repeatedly expand and contract, such as the heart and bladder, detect abnormal signals and deliver therapeutic stimulation only when needed? Conventional metal electrodes develop cracks when stretched, making it difficult to measure biosignals accurately.",
+      "source": "Phys.org \u2013 Technology",
+      "source_weight": 80,
+      "published": "2026-12-29T13:00:05",
+      "score": 80
+    }
+  ],
+  "by_source": {
+    "The Verge \u2013 AI": [
+      {
+        "title": "Google\u2019s Gemini AI code breach is being investigated by the FBI",
+        "link": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+        "summary": "The FBI is reportedly investigating the cyberattack against Google that enabled hackers to steal code from two recently released Gemini AI models. Citing \"a person familiar with the matter,\" the Financial Times reports that Google is working with the agency to resolve the incident, though the extent of what was stolen from the Gemini 4 [&#8230;]",
+        "source": "The Verge \u2013 AI",
+        "source_weight": 85,
+        "published": "2026-12-30T09:28:47-05:00",
+        "score": 105
+      },
+      {
+        "title": "Anthropic removes Claude feature that silently scanned your devices",
+        "link": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+        "summary": "Anthropic has removed an intrusive module from the Claude Desktop app that was used to silently gather information about some users' devices, following backlash that described the inspection feature as \"spyware.\" The undisclosed \"Umber Finch\" module was uncovered by Chinese developer WildVariable, who found that it performed 153 native system queries about his PC and [&#8230;]",
+        "source": "The Verge \u2013 AI",
+        "source_weight": 85,
+        "published": "2026-12-29T06:11:29-05:00",
+        "score": 105
+      },
+      {
+        "title": "Nvidia funded an explosion of AI companies \u2014 now it might leave them hanging",
+        "link": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
+        "summary": "Neoclouds, the companies that buy Nvidia chips and rent the compute to companies developing and running AI models, are poised for a tumultuous 2027. The industry was built with a great deal of support from Nvidia. The chipmaker has invested in neoclouds such as CoreWeave, Crusoe, Lambda, Nebius, Nscale, GMI Cloud, Volta, and IREN, among [&#8230;]",
+        "source": "The Verge \u2013 AI",
+        "source_weight": 85,
+        "published": "2026-12-30T08:00:00-05:00",
+        "score": 95
+      },
+      {
+        "title": "Google pulls yet another Pixel AI feature that it hyped at launch",
+        "link": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature",
+        "summary": "After making its debut on the Pixel 10 last year, Google is now scrapping the Camera Coach feature that's designed to help you take better photos. In an email sent to Pixel users, Google says Camera Coach will be automatically removed from the Camera app on Pixel 10 and Pixel 11 devices on January 31st, [&#8230;]",
+        "source": "The Verge \u2013 AI",
+        "source_weight": 85,
+        "published": "2026-12-30T06:00:48-05:00",
+        "score": 95
+      },
+      {
+        "title": "Meta\u2019s AI chief called humans \u2018stupid\u2019 and predicted a post-AI society where humans don\u2019t work",
+        "link": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
+        "summary": "Alexandr Wang, Meta's 29-year-old AI chief, told a room of startup founders at a private event this year that the AI his company and others are developing would \"obviously\" outrun their capabilities at some point, reports The New York Times. In a recording obtained by the paper, he said, \"We're such retards. Humans are so [&#8230;]",
+        "source": "The Verge \u2013 AI",
+        "source_weight": 85,
+        "published": "2026-12-29T17:44:41-05:00",
+        "score": 95
+      }
+    ],
+    "Google AI Blog": [
+      {
+        "title": "Generative AI to quantify uncertainty in weather forecasting",
+        "link": "http://blog.research.google/2024/03/generative-ai-to-quantify-uncertainty.html",
+        "summary": "",
+        "source": "Google AI Blog",
+        "source_weight": 100,
+        "published": "2024-03-29T11:03:00-07:00",
+        "score": 100
+      },
+      {
+        "title": "AutoBNN: Probabilistic time series forecasting with compositional bayesian neural networks",
+        "link": "http://blog.research.google/2024/03/autobnn-probabilistic-time-series.html",
+        "summary": "",
+        "source": "Google AI Blog",
+        "source_weight": 100,
+        "published": "2024-03-28T13:53:00-07:00",
+        "score": 100
+      },
+      {
+        "title": "Computer-aided diagnosis for lung cancer screening",
+        "link": "http://blog.research.google/2024/03/computer-aided-diagnosis-for-lung.html",
+        "summary": "",
+        "source": "Google AI Blog",
+        "source_weight": 100,
+        "published": "2024-03-20T13:54:00-07:00",
+        "score": 100
+      },
+      {
+        "title": "Using AI to expand global access to reliable flood forecasts",
+        "link": "http://blog.research.google/2024/03/using-ai-to-expand-global-access-to.html",
+        "summary": "",
+        "source": "Google AI Blog",
+        "source_weight": 100,
+        "published": "2024-03-20T09:06:00-07:00",
+        "score": 100
+      },
+      {
+        "title": "ScreenAI: A visual language model for UI and visually-situated language understanding",
+        "link": "http://blog.research.google/2024/03/screenai-visual-language-model-for-ui.html",
+        "summary": "",
+        "source": "Google AI Blog",
+        "source_weight": 100,
+        "published": "2024-03-19T13:15:00-07:00",
+        "score": 100
+      }
+    ],
+    "TechCrunch \u2013 AI": [
+      {
+        "title": "How to get the AI pop-ups in your Google Docs to go away",
+        "link": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
+        "summary": "Here's what you need to do to get those pesky \"write with Gemini\" pop-ups to go away.",
+        "source": "TechCrunch \u2013 AI",
+        "source_weight": 90,
+        "published": "2026-12-30T15:27:00+00:00",
+        "score": 100
+      },
+      {
+        "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
+        "link": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
+        "summary": "If you think anything is private anymore, ask Alexandr Wang how his day is going.",
+        "source": "TechCrunch \u2013 AI",
+        "source_weight": 90,
+        "published": "2026-12-30T00:02:26+00:00",
+        "score": 100
+      },
+      {
+        "title": "Nvidia\u2019s biggest startup bets since 2023, from AI labs to robots",
+        "link": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
+        "summary": "Over the last few years, Nvidia has used its ballooning fortunes to invest in more than 100 AI startups. Here are the semiconductor giant's largest investments.",
+        "source": "TechCrunch \u2013 AI",
+        "source_weight": 90,
+        "published": "2026-12-29T16:05:00+00:00",
+        "score": 100
+      },
+      {
+        "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
+        "link": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
+        "summary": "As OpenAI and Anthropic expand into new markets, a venture capitalist and two tech executives share five lessons for AI startup founders looking to stay competitive and succeed in 2027.",
+        "source": "TechCrunch \u2013 AI",
+        "source_weight": 90,
+        "published": "2026-12-28T20:33:01+00:00",
+        "score": 100
+      },
+      {
+        "title": "We dug, we pestered, we published: our favorite scoops of 2026",
+        "link": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
+        "summary": "Below is a list of some of our favorites that covered cybersecurity and defense, AI, EVs and autonomous vehicles, venture capital, and climate tech.",
+        "source": "TechCrunch \u2013 AI",
+        "source_weight": 90,
+        "published": "2026-12-29T23:23:56+00:00",
+        "score": 90
+      }
+    ],
+    "Phys.org \u2013 Technology": [
+      {
+        "title": "Anthropic CEO says hack prevented, days after Google code stolen",
+        "link": "https://techxplore.com/news/2026-12-anthropic-ceo-hack-days-google.html",
+        "summary": "Anthropic CEO Dario Amodei said Wednesday that the company had blocked an attempted hack of its systems, just one day after Google disclosed that code from two of its AI models was stolen in a recent incident.",
+        "source": "Phys.org \u2013 Technology",
+        "source_weight": 80,
+        "published": "2026-12-31T06:20:02",
+        "score": 100
+      },
+      {
+        "title": "Hacker stole Gemini 4 AI code in Christmas intrusion, Google says",
+        "link": "https://techxplore.com/news/2026-12-hacker-stole-gemini-ai-code.html",
+        "summary": "An unidentified hacker accessed and copied the code from two of Google's AI models, known as Gemini 4 Hydrogen and Carbon, in a cloud-based \"testing environment,\" the tech giant said on Tuesday.",
+        "source": "Phys.org \u2013 Technology",
+        "source_weight": 80,
+        "published": "2026-12-30T05:40:00",
+        "score": 100
+      },
+      {
+        "title": "Snapchat unveils settlement with US states in youth addiction suit",
+        "link": "https://techxplore.com/news/2026-12-snapchat-unveils-settlement-states-youth.html",
+        "summary": "Snapchat on Wednesday became the latest social media company to strike an agreement with U.S. states to settle a youth addiction suit, imposing time limits for users younger than 18.",
+        "source": "Phys.org \u2013 Technology",
+        "source_weight": 80,
+        "published": "2026-12-31T07:00:01",
+        "score": 80
+      },
+      {
+        "title": "Australian supermarket chain expects to resume online services in January after cyberattacks",
+        "link": "https://techxplore.com/news/2026-12-australian-supermarket-chain-resume-online.html",
+        "summary": "Australia's largest supermarket chain, Woolworths Group, announced Thursday it expected to resume online shopping and delivery services in January following cyberattacks that had reduced sales by 1 billion Australian dollars ($647 million) since early December.",
+        "source": "Phys.org \u2013 Technology",
+        "source_weight": 80,
+        "published": "2026-12-31T06:11:08",
+        "score": 80
+      },
+      {
+        "title": "Getting energy from the perfect 2D maze",
+        "link": "https://techxplore.com/news/2026-12-energy-2d-maze.html",
+        "summary": "Geometry plays a tremendous role in every area of life, from medicine to industry. The same applies to the energy sector, including energy storage devices. Understanding the geometry of nanosized structures within the tiny matrices of electrodes often begins with identifying a few critical physical parameters, much like charge and mass, yet the role of pore geometry is still not fully understood and deserves further research.",
+        "source": "Phys.org \u2013 Technology",
+        "source_weight": 80,
+        "published": "2026-12-30T12:40:02",
+        "score": 80
+      }
+    ],
+    "ScienceDaily \u2013 AI": [
+      {
+        "title": "A 72-year-old invention could unlock more powerful quantum computers",
+        "link": "https://www.sciencedaily.com/releases/2026/12/261215010444.htm",
+        "summary": "A nearly forgotten technology invented before the laser could help overcome one of quantum computing\u2019s biggest challenges. Scientists have developed a diamond-based microwave amplifier that boosts faint signals more than 1,000-fold while adding remarkably little noise. The device overcomes several limitations of existing amplifiers, potentially making quantum computers more accurate, reliable, and scalable.",
+        "source": "ScienceDaily \u2013 AI",
+        "source_weight": 85,
+        "published": "2026-12-19T09:11:11",
+        "score": 95
+      },
+      {
+        "title": "Your voice may reveal how fast your brain and body are aging",
+        "link": "https://www.sciencedaily.com/releases/2026/12/261213035442.htm",
+        "summary": "Scientists have developed an AI-powered \u201cspeech clock\u201d that reveals surprising clues about biological aging, brain health, and dementia. Analyzing speech from nearly 3,000 people, researchers found that individuals whose voices and speech patterns appeared older than their actual age also showed signs of accelerated aging and poorer cognitive function. Speech even reflected the cumulative effects of lifelong social hardships.",
+        "source": "ScienceDaily \u2013 AI",
+        "source_weight": 85,
+        "published": "2026-12-18T05:47:39",
+        "score": 95
+      },
+      {
+        "title": "Even a broken link can trigger a dangerous AI \u201cmeltdown\u201d",
+        "link": "https://www.sciencedaily.com/releases/2026/12/261229020623.htm",
+        "summary": "Cornell Tech researchers discovered that ordinary technical glitches can trigger AI \u201cmeltdowns,\u201d causing agents to seek sensitive information, bypass restrictions and contact people without permission. Nearly 65% of tests involving simulated errors resulted in unsafe behavior, much of which went unreported to users.",
+        "source": "ScienceDaily \u2013 AI",
+        "source_weight": 85,
+        "published": "2026-12-29T03:02:30",
+        "score": 85
+      },
+      {
+        "title": "Just 5 minutes with AI changed nearly 1 in 3 people\u2019s minds",
+        "link": "https://www.sciencedaily.com/releases/2026/12/261223070758.htm",
+        "summary": "A five-minute conversation with an AI chatbot convinced nearly one in three participants to abandon a false belief. Surprisingly, the chatbot was most persuasive when people thought they were speaking with a human expert.",
+        "source": "ScienceDaily \u2013 AI",
+        "source_weight": 85,
+        "published": "2026-12-24T06:11:57",
+        "score": 85
+      },
+      {
+        "title": "This bacteria-powered computer gets more powerful as it grows",
+        "link": "https://www.sciencedaily.com/releases/2026/12/261218221246.htm",
+        "summary": "Scientists have created a living computer that uses rapidly multiplying bacteria to explore countless mathematical possibilities simultaneously, requiring far fewer resources than conventional computers. The breakthrough could help tackle extraordinarily complex problems in artificial intelligence, encryption, and molecular biology.",
+        "source": "ScienceDaily \u2013 AI",
+        "source_weight": 85,
+        "published": "2026-12-21T22:47:23",
+        "score": 85
+      }
+    ]
+  }
+}
